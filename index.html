@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MS UPDATE</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e2a45">
+<meta name="description" content="MS UPDATE: news, admission updates, exams, scholarships and opportunities.">
+<meta property="og:title" content="MURRAYSAYS UPDATE">
+<meta property="og:description" content="News, admission updates, exams, scholarships and opportunities.">
+<meta property="og:image" content="https://murraysays.github.io/ms-update/thumb.png">
+<meta property="og:url" content="https://murraysays.github.io/ms-update/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Source+Sans+3:wght@400;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a busy, trustworthy campus-and-career news desk (MS UPDATE).
+   IDEA: a daily bulletin board / newspaper front page — masthead, ticker, lead story, columns.
+   PICTURE: the lead story with a bold generated cover (category emblem, layered, lit).
+   COLOUR and TYPE: brand gold + sky blue on white, deep navy anchor for contrast; Archivo heads, Source Sans body, Newsreader for articles.
+   LAYOUT: masthead + nav band, lead story 2/3 + top stories, then latest grid with sidebar; article view with sidebar. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1512);--paper:light-dark(#f3f6f4,#16201b);--ink:light-dark(#111a15,#e9efeb);--mute:light-dark(#56635b,#9fb0a6);--line:light-dark(#dfe6e1,#26332c);--g:#1683c4;--g2:light-dark(#1173ad,#7fcdf0);--deep:#0e2a45;--y:#fdd80a;--sky:#87ceeb;--gold:light-dark(#a87d00,#fdd80a);--r:#d93a2b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}button,input,select,textarea{font:inherit;font-size:16px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.btn{min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;cursor:pointer}
+.btn.pri{background:var(--y);border-color:#e8c400;color:#111}.btn.dan{color:var(--r)}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--deep);color:#d6e6f3;font-size:14px}
+.top .wrap{display:flex;gap:16px;align-items:center;min-height:38px}
+.tick{flex:1;overflow:hidden;white-space:nowrap;display:flex;gap:10px;align-items:center}
+.tick b{background:var(--y);color:#111;padding:2px 8px;border-radius:3px;font-size:13px;flex:none}
+.tick .run{display:inline-block;animation:run 40s linear infinite}
+.tick .run a{text-decoration:none;margin-right:36px}.tick .run a:hover{text-decoration:underline}
+@keyframes run{from{transform:translateX(30%)}to{transform:translateX(-100%)}}
+.mast{background:linear-gradient(100deg,#0e2a45 50%,#15426a);color:#fff;border-bottom:4px solid var(--y)}
+.mast .wrap{display:flex;align-items:center;gap:18px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;margin-right:auto}
+.logo img{width:clamp(70px,9vw,96px);height:auto;flex:none;filter:drop-shadow(0 0 1px rgba(255,255,255,.55)) drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.logo h1{font-size:clamp(20px,4.4vw,44px);font-weight:900;letter-spacing:-.02em;line-height:1}
+.logo h1 b{color:var(--y);font-weight:900}.logo h1 span{color:var(--sky)}.logo h1 i{font-style:normal;font-size:.7em;vertical-align:.12em}
+.logo .sub{font:800 13px Archivo,sans-serif;letter-spacing:.02em;margin-top:4px}.logo .sub b{color:var(--y)}.logo .sub em{font-style:normal;color:var(--sky)}
+.logo p{margin:2px 0 0;font-size:14px;color:#b9cfe0}
+@media(max-width:600px){.logo{gap:10px}.logo img{width:58px}.logo h1{font-size:21px;letter-spacing:-.01em}.logo p{font-size:13px}.mast .wrap{padding-top:14px;padding-bottom:14px;gap:12px}}
+.srch{display:flex;background:#fff;border-radius:6px;overflow:hidden;width:min(320px,100%);border:0}
+.srch input{border:0;padding:0 12px;min-height:44px;flex:1;color:#111;background:#fff}
+.srch button{border:0;background:var(--y);color:#111;width:48px;cursor:pointer}
+.nav{background:var(--sky);color:#0e2a45;position:sticky;top:0;z-index:5}
+.nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;padding:13px 14px;font:700 15px Archivo,sans-serif;border-bottom:3px solid transparent;margin-bottom:-3px}
+.nav a{transition:background .15s,color .15s}.nav a:hover{background:rgba(255,255,255,.4)}
+.nav a.on{background:var(--deep);color:var(--y);border-color:var(--y)}
+.nav .w{margin-left:auto;background:var(--y)}
+</style>
+<div class="top"><div class="wrap">
+  <span id="today" style="flex:none"></span>
+  <div class="tick"><b>Latest</b><div style="overflow:hidden;flex:1"><span class="run" id="ticker"></span></div></div>
+</div></div>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="#home" aria-label="MS UPDATE home">
+    <img src="logo.png" alt="MURRAYSAYS UPDATE logo" width="92" height="87">
+    <div><h1><b>MURRAYSAYS</b> <span>UPDATE</span></h1><p id="tagline">News, information and updates you can trust</p></div>
+  </a>
+  <form class="srch" id="srch" role="search"><input id="q" type="search" placeholder="Search updates…" aria-label="Search updates"><button aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button></form>
+</div></header>
+<nav class="nav"><div class="wrap" id="nav"></div></nav>
+
+<style>
+.status{background:#fff7d6;color:#5a4500;font-size:15px;padding:10px 0}
+:root[data-theme=dark] .status{background:#3a3210;color:#f3e3a0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .status{background:#3a3210;color:#f3e3a0}}
+main{padding:28px 0 56px}
+.lead{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;margin-bottom:40px}
+.cov{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--g)}
+.cov svg,.cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lead .big{text-decoration:none;display:block}
+.lead .big h2{font-size:clamp(28px,3.6vw,44px);font-weight:800;margin:14px 0 10px}
+.lead .big p{color:var(--mute);font-size:17px;margin:0 0 8px;max-width:62ch}
+.cat{display:inline-block;font:800 12.5px Archivo,sans-serif;color:#fff;background:var(--g);padding:3px 9px;border-radius:3px;text-decoration:none}
+.meta{font-size:14px;color:var(--mute)}
+.tops h3{font-size:20px;border-bottom:3px solid var(--y);padding-bottom:8px;margin-bottom:6px}
+.tops a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.tops .cov{aspect-ratio:4/3;border-radius:5px}
+.tops h4{font-size:16px;font-weight:700;margin:4px 0}
+.tops a:hover h4,.card:hover h3,.lead .big:hover h2{color:var(--g2)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}
+.sec{font-size:24px;font-weight:800;display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec::after{content:"";flex:1;height:3px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.card{text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:19px;font-weight:700}
+.card p{margin:0;color:var(--mute);font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.empty{background:var(--paper);border-radius:8px;padding:36px;text-align:center;color:var(--mute)}
+.empty h3{color:var(--ink);font-size:22px;margin-bottom:6px}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.lead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="status hide" id="status"><div class="wrap" id="statusTxt"></div></div>
+<main class="wrap">
+  <section id="vHome">
+    <div class="lead" id="lead"></div>
+    <div class="cols"><div><h2 class="sec" id="listTitle">Latest updates</h2><div class="grid" id="grid"></div><div style="text-align:center;margin-top:28px"><button class="btn hide" id="more">Load more updates</button></div></div><aside id="side1"></aside></div>
+  </section>
+
+<style>
+.art{max-width:760px}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:14px}.crumb a{text-decoration:none;color:var(--g2);font-weight:600}
+.art h1{font-size:clamp(30px,4.2vw,48px);font-weight:800;margin:12px 0 12px;line-height:1.08}
+.art .meta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.art .cov{margin-bottom:26px}
+.body{font:19px/1.7 Newsreader,Georgia,serif}
+.body p{margin:0 0 1.1em}
+.body h2{font-size:25px;font-weight:800;margin:1.5em 0 .5em}
+.body ul{padding-left:1.2em;margin:0 0 1.1em}.body li{margin:.3em 0}
+.body a{color:var(--g2);font-weight:600}
+.body table{width:100%;border-collapse:collapse;font:16px/1.4 "Source Sans 3",sans-serif;margin:0 0 1.4em}
+.body th{background:var(--g);color:#fff;text-align:left;padding:10px}
+.body td{padding:10px;border-bottom:1px solid var(--line)}
+.body tr:nth-child(even) td{background:var(--paper)}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:30px 0;padding:18px 0;border-block:1px solid var(--line)}
+.share b{margin-right:6px;font-family:Archivo}
+.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;color:#fff;text-decoration:none;font-weight:700;font-size:14px;border:0;cursor:pointer}
+.src{display:flex;gap:12px;align-items:center;background:light-dark(#eaf6fc,#13304a);border:1px solid light-dark(#bfe3f3,#23466a);border-left:5px solid var(--sky);border-radius:8px;padding:14px 16px;margin:26px 0 0;color:var(--g2)}.src div{display:grid;color:var(--ink)}.src a{color:var(--g2);font-weight:700}
+.connect{background:var(--deep);color:#fff;border-left:6px solid var(--y);border-radius:8px;padding:22px 24px;margin-bottom:30px}
+.connect h3{font-size:21px;margin-bottom:6px;color:var(--sky)}.connect p{margin:0 0 12px;color:#d6e6f3}
+.connect .links{display:flex;gap:8px;flex-wrap:wrap}
+.connect a{background:var(--y);color:#111;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:5px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.pn a{border:1px solid var(--line);border-radius:8px;padding:14px;text-decoration:none}
+.pn small{color:var(--mute);display:block}.pn strong{font-family:Archivo}
+</style>
+  <section id="vPost" class="hide"><div class="cols"><article class="art" id="art"></article><aside id="side2"></aside></div></section>
+
+<style>
+.side>div{margin-bottom:28px}
+.side h3{font-size:18px;border-bottom:3px solid var(--y);padding-bottom:8px;margin-bottom:8px}
+.side ul{list-style:none;margin:0;padding:0}
+.side li{border-bottom:1px solid var(--line)}
+.side li a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;text-decoration:none}
+.side li a:hover{color:var(--g2)}
+.side .n{background:var(--paper);border-radius:10px;padding:0 8px;font-size:13px;color:var(--mute);flex:none;align-self:center}
+.side .box{background:var(--paper);border-radius:8px;padding:18px;border-top:4px solid var(--y)}
+.side .box p{margin:0 0 12px;color:var(--mute);font-size:15px}
+</style>
+
+<style>
+.adm{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.adm h2{font-size:26px;margin-bottom:14px}
+.f{display:grid;gap:14px;background:var(--paper);padding:22px;border-radius:8px}
+.f label{display:grid;gap:5px;font-weight:700;font-size:15px}
+.f input:not([type=checkbox]),.f select,.f textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.f textarea{min-height:280px;font:16px/1.5 ui-monospace,Menlo,monospace;resize:vertical}
+.f .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f .chk{display:flex;align-items:center;gap:10px;font-weight:600}.f .chk input{width:22px;height:22px}
+.f .hint{font-weight:400;color:var(--mute);font-size:14px}
+.f .acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.thumb{max-width:220px;border-radius:6px;display:block}
+.plist{display:grid;gap:8px}
+.pi{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.pi div{flex:1}.pi strong{display:block;font-size:15px}.pi small{color:var(--mute)}
+.pi button{min-height:40px;padding:0 12px;font-size:14px}
+.msg{font-weight:700;color:var(--g2)}
+.dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;z-index:20;padding:16px}
+.dlg>div{background:var(--bg);border-radius:10px;padding:24px;max-width:420px;width:100%}
+.dlg h3{font-size:20px;margin-bottom:8px}
+@media(max-width:900px){.adm{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.f .row{grid-template-columns:1fr}.pn{grid-template-columns:1fr}}
+</style>
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}
+.abh{display:flex;gap:24px;align-items:center;background:var(--deep);color:#fff;border-radius:10px;padding:28px;border-bottom:5px solid var(--y);margin-bottom:28px}
+.abh img{width:110px;flex:none;filter:drop-shadow(0 0 1px rgba(255,255,255,.55))}
+.abh h1{font-size:clamp(28px,4vw,42px);font-weight:900}.abh h1 b{color:var(--y)}.abh h1 span{color:var(--sky)}
+.abh p{margin:8px 0 0;color:#d6e6f3;font-size:17px}
+.ab .body h2{margin-top:1.2em}
+.cov3{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:0 0 1.4em}
+.cov3 div{background:var(--paper);border-radius:8px;padding:14px 16px;border-top:4px solid var(--sky);font:16px/1.45 "Source Sans 3",sans-serif}
+.body .btn{font:700 16px "Source Sans 3",sans-serif}
+.cov3 b{display:block;font-family:Archivo;font-size:17px;margin-bottom:4px}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.abh{flex-direction:column;align-items:flex-start;padding:22px}.abh img{width:84px}}
+</style>
+  <section id="vAbout" class="hide"><div class="ab"><article>
+    <div class="abh"><img src="logo.png" alt="MURRAYSAYS UPDATE logo"><div><h1><b>MURRAYSAYS</b> <span>UPDATE</span></h1><p>About MS UPDATE: news, information and updates you can trust.</p></div></div>
+    <div class="body">
+      <p><strong>MS UPDATE</strong>, short for MURRAYSAYS UPDATE, is a news and information platform for students, candidates, parents and young graduates. We bring together the announcements that matter, explain them clearly, and make them easy to share.</p>
+      <h2>What we cover</h2>
+      <div class="cov3">
+        <div><b>Admissions</b>Post-UTME, screening, admission lists, orientation and matriculation.</div>
+        <div><b>Exams &amp; results</b>JAMB, WAEC, NECO timetables, registration windows and results.</div>
+        <div><b>UNILAG</b>Campus news and notices for University of Lagos students.</div>
+        <div><b>Scholarships</b>Funding opportunities and how to apply for them.</div>
+        <div><b>Jobs &amp; internships</b>Openings, internships and career tips.</div>
+        <div><b>NYSC</b>Mobilisation, registration and service-year updates.</div>
+      </div>
+      <h2>Where our news comes from</h2>
+      <p>We follow the official websites of JAMB, WAEC, NECO, NUC, NYSC and the University of Lagos, along with other trusted sources. Every update taken from an official notice links back to the source, so you can check it for yourself.</p>
+      <h2>Our promise</h2>
+      <ul>
+        <li><strong>Accuracy first:</strong> dates, deadlines and fees are reported exactly as announced.</li>
+        <li><strong>Clear writing:</strong> official notices explained in simple language.</li>
+        <li><strong>Sources credited:</strong> we always say where an update came from.</li>
+        <li><strong>Quick corrections:</strong> if something changes or we get it wrong, we update the post.</li>
+      </ul>
+      <h2>Stay safe</h2>
+      <p>MS UPDATE will never ask you for money to secure admission, a scholarship, a job or an exam result. Always complete payments and registrations on official portals only.</p>
+      <h2>Connect with us</h2>
+      <p>Join MS 🎓 UPDATE on WhatsApp and follow us on our other channels to get updates the moment they are published.</p>
+      <div id="abSoc"></div>
+    </div>
+  </article><aside id="side3"></aside></div></section>
+  <section id="vAdmin" class="hide"></section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#d6e6f3;border-top:5px solid var(--y);padding:44px 0 24px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:var(--y);font-size:17px;margin-bottom:10px}
+footer a{text-decoration:none;display:block;padding:4px 0}footer a:hover{color:var(--y)}
+footer .cp{grid-column:1/-1;border-top:1px solid #23466a;padding-top:18px;font-size:14px;color:#a9c3d8}
+footer .fl{display:flex;gap:14px;align-items:center;margin-bottom:12px}footer .fl img{width:68px;filter:drop-shadow(0 0 1px rgba(255,255,255,.55))}footer .fl b{font:900 20px Archivo,sans-serif;color:var(--y)}footer .fl span{color:var(--sky)}
+@media(max-width:900px){footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:1/-1}}@media(max-width:520px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer><div class="wrap">
+  <div><div class="fl"><img src="logo.png" alt=""><div><b>MURRAYSAYS <span>UPDATE</span></b></div></div><p id="about" style="margin:0;max-width:52ch">MS UPDATE brings you timely news, admission updates, scholarships, opportunities and useful information — clear, accurate and easy to share. Also available on our WhatsApp channel.</p></div>
+  <div><h4>Categories</h4><div id="fcats"></div><a href="#about-us" style="margin-top:6px;color:var(--y)">About Us</a></div>
+  <div><h4>Official portals</h4><div id="fsrc"></div></div>
+  <div><h4>Stay connected</h4><div id="fsoc"></div></div>
+  <div class="cp">© <span id="yr"></span> MS UPDATE. All rights reserved.</div>
+</div></footer>
+<div id="dlg"></div>
+
+<script>
+{
+const STANDALONE=true;
+const SITE='https://claude.ai/artifact/CxXUsrgc4bLNp5iDFPiSMc';
+const CATS=[
+ {s:'news',n:'News',c:'#1683c4',i:'mega'},
+ {s:'unilag',n:'UNILAG',c:'#1d3f8f',i:'uni'},
+ {s:'admissions',n:'Admissions',c:'#1e5fa8',i:'cap'},
+ {s:'scholarships',n:'Scholarships',c:'#a87400',i:'medal'},
+ {s:'jobs',n:'Jobs & Internships',c:'#5b4bb7',i:'brief'},
+ {s:'exams',n:'Exams & Results',c:'#c2410c',i:'doc'},
+ {s:'nysc',n:'NYSC',c:'#0f7a55',i:'badge'},
+ {s:'tech',n:'Tech & Tips',c:'#0e7490',i:'chip'}];
+const SRC=[['JAMB','Joint Admissions and Matriculation Board','https://jamb.gov.ng'],['WAEC','West African Examinations Council','https://waecnigeria.org'],['NECO','National Examinations Council','https://neco.gov.ng'],['UNILAG','University of Lagos','https://unilag.edu.ng'],['NYSC','National Youth Service Corps','https://nysc.gov.ng'],['NUC','National Universities Commission','https://nuc.edu.ng']];
+const catOf=s=>CATS.find(c=>c.s===s)||CATS[0];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const PAGE=9;
+let dirty=false,imports=[],sampler,posts=[],settings={},db=null,user=null,editor=false,shown=PAGE,query='',imgs={},editing=null,pendingImg=null;
+
+$('today').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+$('yr').textContent=new Date().getFullYear();
+
+const ICON={
+ uni:'<path d="M-105 -35 L0 -95 L105 -35 Z" fill="#fff"/><rect x="-100" y="-35" width="200" height="14" fill="#fff" opacity=".85"/>'+[-80,-40,0,40,80].map(x=>'<rect x="'+(x-11)+'" y="-16" width="22" height="82" rx="3" fill="#fff"/>').join('')+'<rect x="-110" y="66" width="220" height="16" fill="#fff"/><rect x="-120" y="82" width="240" height="12" fill="#fff" opacity=".8"/><circle cx="0" cy="-55" r="12" fill="#fdd80a"/>',
+ mega:'<path d="M-60 -20 L30 -60 L30 60 L-60 20 Z" fill="#fff"/><rect x="-90" y="-22" width="34" height="44" rx="6" fill="#fff" opacity=".85"/><path d="M-70 22 L-56 70 L-36 70 L-46 22Z" fill="#fff" opacity=".7"/><path d="M50 -30 q24 30 0 60" stroke="#fdd80a" stroke-width="10" fill="none" stroke-linecap="round"/>',
+ cap:'<path d="M-100 -10 L0 -55 L100 -10 L0 35 Z" fill="#fff"/><path d="M-60 10 V50 Q0 85 60 50 V10 L0 37 Z" fill="#fff" opacity=".8"/><path d="M85 -3 V55" stroke="#fdd80a" stroke-width="8"/><circle cx="85" cy="62" r="10" fill="#fdd80a"/>',
+ medal:'<path d="M-45 -80 L-15 -10 L15 -10 L45 -80 L15 -80 L0 -40 L-15 -80Z" fill="#fff" opacity=".75"/><circle cx="0" cy="30" r="58" fill="#fff"/><circle cx="0" cy="30" r="40" fill="none" stroke="#fdd80a" stroke-width="9"/><path d="M0 8 l7 14 15 2 -11 10 3 15 -14 -7 -14 7 3 -15 -11 -10 15 -2z" fill="#fdd80a"/>',
+ brief:'<rect x="-95" y="-35" width="190" height="115" rx="14" fill="#fff"/><path d="M-35 -35 V-60 H35 V-35" stroke="#fff" stroke-width="13" fill="none"/><rect x="-95" y="0" width="190" height="10" fill="#000" opacity=".12"/><rect x="-16" y="-6" width="32" height="24" rx="4" fill="#fdd80a"/>',
+ doc:'<path d="M-65 -85 H35 L70 -50 V85 H-65Z" fill="#fff"/><path d="M35 -85 V-50 H70" fill="#000" opacity=".12"/><path d="M-40 -30 H45 M-40 0 H45 M-40 30 H15" stroke="#000" stroke-opacity=".18" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="55" r="30" fill="#fdd80a"/><path d="M31 55 l10 10 18 -20" stroke="#111" stroke-width="8" fill="none" stroke-linecap="round"/>',
+ badge:'<path d="M0 -90 L75 -60 V5 Q75 65 0 95 Q-75 65 -75 5 V-60Z" fill="#fff"/><path d="M-25 -55 V55" stroke="#008751" stroke-width="0"/><rect x="-45" y="-35" width="30" height="70" fill="#008751"/><rect x="15" y="-35" width="30" height="70" fill="#008751"/><path d="M-60 60 Q0 90 60 60" stroke="#fdd80a" stroke-width="8" fill="none"/>',
+ chip:'<rect x="-65" y="-65" width="130" height="130" rx="16" fill="#fff"/><rect x="-32" y="-32" width="64" height="64" rx="8" fill="#fdd80a"/><path d="M-40 -65 V-90 M0 -65 V-90 M40 -65 V-90 M-40 65 V90 M0 65 V90 M40 65 V90 M-65 -40 H-90 M-65 0 H-90 M-65 40 H-90 M65 -40 H90 M65 0 H90 M65 40 H90" stroke="#fff" stroke-width="9" stroke-linecap="round"/>'};
+function cover(p,small){
+  if(p.hasImage&&imgs[p.id])return '<img alt="" src="'+esc(imgs[p.id])+'">';
+  const c=catOf(p.cat),h=[...String(p.id)].reduce((a,ch)=>a*31+ch.charCodeAt(0)>>>0,7),ang=h%40-20,x=560+h%120;
+  return '<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g'+esc(p.id)+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c.c+'"/><stop offset="1" stop-color="#0e2a45"/></linearGradient></defs><rect width="800" height="450" fill="url(#g'+esc(p.id)+')"/><g opacity=".1" transform="rotate('+ang+' 400 225)">'+Array.from({length:9},(_,i)=>'<rect x="'+(i*110-120)+'" y="-200" width="44" height="850" fill="#fff"/>').join('')+'</g><circle cx="'+x+'" cy="230" r="170" fill="#fff" opacity=".08"/><ellipse cx="'+x+'" cy="380" rx="150" ry="22" fill="#000" opacity=".25"/><g transform="translate('+x+' 220) scale(1.35)">'+ICON[c.i]+'</g>'+(small?'':'<text x="48" y="390" font-family="Archivo" font-weight="900" font-size="44" fill="#fdd80a">MS <tspan fill="#87ceeb">UPDATE</tspan></text><rect x="48" y="405" width="120" height="6" fill="#fdd80a"/>')+'</svg>';
+}
+async function loadImg(p){
+  if(!p.hasImage||imgs[p.id]!==undefined||!db)return;
+  imgs[p.id]=null;
+  try{const s=await db.doc('images/'+p.id).get();const v=s.exists&&s.data().src;if(typeof v==='string'&&/^data:image\/(jpeg|png|webp);base64,/.test(v)){imgs[p.id]=v;route()}}catch(e){}
+}
+const card=p=>{loadImg(p);const c=catOf(p.cat);return '<a class="card" href="#p-'+esc(p.id)+'"><div class="cov">'+cover(p,1)+'</div><span><span class="cat" style="background:'+c.c+'">'+esc(c.n)+'</span></span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p><span class="meta">'+fmt(p.createdAt)+(p.srcName?' · via '+esc(p.srcName):'')+'</span></a>'};
+
+function md(src){
+  const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  return String(src||'').replace(/\r/g,'').split(/\n{2,}/).map(b=>{
+    b=b.trim();if(!b)return '';
+    if(b.startsWith('## '))return '<h2>'+inl(b.slice(3))+'</h2>';
+    const L=b.split('\n');
+    if(L.every(l=>/^[-*] /.test(l)))return '<ul>'+L.map(l=>'<li>'+inl(l.slice(2))+'</li>').join('')+'</ul>';
+    if(L.every(l=>l.trim().startsWith('|'))){const R=L.filter(l=>!/^\|[\s:|-]+\|$/.test(l.trim())).map(l=>l.trim().replace(/^\||\|$/g,'').split('|').map(x=>x.trim()));
+      return '<div style="overflow-x:auto"><table class="stack"><thead><tr>'+R[0].map(x=>'<th>'+inl(x)+'</th>').join('')+'</tr></thead><tbody>'+R.slice(1).map(r=>'<tr>'+r.map(x=>'<td>'+inl(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+    return '<p>'+L.map(inl).join('<br>')+'</p>';
+  }).join('');
+}
+
+function side(){
+  const counts=CATS.map(c=>[c,posts.filter(p=>p.cat===c.s).length]);
+  const arch={};posts.forEach(p=>{const d=new Date(p.createdAt),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');arch[k]=(arch[k]||0)+1});
+  return '<div class="side"><div><h3>Recent posts</h3><ul>'+(posts.slice(0,6).map(p=>'<li><a href="#p-'+esc(p.id)+'">'+esc(p.title)+'</a></li>').join('')||'<li style="padding:10px 0;color:var(--mute)">No posts yet</li>')+'</ul></div>'
+  +'<div><h3>Categories</h3><ul>'+counts.map(([c,n])=>'<li><a href="#c-'+c.s+'"><span>'+esc(c.n)+'</span><span class="n">'+n+'</span></a></li>').join('')+'</ul></div>'
+  +'<div><h3>Official portals</h3><ul>'+SRC.map(([a,n,u])=>'<li><a href="'+u+'" target="_blank" rel="noopener"><span><strong>'+a+'</strong> <small style="color:var(--mute)">'+n+'</small></span><span class="n">↗</span></a></li>').join('')+'</ul></div>'
+  +(Object.keys(arch).length?'<div><h3>Archives</h3><ul>'+Object.keys(arch).sort().reverse().map(k=>'<li><a href="#a-'+k+'"><span>'+new Date(+k.slice(0,4),+k.slice(5)-1,1).toLocaleDateString('en-GB',{month:'long',year:'numeric'})+'</span><span class="n">'+arch[k]+'</span></a></li>').join('')+'</ul></div>':'')
+  +'<div class="box"><h3 style="border:0;padding:0">Never miss an update</h3><p>Join our channels to get new posts the moment they go live.</p>'+socials('btn pri')+'</div></div>';
+}
+function socials(cls){
+  const S=[['whatsapp','WhatsApp channel'],['telegram','Telegram'],['facebook','Facebook'],['x','X (Twitter)'],['instagram','Instagram']].filter(([k])=>/^https:\/\//.test(settings[k]||''));
+  if(!S.length)return '<p style="margin:0;font-size:14px;opacity:.8">'+(editor?'Add your channel links in the Write → Site settings panel.':'Channel links coming soon.')+'</p>';
+  return '<div style="display:flex;flex-wrap:wrap;gap:8px">'+S.map(([k,n])=>'<a class="'+(cls||'')+'" style="display:inline-flex;align-items:center;text-decoration:none" href="'+esc(settings[k])+'" target="_blank" rel="noopener">'+n+'</a>').join('')+'</div>';
+}
+
+function nav(active){
+  $('nav').innerHTML='<a href="#home" class="'+(active==='home'?'on':'')+'"'+(active==='home'?' aria-current="page"':'')+'>Home</a>'+CATS.map(c=>'<a href="#c-'+c.s+'" class="'+(active===c.s?'on':'')+'">'+esc(c.n)+'</a>').join('')+'<a href="#about-us" class="'+(active==='about'?'on':'')+'">About Us</a>'+(editor?'<a href="#admin" class="w '+(active==='admin'?'on':'')+'">✎ Write</a>':'');
+  $('fcats').innerHTML=CATS.map(c=>'<a href="#c-'+c.s+'">'+esc(c.n)+'</a>').join('');
+  $('fsoc').innerHTML=socials();
+  $('fsrc').innerHTML=SRC.map(([a,,u])=>'<a href="'+u+'" target="_blank" rel="noopener">'+a+' ↗</a>').join('');
+  $('ticker').innerHTML=posts.slice(0,6).map(p=>'<a href="#p-'+esc(p.id)+'">'+esc(p.title)+'</a>').join('')||'Welcome to MS UPDATE';
+}
+function show(v){for(const s of ['vHome','vPost','vAdmin','vAbout'])$(s).classList.toggle('hide',s!==v)}
+
+function home(list,title,isHome){
+  show('vHome');
+  const lead=isHome&&!query?(posts.find(p=>p.featured)||posts[0]):null;
+  const rest=list.filter(p=>p!==lead);
+  if(lead){loadImg(lead);const c=catOf(lead.cat);const tops=rest.slice(0,4);
+    $('lead').innerHTML='<a class="big" href="#p-'+esc(lead.id)+'"><div class="cov">'+cover(lead)+'</div><h2>'+esc(lead.title)+'</h2><p>'+esc(lead.excerpt)+'</p><span class="cat" style="background:'+c.c+'">'+esc(c.n)+'</span> <span class="meta">&nbsp;'+fmt(lead.createdAt)+' · '+esc(lead.author||'MS UPDATE')+'</span></a><div class="tops"><h3>Top stories</h3>'+tops.map(p=>{loadImg(p);return '<a href="#p-'+esc(p.id)+'"><div class="cov">'+cover(p,1)+'</div><div><span class="cat" style="background:'+catOf(p.cat).c+'">'+esc(catOf(p.cat).n)+'</span><h4>'+esc(p.title)+'</h4><span class="meta">'+fmt(p.createdAt)+'</span></div></a>'}).join('')+'</div>';
+  }
+  $('lead').classList.toggle('hide',!lead);
+  $('listTitle').textContent=title;
+  const g=isHome&&!query?rest.slice(4):rest;
+  $('grid').innerHTML=g.slice(0,shown).map(card).join('')||'<div class="empty" style="grid-column:1/-1"><h3>'+(posts.length?'Nothing here yet':'No updates published yet')+'</h3><p>'+(editor?'Click “✎ Write” to publish your first update.':'Check back soon for fresh news and updates.')+'</p>'+(editor&&!posts.length?'<a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#admin">Write your first post</a>':'')+'</div>';
+  $('more').classList.toggle('hide',g.length<=shown);
+  $('side1').innerHTML=side();
+}
+
+function article(p){
+  show('vPost');loadImg(p);const c=catOf(p.cat),i=posts.indexOf(p),prev=posts[i+1],next=posts[i-1];
+  const sb=String(settings.shareBase||''),url=(STANDALONE?location.href.split('#')[0]:(/^https:\/\/[^\s#]+$/.test(sb)?sb:SITE))+'#p-'+p.id,t=encodeURIComponent(p.title+' — MS UPDATE'),u=encodeURIComponent(url);
+  const rel=posts.filter(x=>x.cat===p.cat&&x!==p).slice(0,3);
+  $('art').innerHTML='<div class="crumb"><a href="#home">Home</a> › <a href="#c-'+c.s+'">'+esc(c.n)+'</a></div><span class="cat" style="background:'+c.c+'">'+esc(c.n)+'</span><h1>'+esc(p.title)+'</h1><div class="meta"><span>'+fmt(p.createdAt)+'</span><span>By '+esc(p.author||'MS UPDATE')+'</span>'+(p.updatedAt&&p.updatedAt-p.createdAt>36e5?'<span>Updated '+fmt(p.updatedAt)+'</span>':'')+'</div><div class="cov">'+cover(p)+'</div>'
+  +'<div class="body">'+md(p.body)+'</div>'
+  +(p.srcUrl?'<div class="src"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><div><b>Source: '+esc(p.srcName||'Official notice')+'</b><a href="'+esc(p.srcUrl)+'" target="_blank" rel="noopener">Read the official notice ↗</a></div></div>':'')
+  +'<div class="share"><b>Share:</b><a style="background:#25d366" target="_blank" rel="noopener" href="https://wa.me/?text='+t+'%20'+u+'">WhatsApp</a><a style="background:#1877f2" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+u+'">Facebook</a><a style="background:#111" target="_blank" rel="noopener" href="https://x.com/intent/post?text='+t+'&url='+u+'">X</a><a style="background:#229ed9" target="_blank" rel="noopener" href="https://t.me/share/url?url='+u+'&text='+t+'">Telegram</a><a style="background:#0a66c2" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url='+u+'">LinkedIn</a><button style="background:var(--mute)" id="copy">Copy link</button></div>'
+  +'<div class="connect"><h3>Stay connected with MS UPDATE</h3><p>Get the latest news, admission updates and opportunities as soon as they drop.</p>'+socials()+'</div>'
+  +(rel.length?'<h2 class="sec">Related updates</h2><div class="grid" style="margin-bottom:28px">'+rel.map(card).join('')+'</div>':'')
+  +'<div class="pn">'+(prev?'<a href="#p-'+esc(prev.id)+'"><small>← Previous</small><strong>'+esc(prev.title)+'</strong></a>':'<span></span>')+(next?'<a href="#p-'+esc(next.id)+'" style="text-align:right"><small>Next →</small><strong>'+esc(next.title)+'</strong></a>':'')+'</div>'
+  +(editor?'<p><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="#admin" data-edit="'+esc(p.id)+'">Edit this post</a></p>':'');
+  $('copy').onclick=async e=>{try{await navigator.clipboard.writeText(url);e.target.textContent='Copied!'}catch(_){e.target.textContent=url}};
+  $('side2').innerHTML=side();
+}
+
+function admin(){
+  show('vAdmin');
+  if(!editor){$('vAdmin').innerHTML='<div class="empty"><h3>Editors only</h3><p>Only MS UPDATE editors can publish posts.</p><a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#home">Back to home</a></div>';return}
+  const p=editing?posts.find(x=>x.id===editing):null;
+  $('vAdmin').innerHTML='<div class="adm"><div>'+(p?'':'<h2>Post from a source link</h2><div class="f" id="imp" style="margin-bottom:30px;border-top:4px solid var(--sky)">'
+  +'<label>Source link<input id="iU" type="url" placeholder="https://jamb.gov.ng/…"></label>'
+  +'<label>Announcement text <span class="hint">For an instant draft: open the link, copy the announcement and paste it here. Or leave this empty and queue the link: it will be fetched and published automatically at the next check (7:59 am / 7:59 pm).</span><textarea id="iT" style="min-height:130px;font-family:inherit" maxlength="20000"></textarea></label>'
+  +'<div class="acts"><button type="button" class="btn pri" id="iG">Write draft from text</button><button type="button" class="btn" id="iQ">Queue link for auto-import</button><span class="msg" id="iM"></span></div><div id="iList"></div></div>')
+  +'<h2 id="edH">'+(p?'Edit post':'Write a new post')+'</h2><form class="f" id="pf">'
+  +'<label>Headline<input id="fT" required maxlength="160"></label>'
+  +'<div class="row"><label>Category<select id="fC">'+CATS.map(c=>'<option value="'+c.s+'">'+esc(c.n)+'</option>').join('')+'</select></label><label>Author<input id="fA" maxlength="60" placeholder="MS UPDATE"></label></div>'
+  +'<label>Short summary <span class="hint">Shown on cards and the front page</span><textarea id="fE" style="min-height:80px;font-family:inherit" maxlength="300" required></textarea></label>'
+  +'<label>Story <span class="hint">Blank line = new paragraph · ## Subheading · - bullet · **bold** · [link](https://…) · | table | rows |</span><textarea id="fB" required></textarea></label>'
+  +'<div class="row"><label>Source name <span class="hint">e.g. JAMB</span><input id="fSn" maxlength="60"></label><label>Source link <span class="hint">Official page</span><input id="fSu" type="url" placeholder="https://"></label></div>'
+  +'<label>Featured image <span class="hint">Optional. Without one, a cover is drawn from the category.</span><input type="file" id="fI" accept="image/*"></label><div id="fIp"></div>'
+  +'<label class="chk"><input type="checkbox" id="fF"> Feature as the lead story on the front page</label>'
+  +'<div class="acts"><button class="btn pri" id="fS">'+(p?'Save changes':'Publish post')+'</button>'+(p?'<button type="button" class="btn" id="fX">Cancel</button>':'')+'<span class="msg" id="fM"></span></div></form></div>'
+  +'<div><h2>All posts ('+posts.length+')</h2><div class="plist">'+(posts.map(x=>'<div class="pi"><div><strong>'+esc(x.title)+'</strong><small>'+esc(catOf(x.cat).n)+' · '+fmt(x.createdAt)+(x.featured?' · ★ Lead':'')+'</small></div><button class="btn" data-e="'+esc(x.id)+'">Edit</button><button class="btn dan" data-d="'+esc(x.id)+'">Delete</button></div>').join('')||'<p class="meta">No posts yet.</p>')+'</div>'
+  +'<h2 style="margin-top:30px">Your own website</h2><div class="f" style="border-top:4px solid var(--y)"><p style="margin:0">Download your latest posts as <strong>posts.json</strong>, then upload it to your own MS UPDATE website (replace the old file) to bring it up to date.</p><div class="acts"><button type="button" class="btn pri" id="xD">Download posts.json</button><span class="msg" id="xM"></span></div></div>'
+  +'<h2 style="margin-top:30px">Site settings</h2><form class="f" id="sf"><label>Share link <span class="hint">The link people copy and share, e.g. your short link https://bit.ly/ms_update. Leave empty to use the Claude link.</span><input id="sS" type="url" placeholder="https://bit.ly/ms_update"></label><label>Tagline<input id="sT" maxlength="90"></label><label>About text (footer)<textarea id="sA" style="min-height:80px;font-family:inherit" maxlength="400"></textarea></label>'
+  +['whatsapp','telegram','facebook','x','instagram'].map(k=>'<label>'+({whatsapp:'WhatsApp channel link',telegram:'Telegram link',facebook:'Facebook page link',x:'X (Twitter) link',instagram:'Instagram link'})[k]+'<input id="s_'+k+'" type="url" placeholder="https://"></label>').join('')
+  +'<div class="acts"><button class="btn pri">Save settings</button><span class="msg" id="sM"></span></div></form></div></div>';
+  $('fT').value=p?.title||'';$('fC').value=p?.cat||'news';$('fA').value=p?.author||'';$('fE').value=p?.excerpt||'';$('fB').value=p?.body||'';$('fF').checked=!!p?.featured;$('fSn').value=p?.srcName||'';$('fSu').value=p?.srcUrl||'';
+  pendingImg=null;dirty=false;
+  $('pf').addEventListener('input',()=>dirty=true);
+  $('xD').onclick=exportPosts;
+  if($('imp')){renderImports();$('iG').onclick=genDraft;$('iQ').onclick=queueLink}
+  if(p?.hasImage){loadImg(p);if(imgs[p.id])$('fIp').innerHTML='<img class="thumb" alt="" src="'+esc(imgs[p.id])+'"> <button type="button" class="btn dan" id="fIr" style="margin-top:8px">Remove image</button>'}
+  $('fIr')&&($('fIr').onclick=()=>{pendingImg='';$('fIp').innerHTML='<span class="meta">Image will be removed when you save.</span>'});
+  $('fI').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const W=Math.min(1200,im.width),H=Math.round(im.height*W/im.width),cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,0,W,H);let q=.8,d=cv.toDataURL('image/jpeg',q);while(d.length>230000&&q>.3){q-=.1;d=cv.toDataURL('image/jpeg',q)}if(d.length>240000){$('fIp').textContent='That image is too large. Try a smaller one.';return}pendingImg=d;$('fIp').innerHTML='<img class="thumb" alt="" src="'+d+'">'};im.src=r.result};r.readAsDataURL(f)};
+  $('fX')&&($('fX').onclick=()=>{editing=null;admin()});
+  $('pf').onsubmit=async e=>{e.preventDefault();const b=$('fS');b.disabled=true;$('fM').textContent='Saving…';
+    const id=p?.id||(Date.now().toString(36)+Math.random().toString(36).slice(2,7));const now=Date.now();
+    const hasImage=pendingImg===null?!!p?.hasImage:!!pendingImg;
+    const doc={title:$('fT').value.trim(),cat:$('fC').value,author:$('fA').value.trim()||'MS UPDATE',excerpt:$('fE').value.trim(),body:$('fB').value,featured:$('fF').checked,hasImage,sourceName:$('fSn').value.trim(),sourceUrl:/^https:\/\//.test($('fSu').value.trim())?$('fSu').value.trim():'',createdAt:p?.createdAt||now,updatedAt:now};
+    try{
+      if(pendingImg){await db.doc('images/'+id).set({src:pendingImg});imgs[id]=pendingImg}
+      else if(pendingImg===''){await db.doc('images/'+id).delete();delete imgs[id]}
+      if(doc.featured)for(const o of posts.filter(o=>o.featured&&o.id!==id))await db.doc('posts/'+o.id).update({featured:false});
+      await db.doc('posts/'+id).set(doc);editing=null;dirty=false;location.hash='p-'+id;
+    }catch(err){$('fM').textContent=err?.code==='quota_exceeded'?'Storage is full — delete some old posts or images.':'Could not save. Only editors can publish.';b.disabled=false}};
+  $('vAdmin').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{editing=b.dataset.e;admin();scrollTo(0,0)});
+  $('vAdmin').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const x=posts.find(y=>y.id===b.dataset.d);
+    $('dlg').innerHTML='<div class="dlg"><div><h3>Delete this post?</h3><p>“'+esc(x.title)+'” will be removed for everyone. This cannot be undone.</p><div class="acts" style="display:flex;gap:10px"><button class="btn dan" id="dY">Delete</button><button class="btn" id="dN">Cancel</button></div></div></div>';
+    $('dN').onclick=()=>$('dlg').innerHTML='';
+    $('dY').onclick=async()=>{try{await db.doc('posts/'+x.id).delete();if(x.hasImage)await db.doc('images/'+x.id).delete()}catch(e){}$('dlg').innerHTML=''}});
+  const st=settings;$('sS').value=st.shareBase||'';$('sT').value=st.tagline||'';$('sA').value=st.about||'';['whatsapp','telegram','facebook','x','instagram'].forEach(k=>$('s_'+k).value=st[k]||'');
+  $('sf').onsubmit=async e=>{e.preventDefault();const o={tagline:$('sT').value.trim(),about:$('sA').value.trim(),shareBase:$('sS').value.trim().replace(/#.*$/,'')};let bad=!!o.shareBase&&!/^https:\/\/\S+$/.test(o.shareBase);['whatsapp','telegram','facebook','x','instagram'].forEach(k=>{const v=$('s_'+k).value.trim();if(v&&!/^https:\/\//.test(v))bad=true;o[k]=v});
+    if(bad){$('sM').textContent='Links must start with https://';return}
+    $('sM').textContent='Saving…';try{await db.doc('site/settings').set(o);$('sM').textContent='Saved ✓'}catch(_){$('sM').textContent='Could not save.'}};
+}
+
+const HOSTS={'jamb.gov.ng':'JAMB','waecnigeria.org':'WAEC','neco.gov.ng':'NECO','unilag.edu.ng':'UNILAG','nysc.gov.ng':'NYSC','nysc.org.ng':'NYSC','nuc.edu.ng':'NUC'};
+function srcName(u){try{const h=new URL(u).hostname.replace(/^www\./,'');for(const k in HOSTS)if(h===k||h.endsWith('.'+k))return HOSTS[k];return h}catch(e){return ''}}
+const okUrl=u=>/^https?:\/\/\S+\.\S+/.test(u);
+function renderImports(){
+  const el=$('iList');if(!el)return;
+  if(!imports.length){el.innerHTML='';return}
+  const lab={queued:['Queued','#a87400'],done:['Published','#0f7a55'],failed:['Could not import','#d93a2b']};
+  el.innerHTML='<div style="font-weight:700;margin-top:4px">Queued links</div><div class="plist">'+imports.map(x=>{const [t,c]=lab[x.status]||lab.queued;return '<div class="pi"><div><strong style="overflow-wrap:anywhere">'+esc(x.url)+'</strong><small><span style="color:'+c+';font-weight:700">'+t+'</span>'+(x.note?' · '+esc(x.note):'')+'</small></div>'+(x.status==='done'&&x.postId?'<a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="#p-'+esc(x.postId)+'">View</a>':'')+'<button class="btn dan" data-ix="'+esc(x.id)+'">Remove</button></div>'}).join('')+'</div>';
+  el.querySelectorAll('[data-ix]').forEach(b=>b.onclick=async()=>{try{await db.doc('imports/'+b.dataset.ix).delete()}catch(e){}});
+}
+async function queueLink(){
+  const u=$('iU').value.trim();if(!okUrl(u)){$('iM').textContent='Paste a full link starting with https://';return}
+  if(imports.some(x=>x.url===u&&x.status==='queued')){$('iM').textContent='That link is already queued.';return}
+  $('iM').textContent='Queuing…';const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  try{await db.doc('imports/'+id).set({url:u,sourceName:srcName(u),status:'queued',createdAt:Date.now()});$('iU').value='';$('iM').textContent='Queued ✓ It will be published at the next automatic check.'}catch(e){$('iM').textContent='Could not queue the link.'}
+}
+async function genDraft(){
+  const u=$('iU').value.trim(),t=$('iT').value.trim();
+  if(!t){$('iM').textContent='Paste the announcement text first, or use “Queue link”.';return}
+  if(sampler===undefined){try{sampler=await claude.use('sample')}catch(e){sampler=null}}
+  if(!sampler){$('iM').textContent='Instant drafting isn’t available here. Use “Queue link” instead.';return}
+  const b=$('iG');b.disabled=true;$('iM').textContent='Writing your draft…';
+  const prompt='You write news posts for MS UPDATE, a Nigerian education and student news site. Turn the official announcement below into a post IN YOUR OWN WORDS (do not copy sentences; at most one short quote under 15 words). Keep every date, deadline, fee, portal address and step exactly as given; never add facts that are not in the text. Reply with JSON only: {"title": headline max 110 chars, "excerpt": 1-2 sentence summary max 280 chars, "body": 3-8 short paragraphs, blank line between paragraphs, "## " subheadings, "- " bullets, "| a | b |" rows for any schedule table, links as [text](https://...), "cat": one of news, unilag, admissions, scholarships, jobs, exams, nysc, tech}.\nSource: '+(srcName(u)||'unknown')+(u?' ('+u+')':'')+'\n\nANNOUNCEMENT TEXT:\n'+t.slice(0,15000);
+  try{
+    let v;try{v=await sampler.json(prompt,{modelTier:'default'})}catch(e){if(e&&e.code)throw e;const r=await sampler(prompt);v=JSON.parse(r.text.replace(/^[^{]*/,'').replace(/[^}]*$/,''))}
+    if(!v||!v.title||!v.body)throw {code:'bad'};
+    $('fT').value=String(v.title).slice(0,160);$('fE').value=String(v.excerpt||'').slice(0,300);$('fB').value=String(v.body);
+    $('fC').value=CATS.some(c=>c.s===v.cat)?v.cat:'news';
+    if(okUrl(u)){$('fSu').value=u;$('fSn').value=srcName(u)}
+    dirty=true;$('iM').textContent='Draft ready below ✓ Review it, then click Publish.';$('edH').scrollIntoView({behavior:'smooth'});
+  }catch(e){$('iM').textContent=e?.code==='rate_limited'?'Too many requests — try again in a minute.':'Couldn’t write the draft. Try again, or queue the link.'}
+  b.disabled=false;
+}
+
+function norm(id,v){const d={id};return {id:d.id,title:String(v.title||'Untitled'),cat:String(v.cat||'news'),author:String(v.author||''),excerpt:String(v.excerpt||''),body:String(v.body||''),featured:!!v.featured,hasImage:!!v.hasImage,srcName:String(v.sourceName||''),srcUrl:/^https:\/\//.test(v.sourceUrl||'')?String(v.sourceUrl):'',createdAt:+v.createdAt||0,updatedAt:+v.updatedAt||0}}
+
+async function exportPosts(){
+  let dl=null;try{dl=await claude.use('downloads')}catch(e){}
+  if(!dl){$('xM').textContent='Downloads aren’t available here.';return}
+  const out={updated:new Date().toISOString(),settings,posts:posts.map(p=>{const o={id:p.id,title:p.title,cat:p.cat,author:p.author,excerpt:p.excerpt,body:p.body,featured:p.featured,createdAt:p.createdAt,updatedAt:p.updatedAt};if(p.srcName)o.sourceName=p.srcName;if(p.srcUrl)o.sourceUrl=p.srcUrl;return o})};
+  try{await dl.save({filename:'posts.json',data:JSON.stringify(out)});$('xM').textContent='Downloaded ✓ ('+posts.length+' posts)'}catch(e){$('xM').textContent='Download was cancelled or blocked.'}
+}
+
+function route(force){
+  if(!force&&$('vAdmin').contains(document.activeElement)&&!$('vAdmin').classList.contains('hide'))return;
+  const h=location.hash.slice(1);
+  if(h==='admin'&&!force&&dirty&&!$('vAdmin').classList.contains('hide'))return;
+  if(h==='admin'){nav('admin');admin();return}
+  if(h==='about-us'){nav('about');show('vAbout');$('abSoc').innerHTML=socials('btn pri');$('side3').innerHTML=side();document.title='About Us — MS UPDATE';return}
+  if(h.startsWith('p-')){const p=posts.find(x=>x.id===h.slice(2));nav(p?.cat);if(p){article(p);document.title=p.title+' — MS UPDATE';return}}
+  document.title='MS UPDATE';
+  if(h.startsWith('c-')){const c=catOf(h.slice(2));nav(c.s);home(posts.filter(p=>p.cat===c.s),c.n,false);return}
+  if(h.startsWith('a-')){nav('');const [y,m]=h.slice(2).split('-').map(Number);home(posts.filter(p=>{const d=new Date(p.createdAt);return d.getFullYear()===y&&d.getMonth()+1===m}),'Archive: '+new Date(y,m-1,1).toLocaleDateString('en-GB',{month:'long',year:'numeric'}),false);return}
+  nav('home');
+  if(query){const q=query.toLowerCase();home(posts.filter(p=>(p.title+' '+p.excerpt+' '+p.body).toLowerCase().includes(q)),'Search results for “'+query+'”',true);return}
+  home(posts,'Latest updates',true);
+}
+let lastHash=location.hash;
+addEventListener('hashchange',()=>{shown=PAGE;if(!location.hash.startsWith('#p-')&&location.hash!==lastHash)query='';lastHash=location.hash;scrollTo(0,0);route(true)});
+$('srch').onsubmit=e=>{e.preventDefault();query=$('q').value.trim();shown=PAGE;if(location.hash&&location.hash!=='#home'){location.hash='home'}else route()};
+$('more').onclick=()=>{shown+=PAGE;route()};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-edit]');if(a)editing=a.dataset.edit});
+
+function status(t){$('status').classList.toggle('hide',!t);$('statusTxt').textContent=t||''}
+route();
+status('Loading the latest updates…');
+(async()=>{
+  try{[db,user]=await Promise.all([claude.use('db'),claude.use('user')])}catch(e){}
+  if(user){try{editor=!!(await user.canEdit())}catch(e){}}
+  if(!db){
+    try{const r=await fetch('posts.json',{cache:'no-store'});const j=await r.json();settings=j.settings&&typeof j.settings==='object'?j.settings:{};
+      posts=(Array.isArray(j.posts)?j.posts:[]).map(v=>norm(String(v.id||''),{...v,hasImage:false})).filter(p=>/^[a-z0-9-]+$/i.test(p.id)).sort((a,b)=>b.createdAt-a.createdAt);
+      if(settings.tagline)$('tagline').textContent=String(settings.tagline);if(settings.about)$('about').textContent=String(settings.about);status('')}
+    catch(e){status('Updates can’t be loaded right now. Please try again shortly.')}
+    route();return}
+  const timer=setTimeout(()=>status('Updates can’t be reached right now — they may be out of date.'),10000);
+  db.collection('posts').orderBy('createdAt','desc').onSnapshot(s=>{
+    posts=s.docs.map(d=>norm(d.id,d.data()));
+    if(!s.metadata.fromCache){clearTimeout(timer);status('')}
+    route();
+  },()=>{clearTimeout(timer);status('Updates are unavailable right now.')});
+  if(editor)db.collection('imports').orderBy('createdAt','desc').limit(15).onSnapshot(s=>{imports=s.docs.map(d=>{const v=d.data();return {id:d.id,url:String(v.url||''),status:String(v.status||'queued'),note:String(v.note||''),postId:String(v.postId||'')}});renderImports()},()=>{});
+  db.doc('site/settings').onSnapshot(s=>{settings=s.exists?s.data():{};if(settings.tagline)$('tagline').textContent=settings.tagline;if(settings.about)$('about').textContent=settings.about;route()},()=>{});
+})();
+}
+</script>
+</body>
+</html>
