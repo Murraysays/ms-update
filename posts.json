@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:38:55+00:00",
+ "updated": "2026-12-06T09:51:52Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -12,6 +12,19 @@
  },
  "posts": [
   {
+   "id": "mxbnw5kwsiuuy",
+   "title": "FEMI BEWAJI FOUNDATION UNDERGRADUATE SCHOLARSHIP",
+   "cat": "scholarships",
+   "author": "MURRAYSAYS",
+   "excerpt": "UNDERGRADUATE SCHOLARSHIP",
+   "body": "\n ELIGIBILITY\n• Must be enrolled in a recognised Nigerian university, polytechnic, or college of education.\n• GPA of 3.5 on a 5.0 scale or equivalent \n\n BENEFITS\n• Full Tuition Scholarship.\n• Accommodation and Learning Materials.\n\n 📅 DEADLINE\n January 8th, 2027\n\nAPPLY HERE\nhttps://femibewajifoundation.org/apply\n",
+   "featured": false,
+   "createdAt": 1796550686528,
+   "updatedAt": 1796550686528,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
+  {
    "id": "mx9dyyjq46tfi",
    "title": "2027 Mono Fellowship Programme",
    "cat": "jobs",
@@ -21,6 +34,7 @@
    "featured": false,
    "createdAt": 1796413088870,
    "updatedAt": 1796413088870,
+   "sourceName": "",
    "sourceUrl": "https://t.co/klLR916Azn"
   },
   {
