@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:52:16.316335+00:00",
+ "updated": "2026-12-06T16:04:24.200176+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxc177h7i5qs4",
+   "title": "NELFUND Update",
+   "cat": "news",
+   "author": "MURRAYSAYS",
+   "excerpt": "UNILAG",
+   "body": "The University has received NELFUND disbursements for 6,334 students, and the accounts of the beneficiaries have been credited. Disbursements for an additional 2,600 students are still being awaited.\n\nStudents are therefore advised to remain calm and exercise patience as efforts continue to resolve outstanding issues.\n\nThe University remains committed to ensuring a smooth and seamless registration exercise for all students.\n\n Head, Communication Unit,\n University of Lagos \n Saturday, December 5, 2026",
+   "featured": false,
+   "createdAt": 1796573037211,
+   "updatedAt": 1796573037211,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "mxc0rn2c9s5ns",
    "title": "IMPORTANT UPDATE ON UNILAG'S COURSE REGISTRATION",
