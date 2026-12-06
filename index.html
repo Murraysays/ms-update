@@ -84,7 +84,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;font-size:16px}
 .status{background:#fff7d6;color:#5a4500;font-size:15px;padding:10px 0}
 :root[data-theme=dark] .status{background:#3a3210;color:#f3e3a0}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .status{background:#3a3210;color:#f3e3a0}}
-main{padding:28px 0 56px}
+main.wrap{padding-top:clamp(28px,4vw,44px);padding-bottom:56px}
 .lead{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;margin-bottom:40px}
 .cov{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--g)}
 .cov svg,.cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
@@ -103,7 +103,7 @@ main{padding:28px 0 56px}
 .sec::after{content:"";flex:1;height:3px;background:var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
 .card{text-decoration:none;display:flex;flex-direction:column;gap:8px}
-.card h3{font-size:19px;font-weight:700}.nocat .cat{display:none}
+.card h3{font-size:19px;font-weight:700}
 .card p{margin:0;color:var(--mute);font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .empty{background:var(--paper);border-radius:8px;padding:36px;text-align:center;color:var(--mute)}
 .empty h3{color:var(--ink);font-size:22px;margin-bottom:6px}
@@ -338,7 +338,7 @@ function home(list,title,isHome){
     $('lead').innerHTML='<a class="big" href="#p-'+esc(lead.id)+'"><div class="cov">'+cover(lead)+'</div><h2>'+esc(lead.title)+'</h2><p>'+esc(lead.excerpt)+'</p><span class="cat" style="background:'+c.c+'">'+esc(c.n)+'</span> <span class="meta">&nbsp;'+fmt(lead.createdAt)+' · '+esc(lead.author||'MS UPDATE')+'</span></a><div class="tops"><h3>Top stories</h3>'+tops.map(p=>{loadImg(p);return '<a href="#p-'+esc(p.id)+'"><div class="cov">'+cover(p,1)+'</div><div><span class="cat" style="background:'+catOf(p.cat).c+'">'+esc(catOf(p.cat).n)+'</span><h4>'+esc(p.title)+'</h4><span class="meta">'+fmt(p.createdAt)+'</span></div></a>'}).join('')+'</div>';
   }
   $('lead').classList.toggle('hide',!lead);
-  $('listTitle').textContent=title;$('listTitle').classList.toggle('hide',!title);$('grid').classList.toggle('nocat',!isHome&&!title);
+  $('listTitle').textContent=title;$('listTitle').classList.toggle('hide',!title);
   const g=isHome&&!query?rest.slice(4):rest;
   $('grid').innerHTML=g.slice(0,shown).map(card).join('')||'<div class="empty" style="grid-column:1/-1"><h3>'+(posts.length?'Nothing here yet':'No updates published yet')+'</h3><p>'+(editor?'Click “✎ Write” to publish your first update.':'Check back soon for fresh news and updates.')+'</p>'+(editor&&!posts.length?'<a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#admin">Write your first post</a>':'')+'</div>';
   $('more').classList.toggle('hide',g.length<=shown);
