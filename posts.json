@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:43:53+00:00",
+ "updated": "2026-12-06T14:16:28.827489+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -21,8 +21,10 @@
    "featured": false,
    "createdAt": 1796563875465,
    "updatedAt": 1796564587685,
+   "imageAsset": "0c8c03a96c925a64da5d7a1b6fc15470",
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "image": "images/0c8c03a96c925a64da5d7a1b6fc15470.jpg"
   },
   {
    "id": "mxbve181nzdc1",
@@ -73,7 +75,6 @@
    "featured": false,
    "createdAt": 1796413088870,
    "updatedAt": 1796413088870,
-   "sourceName": "",
    "sourceUrl": "https://t.co/klLR916Azn"
   },
   {
