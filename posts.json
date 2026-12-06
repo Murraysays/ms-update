@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:27:45Z",
+ "updated": "2026-12-06T13:31:43Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxbvqu89gnw4h",
+   "title": "NOTICE OF POWER OUTAGE ON CAMPUS",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "The University has been relying on generator power, which can only supply electricity to limited areas of the campus.",
+   "body": "This is to inform the University community that the University's 10MVA, 33/11kV power transformer tripped in the early hours of Sunday, December 6, 2026.\n\nConsequently, the University has been relying on generator power, which can only supply electricity to limited areas of the campus.\n\nThe University has contacted Eko Electricity Distribution Company (EKEDC) to facilitate the restoration of electricity as soon as possible.\n\nThe University regrets any inconvenience this disruption may cause and appreciates the patience, understanding and cooperation of all members of the University community.",
+   "featured": false,
+   "createdAt": 1796563875465,
+   "updatedAt": 1796563875465,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "mxbve181nzdc1",
    "title": "IMPORTANT NOTICE: EXTENSION OF REGISTRATION DEADLINE",
