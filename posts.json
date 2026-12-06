@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:58:44Z",
+ "updated": "2026-12-06T13:21:44.281773+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxbve181nzdc1",
+   "title": "IMPORTANT NOTICE: EXTENSION OF REGISTRATION DEADLINE",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "EXTENSION OF REGISTRATION DEADLINE",
+   "body": "The Vice-Chancellor has approved an extension of the ongoing registration exercise in consideration of the challenges faced by students.\n\nWe encourage all students, especially those yet to complete their registration, to take advantage of this extension and ensure they complete the process.\n\nThank you for your patience and understanding.",
+   "featured": false,
+   "createdAt": 1796563278001,
+   "updatedAt": 1796563278001,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "mxbo4z60okn3h",
    "title": "50 JAMB likely  Questions on Wounds to Wings",
