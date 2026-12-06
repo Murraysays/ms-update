@@ -279,7 +279,9 @@ const ICON={
  badge:'<path d="M0 -90 L75 -60 V5 Q75 65 0 95 Q-75 65 -75 5 V-60Z" fill="#fff"/><path d="M-25 -55 V55" stroke="#008751" stroke-width="0"/><rect x="-45" y="-35" width="30" height="70" fill="#008751"/><rect x="15" y="-35" width="30" height="70" fill="#008751"/><path d="M-60 60 Q0 90 60 60" stroke="#fdd80a" stroke-width="8" fill="none"/>',
  chip:'<rect x="-65" y="-65" width="130" height="130" rx="16" fill="#fff"/><rect x="-32" y="-32" width="64" height="64" rx="8" fill="#fdd80a"/><path d="M-40 -65 V-90 M0 -65 V-90 M40 -65 V-90 M-40 65 V90 M0 65 V90 M40 65 V90 M-65 -40 H-90 M-65 0 H-90 M-65 40 H-90 M65 -40 H90 M65 0 H90 M65 40 H90" stroke="#fff" stroke-width="9" stroke-linecap="round"/>'};
 function cover(p,small){
+  if(p.imageAsset&&!STANDALONE)return '<img alt="" src="/_blob/'+p.imageAsset+'">';
   if(p.hasImage&&imgs[p.id])return '<img alt="" src="'+esc(imgs[p.id])+'">';
+  if(p.image)return '<img alt="" src="'+p.image+'">';
   if(p.cat==='unilag')return '<img alt="University of Lagos main gate" src="unilag.jpg" loading="lazy">';
   const c=catOf(p.cat),h=[...String(p.id)].reduce((a,ch)=>a*31+ch.charCodeAt(0)>>>0,7),ang=h%40-20,x=560+h%120;
   return '<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g'+esc(p.id)+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c.c+'"/><stop offset="1" stop-color="#0e2a45"/></linearGradient></defs><rect width="800" height="450" fill="url(#g'+esc(p.id)+')"/><g opacity=".1" transform="rotate('+ang+' 400 225)">'+Array.from({length:9},(_,i)=>'<rect x="'+(i*110-120)+'" y="-200" width="44" height="850" fill="#fff"/>').join('')+'</g><circle cx="'+x+'" cy="230" r="170" fill="#fff" opacity=".08"/><ellipse cx="'+x+'" cy="380" rx="150" ry="22" fill="#000" opacity=".25"/><g transform="translate('+x+' 220) scale(1.35)">'+ICON[c.i]+'</g>'+(small?'':'<text x="48" y="390" font-family="Archivo" font-weight="900" font-size="44" fill="#fdd80a">MS <tspan fill="#87ceeb">UPDATE</tspan></text><rect x="48" y="405" width="120" height="6" fill="#fdd80a"/>')+'</svg>';
@@ -345,7 +347,7 @@ function home(list,title,isHome){
 
 function article(p){
   show('vPost');loadImg(p);const c=catOf(p.cat),i=posts.indexOf(p),prev=posts[i+1],next=posts[i-1];
-  const sb=String(settings.shareBase||''),url=(STANDALONE?location.href.split('#')[0]:(/^https:\/\/[^\s#]+$/.test(sb)?sb:SITE))+'#p-'+p.id,t=encodeURIComponent(p.title+' — MS UPDATE'),u=encodeURIComponent(url);
+  const sb=String(settings.shareBase||''),url=STANDALONE?location.href.split('#')[0].replace(/p\/[a-z0-9-]+\/?$/i,'')+'p/'+p.id+'/':(/^https:\/\/[^\s#]+$/.test(sb)?sb:SITE)+'#p-'+p.id,t=encodeURIComponent(p.title+' — MS UPDATE'),u=encodeURIComponent(url);
   const rel=posts.filter(x=>x.cat===p.cat&&x!==p).slice(0,3);
   $('art').innerHTML='<div class="crumb"><a href="#home">Home</a> › <a href="#c-'+c.s+'">'+esc(c.n)+'</a></div><span class="cat" style="background:'+c.c+'">'+esc(c.n)+'</span><h1>'+esc(p.title)+'</h1><div class="meta"><span>'+fmt(p.createdAt)+'</span><span>By '+esc(p.author||'MS UPDATE')+'</span>'+(p.updatedAt&&p.updatedAt-p.createdAt>36e5?'<span>Updated '+fmt(p.updatedAt)+'</span>':'')+'</div><div class="cov">'+cover(p)+'</div>'
   +'<div class="body">'+md(p.body)+'</div>'
@@ -386,29 +388,30 @@ function admin(){
   $('pf').addEventListener('input',()=>dirty=true);
   $('xD').onclick=exportPosts;
   if($('imp')){renderImports();$('iG').onclick=genDraft;$('iQ').onclick=queueLink}
-  if(p?.hasImage){loadImg(p);if(imgs[p.id])$('fIp').innerHTML='<img class="thumb" alt="" src="'+esc(imgs[p.id])+'"> <button type="button" class="btn dan" id="fIr" style="margin-top:8px">Remove image</button>'}
+  if(p?.imageAsset)$('fIp').innerHTML='<img class="thumb" alt="" src="/_blob/'+p.imageAsset+'"> <button type="button" class="btn dan" id="fIr" style="margin-top:8px">Remove image</button>';
+  else if(p?.hasImage){loadImg(p);if(imgs[p.id])$('fIp').innerHTML='<img class="thumb" alt="" src="'+esc(imgs[p.id])+'"> <button type="button" class="btn dan" id="fIr" style="margin-top:8px">Remove image</button>'}
   $('fIr')&&($('fIr').onclick=()=>{pendingImg='';$('fIp').innerHTML='<span class="meta">Image will be removed when you save.</span>'});
   $('fI').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const W=Math.min(1200,im.width),H=Math.round(im.height*W/im.width),cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,0,W,H);let q=.8,d=cv.toDataURL('image/jpeg',q);while(d.length>230000&&q>.3){q-=.1;d=cv.toDataURL('image/jpeg',q)}if(d.length>240000){$('fIp').textContent='That image is too large. Try a smaller one.';return}pendingImg=d;$('fIp').innerHTML='<img class="thumb" alt="" src="'+d+'">'};im.src=r.result};r.readAsDataURL(f)};
   $('fX')&&($('fX').onclick=()=>{editing=null;admin()});
   $('pf').onsubmit=async e=>{e.preventDefault();const b=$('fS');b.disabled=true;$('fM').textContent='Saving…';
     const id=p?.id||(Date.now().toString(36)+Math.random().toString(36).slice(2,7));const now=Date.now();
-    const hasImage=pendingImg===null?!!p?.hasImage:!!pendingImg;
-    const doc={title:$('fT').value.trim(),cat:$('fC').value,author:$('fA').value.trim()||'MS UPDATE',excerpt:$('fE').value.trim(),body:$('fB').value,featured:$('fF').checked,hasImage,sourceName:$('fSn').value.trim(),sourceUrl:/^https:\/\//.test($('fSu').value.trim())?$('fSu').value.trim():'',createdAt:p?.createdAt||now,updatedAt:now};
+    let hasImage=pendingImg===null?!!p?.hasImage:false,imageAsset=pendingImg===null?(p?.imageAsset||''):'';
+    const doc={title:$('fT').value.trim(),cat:$('fC').value,author:$('fA').value.trim()||'MS UPDATE',excerpt:$('fE').value.trim(),body:$('fB').value,featured:$('fF').checked,hasImage,imageAsset,sourceName:$('fSn').value.trim(),sourceUrl:/^https:\/\//.test($('fSu').value.trim())?$('fSu').value.trim():'',createdAt:p?.createdAt||now,updatedAt:now};
     try{
-      if(pendingImg){await db.doc('images/'+id).set({src:pendingImg});imgs[id]=pendingImg}
-      else if(pendingImg===''){await db.doc('images/'+id).delete();delete imgs[id]}
+      if(pendingImg){const aid=await toAsset(pendingImg);if(aid){doc.imageAsset=aid;doc.hasImage=false}else{await db.doc('images/'+id).set({src:pendingImg});imgs[id]=pendingImg;doc.hasImage=true}}
+      if(pendingImg!==null&&p?.hasImage&&!doc.hasImage){try{await db.doc('images/'+id).delete()}catch(e){}delete imgs[id]}
       if(doc.featured)for(const o of posts.filter(o=>o.featured&&o.id!==id))await db.doc('posts/'+o.id).update({featured:false});
-      await db.doc('posts/'+id).set(doc);editing=null;dirty=false;location.hash='p-'+id;
+      await db.doc('posts/'+id).set(doc);editing=null;dirty=false;syncSites();location.hash='p-'+id;
     }catch(err){$('fM').textContent=err?.code==='quota_exceeded'?'Storage is full — delete some old posts or images.':'Could not save. Only editors can publish.';b.disabled=false}};
   $('vAdmin').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{editing=b.dataset.e;admin();scrollTo(0,0)});
   $('vAdmin').querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const x=posts.find(y=>y.id===b.dataset.d);
     $('dlg').innerHTML='<div class="dlg"><div><h3>Delete this post?</h3><p>“'+esc(x.title)+'” will be removed for everyone. This cannot be undone.</p><div class="acts" style="display:flex;gap:10px"><button class="btn dan" id="dY">Delete</button><button class="btn" id="dN">Cancel</button></div></div></div>';
     $('dN').onclick=()=>$('dlg').innerHTML='';
-    $('dY').onclick=async()=>{try{await db.doc('posts/'+x.id).delete();if(x.hasImage)await db.doc('images/'+x.id).delete()}catch(e){}$('dlg').innerHTML=''}});
+    $('dY').onclick=async()=>{try{await db.doc('posts/'+x.id).delete();if(x.hasImage)await db.doc('images/'+x.id).delete();syncSites()}catch(e){}$('dlg').innerHTML=''}});
   const st=settings;$('sS').value=st.shareBase||'';$('sT').value=st.tagline||'';$('sA').value=st.about||'';['whatsapp','telegram','facebook','x','instagram'].forEach(k=>$('s_'+k).value=st[k]||'');
   $('sf').onsubmit=async e=>{e.preventDefault();const o={tagline:$('sT').value.trim(),about:$('sA').value.trim(),shareBase:$('sS').value.trim().replace(/#.*$/,'')};let bad=!!o.shareBase&&!/^https:\/\/\S+$/.test(o.shareBase);['whatsapp','telegram','facebook','x','instagram'].forEach(k=>{const v=$('s_'+k).value.trim();if(v&&!/^https:\/\//.test(v))bad=true;o[k]=v});
     if(bad){$('sM').textContent='Links must start with https://';return}
-    $('sM').textContent='Saving…';try{await db.doc('site/settings').set(o);$('sM').textContent='Saved ✓'}catch(_){$('sM').textContent='Could not save.'}};
+    $('sM').textContent='Saving…';try{await db.doc('site/settings').set(o);$('sM').textContent='Saved ✓';syncSites()}catch(_){$('sM').textContent='Could not save.'}};
 }
 
 const HOSTS={'jamb.gov.ng':'JAMB','waecnigeria.org':'WAEC','neco.gov.ng':'NECO','unilag.edu.ng':'UNILAG','nysc.gov.ng':'NYSC','nysc.org.ng':'NYSC','nuc.edu.ng':'NUC'};
@@ -445,12 +448,40 @@ async function genDraft(){
   b.disabled=false;
 }
 
-function norm(id,v){const d={id};return {id:d.id,title:String(v.title||'Untitled'),cat:String(v.cat||'news'),author:String(v.author||''),excerpt:String(v.excerpt||''),body:String(v.body||''),featured:!!v.featured,hasImage:!!v.hasImage,srcName:String(v.sourceName||''),srcUrl:/^https:\/\//.test(v.sourceUrl||'')?String(v.sourceUrl):'',createdAt:+v.createdAt||0,updatedAt:+v.updatedAt||0}}
+function norm(id,v){const d={id};return {id:d.id,title:String(v.title||'Untitled'),cat:String(v.cat||'news'),author:String(v.author||''),excerpt:String(v.excerpt||''),body:String(v.body||''),featured:!!v.featured,hasImage:!!v.hasImage,imageAsset:/^[a-f0-9]{16,64}$/.test(v.imageAsset||'')?String(v.imageAsset):'',image:/^images\/[a-f0-9]{16,64}\.(jpe?g|png|webp)$/.test(v.image||'')?String(v.image):'',srcName:String(v.sourceName||''),srcUrl:/^https:\/\//.test(v.sourceUrl||'')?String(v.sourceUrl):'',createdAt:+v.createdAt||0,updatedAt:+v.updatedAt||0}}
+
+const SYNC_ID='trig_01MK7pQyihYmCsjDVzqvcSVt';let syncT=null;
+function syncNote(t){let n=$('syncNote');if(!n){n=document.createElement('div');n.id='syncNote';n.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;background:#0e2a45;color:#fff;border-left:5px solid #fdd80a;border-radius:8px;padding:12px 16px;font-weight:600;max-width:min(92vw,520px);box-shadow:0 8px 24px rgba(0,0,0,.3)';document.body.appendChild(n)}n.textContent=t;clearTimeout(n._t);n._t=setTimeout(()=>n.remove(),9000)}
+function syncSites(){clearTimeout(syncT);syncT=setTimeout(async()=>{
+  let m=null;try{m=await claude.use('mcp')}catch(e){}
+  if(!m){syncNote('Saved. Your website will update at the next scheduled check.');return}
+  try{await m.callTool('Claude Code Remote','fire_trigger',{trigger_id:SYNC_ID});syncNote('Saved ✓ Updating your website now — it will show in about 2–5 minutes.')}
+  catch(e){const c=e&&e.code;syncNote(c==='approval_required'||c==='not_in_manifest'?'Saved. To update your website instantly, click Allow when Claude asks for permission (next time you publish).':'Saved. Couldn’t start the website update right now; it will update at the next scheduled check.')}
+},1500)}
+
+async function toAsset(dataUrl){
+  let a=null;try{a=await claude.use('assets')}catch(e){}
+  if(!a)return '';
+  try{const m=dataUrl.match(/^data:([^;]+);base64,(.*)$/);const bin=atob(m[2]);const u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);const blob=new Blob([u8],{type:m[1]});const r=await a.upload(blob);return /^[a-f0-9]{16,64}$/.test(r&&r.id||'')?r.id:''}catch(e){return ''}
+}
+let migrated=false;
+async function migrateImages(){
+  if(migrated||!editor||!db)return;migrated=true;
+  for(const p of posts.filter(p=>p.hasImage&&!p.imageAsset)){
+    try{const s=await db.doc('images/'+p.id).get();const v=s.exists&&s.data().src;
+      if(typeof v!=='string'||!/^data:image\/(jpeg|png|webp);base64,/.test(v))continue;
+      const aid=await toAsset(v);if(!aid)return;
+      await db.doc('posts/'+p.id).update({imageAsset:aid,hasImage:false});
+      try{await db.doc('images/'+p.id).delete()}catch(e){}
+      syncSites();
+    }catch(e){}
+  }
+}
 
 async function exportPosts(){
   let dl=null;try{dl=await claude.use('downloads')}catch(e){}
   if(!dl){$('xM').textContent='Downloads aren’t available here.';return}
-  const out={updated:new Date().toISOString(),settings,posts:posts.map(p=>{const o={id:p.id,title:p.title,cat:p.cat,author:p.author,excerpt:p.excerpt,body:p.body,featured:p.featured,createdAt:p.createdAt,updatedAt:p.updatedAt};if(p.srcName)o.sourceName=p.srcName;if(p.srcUrl)o.sourceUrl=p.srcUrl;return o})};
+  const out={updated:new Date().toISOString(),settings,posts:posts.map(p=>{const o={id:p.id,title:p.title,cat:p.cat,author:p.author,excerpt:p.excerpt,body:p.body,featured:p.featured,createdAt:p.createdAt,updatedAt:p.updatedAt};if(p.imageAsset)o.imageAsset=p.imageAsset;if(p.srcName)o.sourceName=p.srcName;if(p.srcUrl)o.sourceUrl=p.srcUrl;return o})};
   try{await dl.save({filename:'posts.json',data:JSON.stringify(out)});$('xM').textContent='Downloaded ✓ ('+posts.length+' posts)'}catch(e){$('xM').textContent='Download was cancelled or blocked.'}
 }
 
@@ -488,7 +519,7 @@ status('Loading the latest updates…');
     route();return}
   const timer=setTimeout(()=>status('Updates can’t be reached right now — they may be out of date.'),10000);
   db.collection('posts').orderBy('createdAt','desc').onSnapshot(s=>{
-    posts=s.docs.map(d=>norm(d.id,d.data()));
+    posts=s.docs.map(d=>norm(d.id,d.data()));if(!s.metadata.fromCache)setTimeout(migrateImages,1500);
     if(!s.metadata.fromCache){clearTimeout(timer);status('')}
     route();
   },()=>{clearTimeout(timer);status('Updates are unavailable right now.')});
