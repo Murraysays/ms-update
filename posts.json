@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:16:28.827489+00:00",
+ "updated": "2026-12-06T15:52:16.316335+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxc0rn2c9s5ns",
+   "title": "IMPORTANT UPDATE ON UNILAG'S COURSE REGISTRATION",
+   "cat": "unilag",
+   "author": "MURRAYSAYS",
+   "excerpt": "Notice to all staylites and returning undergraduate students",
+   "body": "The Vice-Chancellor has approved an extension of the course registration deadline.\n\nAll staylites and returning undergraduate students are advised to log in to their student portals and take advantage of this extension to complete their course registration.\n\nPayment deadline – December 18, 2026.\n\nCourse Registration deadline – December 20, 2026.\n\nCourse Editing deadline – December 21, 2026.",
+   "featured": false,
+   "createdAt": 1796572310916,
+   "updatedAt": 1796572310916,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "mxbvqu89gnw4h",
    "title": "NOTICE OF POWER OUTAGE ON CAMPUS",
