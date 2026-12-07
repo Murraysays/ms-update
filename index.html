@@ -294,7 +294,11 @@ async function loadImg(p){
 const card=p=>{loadImg(p);const c=catOf(p.cat);return '<a class="card" href="#p-'+esc(p.id)+'"><div class="cov">'+cover(p,1)+'</div><span><span class="cat" style="background:'+c.c+'">'+esc(c.n)+'</span></span><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt)+'</p><span class="meta">'+fmt(p.createdAt)+(p.srcName?' · via '+esc(p.srcName):'')+'</span></a>'};
 
 function md(src){
-  const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  const lnk=(href,label)=>'<a href="'+href+'" target="_blank" rel="noopener noreferrer">'+label+'</a>';
+  const inl=t=>{const L=[];let x=String(t).replace(/\[([^\]]+)\]\(((?:https?:\/\/|www\.)[^\s)]+)\)/gi,(m,a,u)=>{L.push([a,u]);return '\u0001'+(L.length-1)+'\u0001'});
+    x=esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+    x=x.replace(/(^|[\s(>"'])((?:https?:\/\/|www\.)[^\s<]+|(?:[a-z0-9-]+\.)+(?:ng|com|org|net|edu|gov|io|info|co|uk)(?:\/[^\s<]*)?)/gi,(m,pre,u)=>{let tail='';while(/[.,;:!?)\]]$/.test(u)){tail=u.slice(-1)+tail;u=u.slice(0,-1)}return pre+lnk(/^https?:\/\//i.test(u)?u:'https://'+u,u)+tail});
+    return x.replace(/\u0001(\d+)\u0001/g,(m,i)=>{const u=L[i][1];return lnk(esc(/^https?:\/\//i.test(u)?u:'https://'+u),esc(L[i][0]))})};
   return String(src||'').replace(/\r/g,'').split(/\n{2,}/).map(b=>{
     b=b.trim();if(!b)return '';
     if(b.startsWith('## '))return '<h2>'+inl(b.slice(3))+'</h2>';
