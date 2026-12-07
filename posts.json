@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:22:31.695985+00:00",
+ "updated": "2026-12-07T13:33:05.536861+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxdb8h9omsjyi",
+   "title": "2026/2027 UNILAG Matriculation Ceremony",
+   "cat": "unilag",
+   "author": "MURRAYSAYS",
+   "excerpt": "Matriculation Venue",
+   "body": "\n\nThe Matriculation Ceremony for the newly admitted students for the 2026/2027 academic session will hold as follows:\n\nDate: Friday, December 18, 2026\n\nVenue: Jelili Adebisi Omotola Halls (Multipurpose Halls), UNILAG \n\nTime: 9:00a.m.\n\nAll newly admitted students are expected to be punctual.",
+   "featured": false,
+   "createdAt": 1796650358892,
+   "updatedAt": 1796650358892,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "mxczollz1kvkg",
    "title": "STEPS TO REGISTER 2027 JAMB WITHOUT STRESS",
