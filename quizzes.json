@@ -1,57 +1,1695 @@
-{"updated":"2026-12-08","courses":[
-{"code":"GST 111","id":"gst111","title":"Communication in English","color":"#1683c4","questions":[
-{"q":"Which of these is NOT one of the four basic language skills?","o":["Listening","Speaking","Reading","Translating"],"a":3,"e":"The four basic language skills are listening, speaking, reading and writing."},
-{"q":"Choose the correctly spelt word.","o":["Acommodate","Accommodate","Accomodate","Acomodate"],"a":1,"e":"'Accommodate' has a double 'c' and a double 'm'."},
-{"q":"The sentence that states the main idea of a paragraph is called the:","o":["Topic sentence","Concluding sentence","Supporting sentence","Transitional sentence"],"a":0,"e":"The topic sentence carries the main idea; other sentences support or develop it."},
-{"q":"Change to the passive voice: 'The lecturer marked the scripts.'","o":["The scripts are marked by the lecturer.","The scripts were marked by the lecturer.","The lecturer was marking the scripts.","The scripts had marked the lecturer."],"a":1,"e":"The verb is in the simple past ('marked'), so the passive is 'were marked'."},
-{"q":"Skimming a text is mainly used to:","o":["Find one specific detail","Memorise every line","Get the general idea quickly","Check spelling errors"],"a":2,"e":"Skimming means reading quickly for the gist; scanning is searching for a specific detail."},
-{"q":"Which word is closest in meaning to 'diligent'?","o":["Lazy","Hardworking","Careless","Talkative"],"a":1,"e":"A diligent person is careful and hardworking."},
-{"q":"Which sentence is grammatically correct?","o":["Neither of the students have submitted the assignment.","Neither of the students has submitted the assignment.","Neither of the student has submitted the assignment.","Neither of the students are submitting the assignment."],"a":1,"e":"'Neither' is singular, so it takes the singular verb 'has'."},
-{"q":"The study of speech sounds is called:","o":["Morphology","Syntax","Phonetics","Semantics"],"a":2,"e":"Phonetics studies speech sounds; morphology studies word structure, syntax sentence structure and semantics meaning."},
-{"q":"In a formal letter that begins 'Dear Sir/Madam', the usual closing is:","o":["Yours sincerely","Yours faithfully","Best wishes","Cheers"],"a":1,"e":"'Yours faithfully' is used when the recipient is not addressed by name."},
-{"q":"In the sentence 'She spoke quickly', the word 'quickly' is a/an:","o":["Adjective","Adverb","Noun","Preposition"],"a":1,"e":"'Quickly' describes how she spoke, so it modifies a verb: an adverb."}]},
-{"code":"GST 112","id":"gst112","title":"Nigerian Peoples and Culture","color":"#0f7a55","questions":[
-{"q":"Nigeria gained independence from Britain on:","o":["1 October 1960","1 October 1963","12 June 1960","29 May 1960"],"a":0,"e":"Nigeria became independent on 1 October 1960."},
-{"q":"The Northern and Southern Protectorates were amalgamated in 1914 by:","o":["Sir Hugh Clifford","Lord Frederick Lugard","Sir Arthur Richards","Sir John Macpherson"],"a":1,"e":"Lord Lugard carried out the 1914 amalgamation and became the first Governor-General."},
-{"q":"Nigeria became a republic in:","o":["1960","1963","1966","1979"],"a":1,"e":"Nigeria became a republic on 1 October 1963."},
-{"q":"Which are the three largest ethnic groups in Nigeria?","o":["Hausa-Fulani, Yoruba and Igbo","Ijaw, Tiv and Kanuri","Edo, Efik and Nupe","Ibibio, Urhobo and Idoma"],"a":0,"e":"Hausa-Fulani, Yoruba and Igbo are the three largest ethnic groups."},
-{"q":"The ancient Nok culture is best known for its:","o":["Bronze heads","Terracotta sculptures","Rock paintings","Ivory masks"],"a":1,"e":"Nok culture is famous for its terracotta (baked clay) figures."},
-{"q":"How many states does Nigeria have, apart from the Federal Capital Territory?","o":["30","34","36","37"],"a":2,"e":"Nigeria has 36 states plus the Federal Capital Territory, Abuja."},
-{"q":"The Benin Kingdom is world-famous for its:","o":["Terracotta figures","Bronze and brass castings","Textile weaving","Stone monoliths"],"a":1,"e":"The Benin Bronzes are brass and bronze castings from the Benin Kingdom."},
-{"q":"The Nigerian Civil War took place between:","o":["1960 and 1963","1966 and 1968","1967 and 1970","1970 and 1975"],"a":2,"e":"The Civil War lasted from July 1967 to January 1970."},
-{"q":"The constitution currently in force in Nigeria is the:","o":["1963 Constitution","1979 Constitution","1989 Constitution","1999 Constitution"],"a":3,"e":"Nigeria is governed by the 1999 Constitution (as amended)."},
-{"q":"The seat of the Federal Government officially moved from Lagos to Abuja in:","o":["1976","1987","1991","1999"],"a":2,"e":"The capital officially moved to Abuja on 12 December 1991."}]},
-{"code":"GST 212","id":"gst212","title":"Philosophy, Logic and Human Existence","color":"#5b4bb7","questions":[
-{"q":"The word 'philosophy' literally means:","o":["Study of God","Love of wisdom","Science of reasoning","Search for truth"],"a":1,"e":"From the Greek 'philos' (love) and 'sophia' (wisdom)."},
-{"q":"The branch of philosophy that studies knowledge is:","o":["Metaphysics","Ethics","Epistemology","Aesthetics"],"a":2,"e":"Epistemology asks what knowledge is and how we come to know."},
-{"q":"The branch of philosophy that studies the nature of reality is:","o":["Metaphysics","Logic","Ethics","Epistemology"],"a":0,"e":"Metaphysics deals with being, existence and reality."},
-{"q":"Ethics is mainly concerned with:","o":["Beauty and art","Right and wrong conduct","Rules of grammar","Physical nature"],"a":1,"e":"Ethics studies morality: what is right, wrong, good or bad."},
-{"q":"'All men are mortal; Socrates is a man; therefore Socrates is mortal' is an example of:","o":["Inductive reasoning","Deductive reasoning","A fallacy","An analogy"],"a":1,"e":"It is a deductive argument (a syllogism): the conclusion follows necessarily from the premises."},
-{"q":"An argument in which the conclusion must be true if the premises are true is called:","o":["Valid","Sound","Strong","Cogent"],"a":0,"e":"Validity is about form: true premises would guarantee a true conclusion."},
-{"q":"A valid argument whose premises are all actually true is:","o":["Invalid","Weak","Sound","Circular"],"a":2,"e":"Sound = valid + all premises true."},
-{"q":"Attacking the person instead of their argument is the fallacy of:","o":["Straw man","Ad hominem","Begging the question","Red herring"],"a":1,"e":"Ad hominem means 'to the person'."},
-{"q":"'Cogito, ergo sum' (I think, therefore I am) was said by:","o":["Plato","Aristotle","René Descartes","Immanuel Kant"],"a":2,"e":"René Descartes wrote it in the 17th century."},
-{"q":"Inductive reasoning moves from:","o":["General principles to particular cases","Particular observations to a general conclusion","Opinions to facts","Questions to answers"],"a":1,"e":"Induction generalises from specific observations; its conclusions are probable, not certain."}]},
-{"code":"GST 312","id":"gst312","title":"Peace and Conflict Resolution","color":"#c2410c","questions":[
-{"q":"'Negative peace' refers to:","o":["The absence of direct violence","Peace imposed by force","Social justice for all","A peace treaty"],"a":0,"e":"Negative peace is the absence of direct violence; positive peace adds justice and cooperation."},
-{"q":"The ideas of positive peace, negative peace and structural violence are associated with:","o":["Karl Marx","Johan Galtung","Thomas Hobbes","Kofi Annan"],"a":1,"e":"Norwegian scholar Johan Galtung developed these concepts."},
-{"q":"In mediation, the third party:","o":["Makes a binding decision","Helps the parties reach their own agreement","Represents one side","Punishes the offender"],"a":1,"e":"A mediator facilitates; the parties decide."},
-{"q":"How does arbitration differ from mediation?","o":["There is no third party","The third party gives a binding decision","Only governments can use it","It is always secret"],"a":1,"e":"An arbitrator hears both sides and makes a decision the parties agree to accept."},
-{"q":"Harm caused by unjust social structures, such as poverty and inequality, is called:","o":["Direct violence","Structural violence","Cultural relativism","Civil disobedience"],"a":1,"e":"Structural violence is built into social systems rather than committed by one person."},
-{"q":"Direct discussion between conflicting parties to reach agreement is:","o":["Negotiation","Litigation","Arbitration","Adjudication"],"a":0,"e":"Negotiation needs no third party."},
-{"q":"ECOWAS stands for:","o":["Economic Council of West African States","Economic Community of West African States","East and Central Organisation of West African States","Economic Commission of West African Societies"],"a":1,"e":"ECOWAS was founded in 1975 by the Treaty of Lagos."},
-{"q":"An 'early warning system' in conflict management aims to:","o":["Punish offenders quickly","Detect signs of conflict before it escalates","Announce the end of a war","Train soldiers"],"a":1,"e":"Early warning spots rising tension so action can be taken early."},
-{"q":"The United Nations was founded in:","o":["1919","1945","1960","1963"],"a":1,"e":"The UN was established in 1945 after the Second World War."},
-{"q":"Which statement about conflict is most accurate?","o":["It is always destructive","It only happens between countries","It is natural in human relations and can be managed","It can always be avoided"],"a":2,"e":"Conflict is part of human interaction; handled well, it can lead to positive change."}]},
-{"code":"ENT 211","id":"ent211","title":"Entrepreneurship and Innovation","color":"#a87400","questions":[
-{"q":"An entrepreneur is best described as someone who:","o":["Works only for the government","Spots an opportunity and takes risks to build a business","Avoids all forms of risk","Only buys and sells shares"],"a":1,"e":"Entrepreneurs identify opportunities and bear risk to create value."},
-{"q":"In a SWOT analysis, the letters stand for:","o":["Strengths, Weaknesses, Opportunities, Threats","Sales, Wages, Output, Taxes","Strategy, Work, Organisation, Time","Supply, Want, Order, Trade"],"a":0,"e":"SWOT looks at internal strengths and weaknesses and external opportunities and threats."},
-{"q":"The main purpose of a business plan is to:","o":["Register the business name","Set out the business's goals, strategy and finances","Pay taxes","Hire staff"],"a":1,"e":"A business plan guides the business and helps attract funding."},
-{"q":"Innovation means:","o":["Copying a competitor exactly","Creating a new or improved product, process or idea that adds value","Reducing staff","Lowering prices only"],"a":1,"e":"Innovation turns new ideas into value."},
-{"q":"A business owned by one person who has unlimited liability is a:","o":["Partnership","Public limited company","Sole proprietorship","Cooperative"],"a":2,"e":"The sole proprietor is personally liable for all the business's debts."},
-{"q":"SMEDAN stands for:","o":["Small and Medium Enterprises Development Agency of Nigeria","Society of Market Entrepreneurs and Dealers of Nigeria","Small Merchants Exchange and Development Authority of Nigeria","Skills Management and Enterprise Development Association of Nigeria"],"a":0,"e":"SMEDAN is the federal agency that supports small and medium businesses."},
-{"q":"A feasibility study is carried out to:","o":["Close down a business","Check whether a business idea is viable before starting","Advertise a product","Pay dividends"],"a":1,"e":"It tests the market, technical and financial viability of an idea."},
-{"q":"Which is an example of equity financing?","o":["A bank loan","Selling shares to investors","Using a credit card","Trade credit from suppliers"],"a":1,"e":"Equity financing gives investors part-ownership in exchange for funds."},
-{"q":"The economist known for the idea of 'creative destruction' is:","o":["Adam Smith","John Maynard Keynes","Joseph Schumpeter","Milton Friedman"],"a":2,"e":"Schumpeter described how innovation replaces old products and industries."},
-{"q":"A business reaches its break-even point when:","o":["Profit is at its highest","Total revenue equals total cost","Sales stop growing","Costs are zero"],"a":1,"e":"At break-even there is neither profit nor loss."}]}
-]}
+{
+"updated": "2026-12-08",
+"courses": [
+{
+"code": "GST 111",
+"id": "gst111",
+"title": "Communication in English",
+"color": "#1683c4",
+"questions": [
+{
+"q": "Which of these is NOT one of the four basic language skills?",
+"o": [
+"Listening",
+"Speaking",
+"Reading",
+"Translating"
+],
+"a": 3,
+"e": "The four basic language skills are listening, speaking, reading and writing."
+},
+{
+"q": "Choose the correctly spelt word.",
+"o": [
+"Acommodate",
+"Accommodate",
+"Accomodate",
+"Acomodate"
+],
+"a": 1,
+"e": "'Accommodate' has a double 'c' and a double 'm'."
+},
+{
+"q": "The sentence that states the main idea of a paragraph is called the:",
+"o": [
+"Topic sentence",
+"Concluding sentence",
+"Supporting sentence",
+"Transitional sentence"
+],
+"a": 0,
+"e": "The topic sentence carries the main idea; other sentences support or develop it."
+},
+{
+"q": "Change to the passive voice: 'The lecturer marked the scripts.'",
+"o": [
+"The scripts are marked by the lecturer.",
+"The scripts were marked by the lecturer.",
+"The lecturer was marking the scripts.",
+"The scripts had marked the lecturer."
+],
+"a": 1,
+"e": "The verb is in the simple past ('marked'), so the passive is 'were marked'."
+},
+{
+"q": "Skimming a text is mainly used to:",
+"o": [
+"Find one specific detail",
+"Memorise every line",
+"Get the general idea quickly",
+"Check spelling errors"
+],
+"a": 2,
+"e": "Skimming means reading quickly for the gist; scanning is searching for a specific detail."
+},
+{
+"q": "Which word is closest in meaning to 'diligent'?",
+"o": [
+"Lazy",
+"Hardworking",
+"Careless",
+"Talkative"
+],
+"a": 1,
+"e": "A diligent person is careful and hardworking."
+},
+{
+"q": "Which sentence is grammatically correct?",
+"o": [
+"Neither of the students have submitted the assignment.",
+"Neither of the students has submitted the assignment.",
+"Neither of the student has submitted the assignment.",
+"Neither of the students are submitting the assignment."
+],
+"a": 1,
+"e": "'Neither' is singular, so it takes the singular verb 'has'."
+},
+{
+"q": "The study of speech sounds is called:",
+"o": [
+"Morphology",
+"Syntax",
+"Phonetics",
+"Semantics"
+],
+"a": 2,
+"e": "Phonetics studies speech sounds; morphology studies word structure, syntax sentence structure and semantics meaning."
+},
+{
+"q": "In a formal letter that begins 'Dear Sir/Madam', the usual closing is:",
+"o": [
+"Yours sincerely",
+"Yours faithfully",
+"Best wishes",
+"Cheers"
+],
+"a": 1,
+"e": "'Yours faithfully' is used when the recipient is not addressed by name."
+},
+{
+"q": "In the sentence 'She spoke quickly', the word 'quickly' is a/an:",
+"o": [
+"Adjective",
+"Adverb",
+"Noun",
+"Preposition"
+],
+"a": 1,
+"e": "'Quickly' describes how she spoke, so it modifies a verb: an adverb."
+},
+{
+"q": "What is the opposite of 'generous'?",
+"o": [
+"Kind",
+"Stingy",
+"Wealthy",
+"Honest"
+],
+"a": 1,
+"e": "'Stingy' means unwilling to give or spend; it is the antonym of 'generous'."
+},
+{
+"q": "The plural of 'criterion' is:",
+"o": [
+"Criterions",
+"Criterias",
+"Criteria",
+"Criterion"
+],
+"a": 2,
+"e": "'Criterion' is singular; 'criteria' is the plural."
+},
+{
+"q": "Choose the correct sentence.",
+"o": [
+"Each of the boys have a book.",
+"Each of the boys has a book.",
+"Each of the boy have a book.",
+"Each of the boys having a book."
+],
+"a": 1,
+"e": "'Each' is singular and takes 'has'."
+},
+{
+"q": "'The wind whispered through the trees' is an example of:",
+"o": [
+"Simile",
+"Personification",
+"Hyperbole",
+"Alliteration"
+],
+"a": 1,
+"e": "Giving human qualities (whispering) to a non-human thing is personification."
+},
+{
+"q": "'As brave as a lion' is an example of:",
+"o": [
+"Metaphor",
+"Simile",
+"Irony",
+"Oxymoron"
+],
+"a": 1,
+"e": "A simile compares two things using 'as' or 'like'."
+},
+{
+"q": "'Life is a journey' is an example of:",
+"o": [
+"Simile",
+"Metaphor",
+"Onomatopoeia",
+"Euphemism"
+],
+"a": 1,
+"e": "A metaphor makes a direct comparison without 'like' or 'as'."
+},
+{
+"q": "Which punctuation mark is used to show possession, as in 'the student's bag'?",
+"o": [
+"Comma",
+"Apostrophe",
+"Colon",
+"Hyphen"
+],
+"a": 1,
+"e": "The apostrophe shows possession."
+},
+{
+"q": "In 'a beautiful campus', the word 'beautiful' is a/an:",
+"o": [
+"Noun",
+"Verb",
+"Adjective",
+"Adverb"
+],
+"a": 2,
+"e": "'Beautiful' describes the noun 'campus', so it is an adjective."
+},
+{
+"q": "A bibliography is a list of:",
+"o": [
+"Chapter headings",
+"Sources consulted in writing a work",
+"Difficult words",
+"Acknowledgements"
+],
+"a": 1,
+"e": "A bibliography lists the books and other sources a writer used."
+},
+{
+"q": "The note-taking method that divides a page into a cue column, notes area and summary is the:",
+"o": [
+"Outline method",
+"Cornell method",
+"Mapping method",
+"Charting method"
+],
+"a": 1,
+"e": "The Cornell method uses cues, notes and a summary section."
+},
+{
+"q": "Scanning a text is used to:",
+"o": [
+"Get the general idea",
+"Find specific information quickly",
+"Read every word slowly",
+"Summarise the text"
+],
+"a": 1,
+"e": "Scanning means looking quickly for a particular fact, name or figure."
+},
+{
+"q": "Which of these words is a conjunction?",
+"o": [
+"Because",
+"Quickly",
+"Under",
+"Happiness"
+],
+"a": 0,
+"e": "'Because' joins clauses, so it is a conjunction."
+},
+{
+"q": "An abstract at the start of a research paper is a:",
+"o": [
+"List of references",
+"Brief summary of the work",
+"Table of contents",
+"Glossary"
+],
+"a": 1,
+"e": "An abstract summarises the purpose, method and findings in a short paragraph."
+},
+{
+"q": "In 'unhappy', the prefix 'un-' means:",
+"o": [
+"Very",
+"Again",
+"Not",
+"Before"
+],
+"a": 2,
+"e": "'Un-' gives the opposite meaning: unhappy = not happy."
+},
+{
+"q": "Choose the correctly spelt word.",
+"o": [
+"Seperate",
+"Separate",
+"Separete",
+"Seperete"
+],
+"a": 1,
+"e": "The correct spelling is 'separate'."
+},
+{
+"q": "In 'They're going to class', the word 'They're' means:",
+"o": [
+"Their",
+"There",
+"They are",
+"They were"
+],
+"a": 2,
+"e": "'They're' is the short form of 'they are'."
+},
+{
+"q": "'Close the door.' is what type of sentence?",
+"o": [
+"Declarative",
+"Interrogative",
+"Imperative",
+"Exclamatory"
+],
+"a": 2,
+"e": "An imperative sentence gives a command or request."
+},
+{
+"q": "An essay that mainly tells a story of events is a/an:",
+"o": [
+"Argumentative essay",
+"Narrative essay",
+"Expository essay",
+"Descriptive essay"
+],
+"a": 1,
+"e": "A narrative essay recounts events, usually in time order."
+},
+{
+"q": "An essay that tries to convince the reader to accept a point of view is a/an:",
+"o": [
+"Narrative essay",
+"Descriptive essay",
+"Argumentative essay",
+"Reflective essay"
+],
+"a": 2,
+"e": "Argumentative (persuasive) essays defend a position with reasons and evidence."
+},
+{
+"q": "Choose the correct sentence.",
+"o": [
+"The news are good.",
+"The news is good.",
+"The news were good.",
+"The news be good."
+],
+"a": 1,
+"e": "'News' is an uncountable noun and takes a singular verb."
+}
+]
+},
+{
+"code": "GST 112",
+"id": "gst112",
+"title": "Nigerian Peoples and Culture",
+"color": "#0f7a55",
+"questions": [
+{
+"q": "Nigeria gained independence from Britain on:",
+"o": [
+"1 October 1960",
+"1 October 1963",
+"12 June 1960",
+"29 May 1960"
+],
+"a": 0,
+"e": "Nigeria became independent on 1 October 1960."
+},
+{
+"q": "The Northern and Southern Protectorates were amalgamated in 1914 by:",
+"o": [
+"Sir Hugh Clifford",
+"Lord Frederick Lugard",
+"Sir Arthur Richards",
+"Sir John Macpherson"
+],
+"a": 1,
+"e": "Lord Lugard carried out the 1914 amalgamation and became the first Governor-General."
+},
+{
+"q": "Nigeria became a republic in:",
+"o": [
+"1960",
+"1963",
+"1966",
+"1979"
+],
+"a": 1,
+"e": "Nigeria became a republic on 1 October 1963."
+},
+{
+"q": "Which are the three largest ethnic groups in Nigeria?",
+"o": [
+"Hausa-Fulani, Yoruba and Igbo",
+"Ijaw, Tiv and Kanuri",
+"Edo, Efik and Nupe",
+"Ibibio, Urhobo and Idoma"
+],
+"a": 0,
+"e": "Hausa-Fulani, Yoruba and Igbo are the three largest ethnic groups."
+},
+{
+"q": "The ancient Nok culture is best known for its:",
+"o": [
+"Bronze heads",
+"Terracotta sculptures",
+"Rock paintings",
+"Ivory masks"
+],
+"a": 1,
+"e": "Nok culture is famous for its terracotta (baked clay) figures."
+},
+{
+"q": "How many states does Nigeria have, apart from the Federal Capital Territory?",
+"o": [
+"30",
+"34",
+"36",
+"37"
+],
+"a": 2,
+"e": "Nigeria has 36 states plus the Federal Capital Territory, Abuja."
+},
+{
+"q": "The Benin Kingdom is world-famous for its:",
+"o": [
+"Terracotta figures",
+"Bronze and brass castings",
+"Textile weaving",
+"Stone monoliths"
+],
+"a": 1,
+"e": "The Benin Bronzes are brass and bronze castings from the Benin Kingdom."
+},
+{
+"q": "The Nigerian Civil War took place between:",
+"o": [
+"1960 and 1963",
+"1966 and 1968",
+"1967 and 1970",
+"1970 and 1975"
+],
+"a": 2,
+"e": "The Civil War lasted from July 1967 to January 1970."
+},
+{
+"q": "The constitution currently in force in Nigeria is the:",
+"o": [
+"1963 Constitution",
+"1979 Constitution",
+"1989 Constitution",
+"1999 Constitution"
+],
+"a": 3,
+"e": "Nigeria is governed by the 1999 Constitution (as amended)."
+},
+{
+"q": "The seat of the Federal Government officially moved from Lagos to Abuja in:",
+"o": [
+"1976",
+"1987",
+"1991",
+"1999"
+],
+"a": 2,
+"e": "The capital officially moved to Abuja on 12 December 1991."
+},
+{
+"q": "Who was Nigeria's first Prime Minister?",
+"o": [
+"Obafemi Awolowo",
+"Sir Abubakar Tafawa Balewa",
+"Nnamdi Azikiwe",
+"Ahmadu Bello"
+],
+"a": 1,
+"e": "Sir Abubakar Tafawa Balewa was Prime Minister from 1960 to 1966."
+},
+{
+"q": "Who was Nigeria's first President?",
+"o": [
+"Dr Nnamdi Azikiwe",
+"Olusegun Obasanjo",
+"Yakubu Gowon",
+"Shehu Shagari"
+],
+"a": 0,
+"e": "Nnamdi Azikiwe became President when Nigeria became a republic in 1963."
+},
+{
+"q": "The name 'Nigeria' was suggested by:",
+"o": [
+"Mungo Park",
+"Flora Shaw",
+"Lord Lugard",
+"Richard Lander"
+],
+"a": 1,
+"e": "Journalist Flora Shaw (later Lugard's wife) proposed the name in 1897."
+},
+{
+"q": "The Rivers Niger and Benue meet at:",
+"o": [
+"Lokoja",
+"Onitsha",
+"Makurdi",
+"Jebba"
+],
+"a": 0,
+"e": "The confluence of the Niger and Benue is at Lokoja, Kogi State."
+},
+{
+"q": "Lagos was annexed as a British colony in:",
+"o": [
+"1807",
+"1851",
+"1861",
+"1900"
+],
+"a": 2,
+"e": "Lagos was annexed by Britain in 1861."
+},
+{
+"q": "The Argungu Fishing Festival is held in which state?",
+"o": [
+"Sokoto",
+"Kebbi",
+"Niger",
+"Kwara"
+],
+"a": 1,
+"e": "The Argungu Fishing Festival takes place in Kebbi State."
+},
+{
+"q": "The Osun-Osogbo Festival honours the goddess Osun and is held in:",
+"o": [
+"Ogun State",
+"Oyo State",
+"Osun State",
+"Ondo State"
+],
+"a": 2,
+"e": "It is held at the Osun Sacred Grove in Osogbo, Osun State."
+},
+{
+"q": "The New Yam Festival is most closely associated with the:",
+"o": [
+"Hausa",
+"Igbo",
+"Kanuri",
+"Fulani"
+],
+"a": 1,
+"e": "The New Yam Festival is an important Igbo celebration of the harvest."
+},
+{
+"q": "The Sokoto Caliphate was founded by:",
+"o": [
+"Usman dan Fodio",
+"Mai Idris Alooma",
+"Oduduwa",
+"Jaja of Opobo"
+],
+"a": 0,
+"e": "Usman dan Fodio founded the Caliphate after the jihad of 1804."
+},
+{
+"q": "The title of the traditional ruler of the old Oyo Empire is:",
+"o": [
+"Oba",
+"Alaafin",
+"Emir",
+"Obi"
+],
+"a": 1,
+"e": "The ruler of Oyo is the Alaafin."
+},
+{
+"q": "The Ooni is the traditional ruler of:",
+"o": [
+"Oyo",
+"Ile-Ife",
+"Benin",
+"Abeokuta"
+],
+"a": 1,
+"e": "The Ooni of Ife is the traditional ruler of Ile-Ife."
+},
+{
+"q": "Nigeria's national motto is:",
+"o": [
+"Unity and Strength",
+"Unity and Faith, Peace and Progress",
+"One Nigeria",
+"Peace and Unity"
+],
+"a": 1,
+"e": "The motto is 'Unity and Faith, Peace and Progress'."
+},
+{
+"q": "The Nigerian national flag was designed by:",
+"o": [
+"Taiwo Akinkunmi",
+"Benedict Odiase",
+"Flora Shaw",
+"Wole Soyinka"
+],
+"a": 0,
+"e": "Michael Taiwo Akinkunmi designed the green-white-green flag."
+},
+{
+"q": "The official language of Nigeria is:",
+"o": [
+"Hausa",
+"Yoruba",
+"English",
+"Igbo"
+],
+"a": 2,
+"e": "English is Nigeria's official language."
+},
+{
+"q": "How many geopolitical zones does Nigeria have?",
+"o": [
+"Four",
+"Five",
+"Six",
+"Seven"
+],
+"a": 2,
+"e": "Nigeria has six geopolitical zones."
+},
+{
+"q": "The traditional title of the rulers of the old Kanem-Bornu Empire was:",
+"o": [
+"Mai",
+"Oba",
+"Alaafin",
+"Eze"
+],
+"a": 0,
+"e": "Kanem-Bornu was ruled by a Mai (later the Shehu of Borno)."
+},
+{
+"q": "Nigeria's first military coup took place in:",
+"o": [
+"October 1960",
+"January 1966",
+"July 1975",
+"December 1983"
+],
+"a": 1,
+"e": "The first coup was on 15 January 1966."
+},
+{
+"q": "Which is Nigeria's longest river?",
+"o": [
+"River Benue",
+"River Niger",
+"River Kaduna",
+"River Ogun"
+],
+"a": 1,
+"e": "The River Niger is Nigeria's longest river."
+},
+{
+"q": "The Durbar festival, with horse-riding displays, is mainly associated with:",
+"o": [
+"Northern emirates such as Kano and Katsina",
+"The Niger Delta",
+"The Igbo heartland",
+"Lagos"
+],
+"a": 0,
+"e": "The Durbar is celebrated in northern emirates during Sallah festivals."
+},
+{
+"q": "The colours of the Nigerian flag are:",
+"o": [
+"Green and yellow",
+"Green, white, green",
+"Red, white, green",
+"Green, white, red"
+],
+"a": 1,
+"e": "The flag is green-white-green in vertical stripes."
+}
+]
+},
+{
+"code": "GST 212",
+"id": "gst212",
+"title": "Philosophy, Logic and Human Existence",
+"color": "#5b4bb7",
+"questions": [
+{
+"q": "The word 'philosophy' literally means:",
+"o": [
+"Study of God",
+"Love of wisdom",
+"Science of reasoning",
+"Search for truth"
+],
+"a": 1,
+"e": "From the Greek 'philos' (love) and 'sophia' (wisdom)."
+},
+{
+"q": "The branch of philosophy that studies knowledge is:",
+"o": [
+"Metaphysics",
+"Ethics",
+"Epistemology",
+"Aesthetics"
+],
+"a": 2,
+"e": "Epistemology asks what knowledge is and how we come to know."
+},
+{
+"q": "The branch of philosophy that studies the nature of reality is:",
+"o": [
+"Metaphysics",
+"Logic",
+"Ethics",
+"Epistemology"
+],
+"a": 0,
+"e": "Metaphysics deals with being, existence and reality."
+},
+{
+"q": "Ethics is mainly concerned with:",
+"o": [
+"Beauty and art",
+"Right and wrong conduct",
+"Rules of grammar",
+"Physical nature"
+],
+"a": 1,
+"e": "Ethics studies morality: what is right, wrong, good or bad."
+},
+{
+"q": "'All men are mortal; Socrates is a man; therefore Socrates is mortal' is an example of:",
+"o": [
+"Inductive reasoning",
+"Deductive reasoning",
+"A fallacy",
+"An analogy"
+],
+"a": 1,
+"e": "It is a deductive argument (a syllogism): the conclusion follows necessarily from the premises."
+},
+{
+"q": "An argument in which the conclusion must be true if the premises are true is called:",
+"o": [
+"Valid",
+"Sound",
+"Strong",
+"Cogent"
+],
+"a": 0,
+"e": "Validity is about form: true premises would guarantee a true conclusion."
+},
+{
+"q": "A valid argument whose premises are all actually true is:",
+"o": [
+"Invalid",
+"Weak",
+"Sound",
+"Circular"
+],
+"a": 2,
+"e": "Sound = valid + all premises true."
+},
+{
+"q": "Attacking the person instead of their argument is the fallacy of:",
+"o": [
+"Straw man",
+"Ad hominem",
+"Begging the question",
+"Red herring"
+],
+"a": 1,
+"e": "Ad hominem means 'to the person'."
+},
+{
+"q": "'Cogito, ergo sum' (I think, therefore I am) was said by:",
+"o": [
+"Plato",
+"Aristotle",
+"René Descartes",
+"Immanuel Kant"
+],
+"a": 2,
+"e": "René Descartes wrote it in the 17th century."
+},
+{
+"q": "Inductive reasoning moves from:",
+"o": [
+"General principles to particular cases",
+"Particular observations to a general conclusion",
+"Opinions to facts",
+"Questions to answers"
+],
+"a": 1,
+"e": "Induction generalises from specific observations; its conclusions are probable, not certain."
+},
+{
+"q": "Aesthetics is the branch of philosophy that studies:",
+"o": [
+"Knowledge",
+"Beauty and art",
+"Reality",
+"Reasoning"
+],
+"a": 1,
+"e": "Aesthetics deals with beauty, art and taste."
+},
+{
+"q": "Logic is the study of:",
+"o": [
+"Correct reasoning",
+"Human behaviour",
+"The stars",
+"Language sounds"
+],
+"a": 0,
+"e": "Logic studies the principles of valid reasoning."
+},
+{
+"q": "Who was Plato's teacher?",
+"o": [
+"Aristotle",
+"Socrates",
+"Thales",
+"Pythagoras"
+],
+"a": 1,
+"e": "Plato was a student of Socrates."
+},
+{
+"q": "Who was Plato's most famous student?",
+"o": [
+"Socrates",
+"Aristotle",
+"Epicurus",
+"Zeno"
+],
+"a": 1,
+"e": "Aristotle studied at Plato's Academy."
+},
+{
+"q": "The 'Socratic method' involves:",
+"o": [
+"Memorising texts",
+"Questioning and dialogue to examine ideas",
+"Scientific experiments",
+"Prayer and meditation"
+],
+"a": 1,
+"e": "Socrates taught by asking probing questions."
+},
+{
+"q": "'Man is by nature a political animal' was said by:",
+"o": [
+"Plato",
+"Aristotle",
+"Hobbes",
+"Machiavelli"
+],
+"a": 1,
+"e": "Aristotle wrote this in his 'Politics'."
+},
+{
+"q": "The 'Allegory of the Cave' is found in the work of:",
+"o": [
+"Aristotle",
+"Plato",
+"Descartes",
+"Locke"
+],
+"a": 1,
+"e": "It appears in Plato's 'Republic'."
+},
+{
+"q": "Empiricism holds that knowledge comes mainly from:",
+"o": [
+"Reason alone",
+"Sense experience",
+"Revelation",
+"Tradition"
+],
+"a": 1,
+"e": "Empiricists like John Locke stress experience as the source of knowledge."
+},
+{
+"q": "Rationalism holds that knowledge comes mainly from:",
+"o": [
+"Sense experience",
+"Reason",
+"Authority",
+"Emotion"
+],
+"a": 1,
+"e": "Rationalists like Descartes stress reason as the main source of knowledge."
+},
+{
+"q": "The idea that the mind at birth is a 'blank slate' (tabula rasa) is associated with:",
+"o": [
+"John Locke",
+"René Descartes",
+"Plato",
+"Kant"
+],
+"a": 0,
+"e": "John Locke argued the mind begins as a tabula rasa."
+},
+{
+"q": "Utilitarianism judges actions by:",
+"o": [
+"Duty alone",
+"The greatest happiness for the greatest number",
+"Religious law",
+"Personal desire"
+],
+"a": 1,
+"e": "Bentham and Mill held that right actions maximise overall happiness."
+},
+{
+"q": "The 'categorical imperative' is associated with:",
+"o": [
+"Immanuel Kant",
+"John Stuart Mill",
+"Aristotle",
+"Thomas Hobbes"
+],
+"a": 0,
+"e": "Kant's categorical imperative is a central idea of duty-based ethics."
+},
+{
+"q": "Arguing that something is true because many people believe it is the fallacy of:",
+"o": [
+"Ad hominem",
+"Ad populum",
+"Straw man",
+"False cause"
+],
+"a": 1,
+"e": "Ad populum is an appeal to popular opinion."
+},
+{
+"q": "Misrepresenting someone's argument to make it easier to attack is the:",
+"o": [
+"Red herring",
+"Straw man fallacy",
+"Slippery slope",
+"Ad hominem"
+],
+"a": 1,
+"e": "The straw man fallacy attacks a distorted version of an argument."
+},
+{
+"q": "Assuming the conclusion within the premises is called:",
+"o": [
+"Begging the question",
+"Hasty generalisation",
+"False dilemma",
+"Appeal to pity"
+],
+"a": 0,
+"e": "Begging the question is circular reasoning."
+},
+{
+"q": "In logic, a proposition is a statement that is:",
+"o": [
+"Always a question",
+"Either true or false",
+"Always true",
+"A command"
+],
+"a": 1,
+"e": "A proposition has a truth value: true or false."
+},
+{
+"q": "A statement given as a reason to support a conclusion is a:",
+"o": [
+"Premise",
+"Fallacy",
+"Hypothesis",
+"Definition"
+],
+"a": 0,
+"e": "Premises are the reasons offered for a conclusion."
+},
+{
+"q": "The statement 'p and q' is true only when:",
+"o": [
+"p is true",
+"q is true",
+"Both p and q are true",
+"Either p or q is true"
+],
+"a": 2,
+"e": "A conjunction is true only when both parts are true."
+},
+{
+"q": "'Consciencism' is a philosophical work by:",
+"o": [
+"Julius Nyerere",
+"Kwame Nkrumah",
+"Léopold Senghor",
+"Obafemi Awolowo"
+],
+"a": 1,
+"e": "Kwame Nkrumah wrote 'Consciencism' (1964)."
+},
+{
+"q": "'Existence precedes essence' is a key idea of:",
+"o": [
+"Jean-Paul Sartre",
+"Karl Marx",
+"David Hume",
+"Socrates"
+],
+"a": 0,
+"e": "It is central to Sartre's existentialism."
+}
+]
+},
+{
+"code": "GST 312",
+"id": "gst312",
+"title": "Peace and Conflict Resolution",
+"color": "#c2410c",
+"questions": [
+{
+"q": "'Negative peace' refers to:",
+"o": [
+"The absence of direct violence",
+"Peace imposed by force",
+"Social justice for all",
+"A peace treaty"
+],
+"a": 0,
+"e": "Negative peace is the absence of direct violence; positive peace adds justice and cooperation."
+},
+{
+"q": "The ideas of positive peace, negative peace and structural violence are associated with:",
+"o": [
+"Karl Marx",
+"Johan Galtung",
+"Thomas Hobbes",
+"Kofi Annan"
+],
+"a": 1,
+"e": "Norwegian scholar Johan Galtung developed these concepts."
+},
+{
+"q": "In mediation, the third party:",
+"o": [
+"Makes a binding decision",
+"Helps the parties reach their own agreement",
+"Represents one side",
+"Punishes the offender"
+],
+"a": 1,
+"e": "A mediator facilitates; the parties decide."
+},
+{
+"q": "How does arbitration differ from mediation?",
+"o": [
+"There is no third party",
+"The third party gives a binding decision",
+"Only governments can use it",
+"It is always secret"
+],
+"a": 1,
+"e": "An arbitrator hears both sides and makes a decision the parties agree to accept."
+},
+{
+"q": "Harm caused by unjust social structures, such as poverty and inequality, is called:",
+"o": [
+"Direct violence",
+"Structural violence",
+"Cultural relativism",
+"Civil disobedience"
+],
+"a": 1,
+"e": "Structural violence is built into social systems rather than committed by one person."
+},
+{
+"q": "Direct discussion between conflicting parties to reach agreement is:",
+"o": [
+"Negotiation",
+"Litigation",
+"Arbitration",
+"Adjudication"
+],
+"a": 0,
+"e": "Negotiation needs no third party."
+},
+{
+"q": "ECOWAS stands for:",
+"o": [
+"Economic Council of West African States",
+"Economic Community of West African States",
+"East and Central Organisation of West African States",
+"Economic Commission of West African Societies"
+],
+"a": 1,
+"e": "ECOWAS was founded in 1975 by the Treaty of Lagos."
+},
+{
+"q": "An 'early warning system' in conflict management aims to:",
+"o": [
+"Punish offenders quickly",
+"Detect signs of conflict before it escalates",
+"Announce the end of a war",
+"Train soldiers"
+],
+"a": 1,
+"e": "Early warning spots rising tension so action can be taken early."
+},
+{
+"q": "The United Nations was founded in:",
+"o": [
+"1919",
+"1945",
+"1960",
+"1963"
+],
+"a": 1,
+"e": "The UN was established in 1945 after the Second World War."
+},
+{
+"q": "Which statement about conflict is most accurate?",
+"o": [
+"It is always destructive",
+"It only happens between countries",
+"It is natural in human relations and can be managed",
+"It can always be avoided"
+],
+"a": 2,
+"e": "Conflict is part of human interaction; handled well, it can lead to positive change."
+},
+{
+"q": "Peacekeeping refers to:",
+"o": [
+"Deploying neutral forces to help maintain a ceasefire",
+"Signing a trade deal",
+"Punishing aggressors",
+"Holding elections"
+],
+"a": 0,
+"e": "Peacekeepers monitor and help maintain agreed ceasefires."
+},
+{
+"q": "Long-term efforts to address the root causes of conflict are called:",
+"o": [
+"Peacebuilding",
+"Peace enforcement",
+"Ceasefire",
+"Arbitration"
+],
+"a": 0,
+"e": "Peacebuilding tackles underlying causes to prevent a return to violence."
+},
+{
+"q": "Diplomatic efforts to bring warring parties to an agreement are called:",
+"o": [
+"Peacemaking",
+"Peacekeeping",
+"Sanctions",
+"Litigation"
+],
+"a": 0,
+"e": "Peacemaking uses negotiation and diplomacy to end conflict."
+},
+{
+"q": "The African Union (AU) was launched in:",
+"o": [
+"1963",
+"1975",
+"2002",
+"2010"
+],
+"a": 2,
+"e": "The AU was launched in 2002, replacing the OAU."
+},
+{
+"q": "The Organisation of African Unity (OAU) was founded in:",
+"o": [
+"1957",
+"1963",
+"1970",
+"1981"
+],
+"a": 1,
+"e": "The OAU was founded in Addis Ababa in 1963."
+},
+{
+"q": "A negotiation outcome in which both sides gain is described as:",
+"o": [
+"Win-lose",
+"Lose-lose",
+"Win-win",
+"Zero-sum"
+],
+"a": 2,
+"e": "A win-win (integrative) outcome satisfies both parties."
+},
+{
+"q": "Which of these is NOT usually counted as Alternative Dispute Resolution (ADR)?",
+"o": [
+"Mediation",
+"Arbitration",
+"Negotiation",
+"Litigation"
+],
+"a": 3,
+"e": "Litigation (going to court) is the formal route that ADR offers an alternative to."
+},
+{
+"q": "A conflict that exists but has not yet been openly expressed is called:",
+"o": [
+"Latent conflict",
+"Violent conflict",
+"Resolved conflict",
+"Manifest conflict"
+],
+"a": 0,
+"e": "Latent conflict is hidden or below the surface."
+},
+{
+"q": "Someone forced to flee home but still living within their own country is a/an:",
+"o": [
+"Refugee",
+"Internally displaced person",
+"Asylum seeker",
+"Migrant worker"
+],
+"a": 1,
+"e": "An IDP has not crossed an international border; a refugee has."
+},
+{
+"q": "Unofficial dialogue between non-government actors to ease conflict is called:",
+"o": [
+"Track-one diplomacy",
+"Track-two diplomacy",
+"Gunboat diplomacy",
+"Shuttle diplomacy"
+],
+"a": 1,
+"e": "Track-two diplomacy involves civil society, scholars and community leaders."
+},
+{
+"q": "A ceasefire is:",
+"o": [
+"A final peace treaty",
+"An agreement to stop fighting",
+"A court ruling",
+"A form of sanction"
+],
+"a": 1,
+"e": "A ceasefire halts fighting, often while talks continue."
+},
+{
+"q": "How many permanent members does the UN Security Council have?",
+"o": [
+"Three",
+"Five",
+"Ten",
+"Fifteen"
+],
+"a": 1,
+"e": "The five permanent members are China, France, Russia, the UK and the US."
+},
+{
+"q": "In Galtung's model, beliefs or ideas that make violence seem acceptable are called:",
+"o": [
+"Direct violence",
+"Structural violence",
+"Cultural violence",
+"Physical violence"
+],
+"a": 2,
+"e": "Cultural violence legitimises direct and structural violence."
+},
+{
+"q": "In the Thomas-Kilmann model, the conflict style that seeks a solution satisfying both sides fully is:",
+"o": [
+"Avoiding",
+"Competing",
+"Collaborating",
+"Accommodating"
+],
+"a": 2,
+"e": "Collaborating aims for a win-win solution."
+},
+{
+"q": "Withdrawing from or ignoring a conflict is the conflict style called:",
+"o": [
+"Avoiding",
+"Compromising",
+"Competing",
+"Collaborating"
+],
+"a": 0,
+"e": "Avoiding sidesteps the conflict rather than addressing it."
+},
+{
+"q": "South Africa's Truth and Reconciliation Commission was chaired by:",
+"o": [
+"Nelson Mandela",
+"Desmond Tutu",
+"Thabo Mbeki",
+"F. W. de Klerk"
+],
+"a": 1,
+"e": "Archbishop Desmond Tutu chaired the TRC."
+},
+{
+"q": "Nigeria's Human Rights Violations Investigation Commission set up in 1999 is popularly known as the:",
+"o": [
+"Oputa Panel",
+"Justice Uwais Panel",
+"Babangida Panel",
+"Willink Commission"
+],
+"a": 0,
+"e": "It was chaired by Justice Chukwudifu Oputa."
+},
+{
+"q": "The Presidential Amnesty Programme for Niger Delta militants began in:",
+"o": [
+"1999",
+"2005",
+"2009",
+"2015"
+],
+"a": 2,
+"e": "It was introduced in 2009 under President Umaru Musa Yar'Adua."
+},
+{
+"q": "Nelson Mandela became President of South Africa in:",
+"o": [
+"1990",
+"1994",
+"1999",
+"2004"
+],
+"a": 1,
+"e": "Mandela was inaugurated in May 1994."
+},
+{
+"q": "A common underlying cause of conflict is:",
+"o": [
+"Competition over scarce resources",
+"Too much cooperation",
+"Shared goals",
+"Effective communication"
+],
+"a": 0,
+"e": "Competition for land, water, jobs or power often drives conflict."
+}
+]
+},
+{
+"code": "ENT 211",
+"id": "ent211",
+"title": "Entrepreneurship and Innovation",
+"color": "#a87400",
+"questions": [
+{
+"q": "An entrepreneur is best described as someone who:",
+"o": [
+"Works only for the government",
+"Spots an opportunity and takes risks to build a business",
+"Avoids all forms of risk",
+"Only buys and sells shares"
+],
+"a": 1,
+"e": "Entrepreneurs identify opportunities and bear risk to create value."
+},
+{
+"q": "In a SWOT analysis, the letters stand for:",
+"o": [
+"Strengths, Weaknesses, Opportunities, Threats",
+"Sales, Wages, Output, Taxes",
+"Strategy, Work, Organisation, Time",
+"Supply, Want, Order, Trade"
+],
+"a": 0,
+"e": "SWOT looks at internal strengths and weaknesses and external opportunities and threats."
+},
+{
+"q": "The main purpose of a business plan is to:",
+"o": [
+"Register the business name",
+"Set out the business's goals, strategy and finances",
+"Pay taxes",
+"Hire staff"
+],
+"a": 1,
+"e": "A business plan guides the business and helps attract funding."
+},
+{
+"q": "Innovation means:",
+"o": [
+"Copying a competitor exactly",
+"Creating a new or improved product, process or idea that adds value",
+"Reducing staff",
+"Lowering prices only"
+],
+"a": 1,
+"e": "Innovation turns new ideas into value."
+},
+{
+"q": "A business owned by one person who has unlimited liability is a:",
+"o": [
+"Partnership",
+"Public limited company",
+"Sole proprietorship",
+"Cooperative"
+],
+"a": 2,
+"e": "The sole proprietor is personally liable for all the business's debts."
+},
+{
+"q": "SMEDAN stands for:",
+"o": [
+"Small and Medium Enterprises Development Agency of Nigeria",
+"Society of Market Entrepreneurs and Dealers of Nigeria",
+"Small Merchants Exchange and Development Authority of Nigeria",
+"Skills Management and Enterprise Development Association of Nigeria"
+],
+"a": 0,
+"e": "SMEDAN is the federal agency that supports small and medium businesses."
+},
+{
+"q": "A feasibility study is carried out to:",
+"o": [
+"Close down a business",
+"Check whether a business idea is viable before starting",
+"Advertise a product",
+"Pay dividends"
+],
+"a": 1,
+"e": "It tests the market, technical and financial viability of an idea."
+},
+{
+"q": "Which is an example of equity financing?",
+"o": [
+"A bank loan",
+"Selling shares to investors",
+"Using a credit card",
+"Trade credit from suppliers"
+],
+"a": 1,
+"e": "Equity financing gives investors part-ownership in exchange for funds."
+},
+{
+"q": "The economist known for the idea of 'creative destruction' is:",
+"o": [
+"Adam Smith",
+"John Maynard Keynes",
+"Joseph Schumpeter",
+"Milton Friedman"
+],
+"a": 2,
+"e": "Schumpeter described how innovation replaces old products and industries."
+},
+{
+"q": "A business reaches its break-even point when:",
+"o": [
+"Profit is at its highest",
+"Total revenue equals total cost",
+"Sales stop growing",
+"Costs are zero"
+],
+"a": 1,
+"e": "At break-even there is neither profit nor loss."
+},
+{
+"q": "A partnership is a business:",
+"o": [
+"Owned by one person",
+"Owned by two or more people who share profits",
+"Owned by the government",
+"Owned by shareholders on the stock market"
+],
+"a": 1,
+"e": "Partners share ownership, profits and responsibilities."
+},
+{
+"q": "'Limited liability' means that owners:",
+"o": [
+"Can lose all their personal property",
+"Can lose only what they invested in the business",
+"Pay no tax",
+"Cannot make a profit"
+],
+"a": 1,
+"e": "With limited liability, personal assets are protected from business debts."
+},
+{
+"q": "Venture capital is:",
+"o": [
+"A government grant",
+"Funding given to high-growth start-ups in exchange for equity",
+"A personal loan from friends",
+"Money raised from selling old equipment"
+],
+"a": 1,
+"e": "Venture capitalists invest in promising businesses for a share of ownership."
+},
+{
+"q": "The '4Ps' of marketing are:",
+"o": [
+"Product, Price, Place, Promotion",
+"People, Profit, Plan, Process",
+"Price, Profit, Product, Plan",
+"Place, People, Power, Promotion"
+],
+"a": 0,
+"e": "The marketing mix: Product, Price, Place and Promotion."
+},
+{
+"q": "Which of these is a fixed cost?",
+"o": [
+"Raw materials",
+"Shop rent",
+"Packaging per item",
+"Sales commission"
+],
+"a": 1,
+"e": "Fixed costs, like rent, do not change with the level of output."
+},
+{
+"q": "Costs that change with the level of output are called:",
+"o": [
+"Fixed costs",
+"Variable costs",
+"Sunk costs",
+"Overheads"
+],
+"a": 1,
+"e": "Variable costs rise and fall with production."
+},
+{
+"q": "Profit is calculated as:",
+"o": [
+"Revenue + costs",
+"Revenue − costs",
+"Costs − revenue",
+"Revenue × costs"
+],
+"a": 1,
+"e": "Profit = total revenue − total costs."
+},
+{
+"q": "A Unique Selling Proposition (USP) is:",
+"o": [
+"A discount sale",
+"What makes a product different from competitors",
+"A type of business loan",
+"A tax on sales"
+],
+"a": 1,
+"e": "The USP is the main reason customers should choose your product."
+},
+{
+"q": "A patent protects:",
+"o": [
+"Brand names",
+"Inventions",
+"Songs and books",
+"Business premises"
+],
+"a": 1,
+"e": "Patents protect new inventions."
+},
+{
+"q": "A trademark protects:",
+"o": [
+"Inventions",
+"Brand names and logos",
+"Novels",
+"Trade secrets only"
+],
+"a": 1,
+"e": "Trademarks protect names, logos and symbols that identify a brand."
+},
+{
+"q": "Copyright protects:",
+"o": [
+"Literary, musical and artistic works",
+"Company logos",
+"Machines",
+"Recipes only"
+],
+"a": 0,
+"e": "Copyright covers original creative works."
+},
+{
+"q": "A franchise allows a business to:",
+"o": [
+"Avoid all taxes",
+"Use another company's brand and business model",
+"Borrow without interest",
+"Register a patent"
+],
+"a": 1,
+"e": "A franchisee pays to operate under the franchisor's brand and system."
+},
+{
+"q": "Opportunity cost is:",
+"o": [
+"The price of a product",
+"The value of the next best alternative given up",
+"A hidden fee",
+"The cost of advertising"
+],
+"a": 1,
+"e": "Opportunity cost is what you give up when you choose one option over another."
+},
+{
+"q": "In Nigeria, businesses and companies are registered with the:",
+"o": [
+"CBN",
+"CAC",
+"FIRS",
+"NAFDAC"
+],
+"a": 1,
+"e": "The Corporate Affairs Commission (CAC) registers businesses and companies."
+},
+{
+"q": "A Minimum Viable Product (MVP) is:",
+"o": [
+"The final, perfect product",
+"A basic version of a product used to test the market",
+"A product with no customers",
+"A government standard"
+],
+"a": 1,
+"e": "An MVP lets entrepreneurs test ideas quickly and cheaply."
+},
+{
+"q": "Cash flow refers to:",
+"o": [
+"Total assets",
+"Movement of money into and out of a business",
+"Number of employees",
+"Share price"
+],
+"a": 1,
+"e": "Cash flow tracks money coming in and going out."
+},
+{
+"q": "Social entrepreneurship focuses on:",
+"o": [
+"Profit only",
+"Solving social or environmental problems",
+"Government jobs",
+"Buying shares"
+],
+"a": 1,
+"e": "Social entrepreneurs use business methods to address social problems."
+},
+{
+"q": "Bootstrapping means:",
+"o": [
+"Financing a business with personal savings and its own revenue",
+"Taking a large bank loan",
+"Selling the business",
+"Getting a government contract"
+],
+"a": 0,
+"e": "Bootstrapping grows a business without outside investors."
+},
+{
+"q": "Market research is mainly done to:",
+"o": [
+"Understand customers and the market",
+"Pay taxes",
+"Register a trademark",
+"Hire staff"
+],
+"a": 0,
+"e": "Market research gathers information about customers, competitors and demand."
+},
+{
+"q": "Corporate Social Responsibility (CSR) means a business:",
+"o": [
+"Ignores the community",
+"Takes responsibility for its impact on society and the environment",
+"Pays no wages",
+"Only serves the government"
+],
+"a": 1,
+"e": "CSR covers a firm's ethical, social and environmental commitments."
+}
+]
+}
+]
+}
