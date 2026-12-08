@@ -350,7 +350,7 @@ function side(){
   const counts=CATS.map(c=>[c,posts.filter(p=>p.cat===c.s).length]);
   const arch={};posts.forEach(p=>{const d=new Date(p.createdAt),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');arch[k]=(arch[k]||0)+1});
   return '<div class="side"><div><h3>Recent posts</h3><ul>'+(posts.slice(0,6).map(p=>'<li><a href="#p-'+esc(p.id)+'">'+esc(p.title)+'</a></li>').join('')||'<li style="padding:10px 0;color:var(--mute)">No posts yet</li>')+'</ul></div>'
-  +'<div><h3>Categories</h3><ul>'+counts.map(([c,n])=>'<li><a href="#c-'+c.s+'"><span>'+esc(c.n)+'</span><span class="n">'+n+'</span></a></li>').join('')+'</ul></div>'
+  +'<div><h3>Categories</h3><ul>'+counts.map(([c,n])=>'<li><a href="#c-'+c.s+'"><span>'+esc(c.n)+'</span><span class="n">'+n+'</span></a></li>'+(c.s==='unilag'?'<li><a href="#gst"><span>GST</span><span class="n">Quizzes</span></a></li>':'')).join('')+'</ul></div>'
   +'<div><h3>Official portals</h3><ul>'+SRC.map(([a,n,u])=>'<li><a href="'+u+'" target="_blank" rel="noopener"><span><strong>'+a+'</strong> <small style="color:var(--mute)">'+n+'</small></span><span class="n">↗</span></a></li>').join('')+'</ul></div>'
   +(Object.keys(arch).length?'<div><h3>Archives</h3><ul>'+Object.keys(arch).sort().reverse().map(k=>'<li><a href="#a-'+k+'"><span>'+new Date(+k.slice(0,4),+k.slice(5)-1,1).toLocaleDateString('en-GB',{month:'long',year:'numeric'})+'</span><span class="n">'+arch[k]+'</span></a></li>').join('')+'</ul></div>':'')
   +'<div class="box" style="border-top-color:var(--sky);margin-bottom:28px"><h3 style="border:0;padding:0">GST Practice Hub</h3><p>Attempt GST course quizzes and see the answers with explanations.</p><a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#gst">Start practising</a></div>'
@@ -364,7 +364,7 @@ function socials(cls){
 
 function nav(active){
   $('nav').innerHTML='<a href="#home" class="'+(active==='home'?'on':'')+'"'+(active==='home'?' aria-current="page"':'')+'>Home</a>'+CATS.map(c=>'<a href="#c-'+c.s+'" class="'+(active===c.s?'on':'')+'">'+esc(c.n)+'</a>'+(c.s==='unilag'?'<a href="#gst" class="'+(active==='gst'?'on':'')+'">GST</a>':'')).join('')+'<a href="#about-us" class="'+(active==='about'?'on':'')+'">About Us</a>'+(editor?'<a href="#admin" class="w '+(active==='admin'?'on':'')+'">✎ Write</a>':'');
-  $('fcats').innerHTML=CATS.map(c=>'<a href="#c-'+c.s+'">'+esc(c.n)+'</a>').join('');
+  $('fcats').innerHTML=CATS.map(c=>'<a href="#c-'+c.s+'">'+esc(c.n)+'</a>'+(c.s==='unilag'?'<a href="#gst">GST</a>':'')).join('');
   $('fsoc').innerHTML=socials();
   $('fsrc').innerHTML=SRC.map(([a,,u])=>'<a href="'+u+'" target="_blank" rel="noopener">'+a+' ↗</a>').join('');
   $('ticker').innerHTML=posts.slice(0,6).map(p=>'<a href="#p-'+esc(p.id)+'">'+esc(p.title)+'</a>').join('')||'Welcome to MS UPDATE';
