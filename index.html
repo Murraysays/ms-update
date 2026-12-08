@@ -556,7 +556,7 @@ async function gstQuiz(id){
   $('mP').onclick=()=>startQuiz(c,'p');$('mE').onclick=()=>startQuiz(c,'e');
 }
 function startQuiz(c,mode){
-  const qs=shuf(c.questions).slice(0,QN).map(q=>{const ord=shuf(q.o.map((_,i)=>i));return {q:q.q,e:q.e,o:ord.map(i=>q.o[i]),a:ord.indexOf(q.a)}});
+  const qs=shuf(c.questions).slice(0,QN).map(q=>{const pin=i=>/^(all|none|any) of (the )?(above|these|the mentioned)/i.test(q.o[i]);const idx=q.o.map((_,i)=>i);const ord=shuf(idx.filter(i=>!pin(i))).concat(idx.filter(pin));return {q:q.q,e:q.e,o:ord.map(i=>q.o[i]),a:ord.indexOf(q.a)}});
   clearInterval(qState&&qState.t);
   qState={c,mode,qs,i:0,ans:Array(qs.length).fill(null),end:mode==='e'?Date.now()+qs.length*60000:0,t:null};
   if(mode==='e')qState.t=setInterval(()=>{const tm=$('qT');if(!tm||!qState){return}const left=Math.max(0,qState.end-Date.now());tm.textContent=fmtT(left);if(left<=0)finishQuiz()},1000);
@@ -566,7 +566,7 @@ const fmtT=ms=>{const s=Math.ceil(ms/1000);return Math.floor(s/60)+':'+String(s%
 function renderQ(){
   const S=qState,q=S.qs[S.i],n=S.qs.length,picked=S.ans[S.i],shown=S.mode==='p'&&picked!=null;
   $('vGst').innerHTML='<div class="qz"><div class="qh"><span class="meta"><b>'+esc(S.c.code)+'</b> · Question '+(S.i+1)+' of '+n+(S.mode==='p'?' · Practice':' · Exam')+'</span>'+(S.mode==='e'?'<span class="timer" id="qT">'+fmtT(S.end-Date.now())+'</span>':'')+'</div><div class="bar"><i style="width:'+((S.i+(picked!=null?1:0))/n*100)+'%"></i></div>'
-  +'<h2>'+esc(q.q)+'</h2>'+q.o.map((o,j)=>{let cls='';if(shown){if(j===q.a)cls='ok';else if(j===picked)cls='no'}else if(j===picked)cls='sel';return '<button class="opt '+cls+'" data-o="'+j+'"'+(shown?' disabled':'')+'><span class="k">'+'ABCD'[j]+'</span><span>'+esc(o)+'</span></button>'}).join('')
+  +'<h2>'+esc(q.q)+'</h2>'+q.o.map((o,j)=>{let cls='';if(shown){if(j===q.a)cls='ok';else if(j===picked)cls='no'}else if(j===picked)cls='sel';return '<button class="opt '+cls+'" data-o="'+j+'"'+(shown?' disabled':'')+'><span class="k">'+'ABCDE'[j]+'</span><span>'+esc(o)+'</span></button>'}).join('')
   +(shown?'<div class="expl"><b>'+(picked===q.a?'Correct!':'Not quite.')+'</b> '+esc(q.e)+'</div>':'')
   +'<div class="acts" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:8px"><button class="btn" id="qB"'+(S.i===0?' disabled':'')+'>← Previous</button>'
   +(S.i<n-1?'<button class="btn pri" id="qN"'+(picked==null?' disabled':'')+'>Next →</button>':'<button class="btn pri" id="qF"'+(picked==null&&S.mode==='p'?' disabled':'')+'>Finish & see score</button>')+'</div>'
