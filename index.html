@@ -224,6 +224,41 @@ main.wrap{padding-top:clamp(28px,4vw,44px);padding-bottom:56px}
       <div id="abSoc"></div>
     </div>
   </article><aside id="side3"></aside></div></section>
+<style>
+.gh{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--deep);color:#fff;border-radius:12px;padding:clamp(22px,4vw,36px);border-bottom:5px solid var(--y);margin-bottom:30px}
+.gh h1{font-size:clamp(28px,4vw,42px);font-weight:900}.gh h1 b{color:var(--y)}.gh p{color:#d6e6f3;margin:10px 0 0;max-width:60ch}
+.gh svg{width:100%;max-width:300px;justify-self:center}
+.gres{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-bottom:34px}
+.gres a{display:flex;flex-direction:column;gap:6px;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--bg)}
+.gres a:hover{border-color:var(--g2)}
+.gres b{font-family:Archivo;font-size:17px}.gres span{color:var(--mute);font-size:14.5px}
+.tag{align-self:flex-start;font:800 11.5px Archivo,sans-serif;padding:2px 8px;border-radius:3px;background:#e6f4ea;color:#0f7a55}
+.tag.ind{background:#fff4d6;color:#7a5600}
+.gcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.gc{border-radius:12px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;background:var(--bg)}
+.gc .top{padding:18px;color:#fff}.gc .top small{font:800 13px Archivo,sans-serif;opacity:.9}.gc .top h3{font-size:20px;margin-top:4px}
+.gc .bd{padding:14px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.gc .bd .meta b{color:var(--ink)}
+.gc .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.qz{max-width:760px;margin:0 auto}
+.qz .bar{height:8px;background:var(--paper);border-radius:4px;overflow:hidden;margin:12px 0 22px}.qz .bar i{display:block;height:100%;background:var(--y);transition:width .3s}
+.qz .qh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.qz h2{font-size:clamp(21px,2.6vw,26px);margin:6px 0 18px;line-height:1.3}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;min-height:52px;padding:13px 16px;margin-bottom:10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;font-size:16.5px}
+.opt:hover:not(:disabled){border-color:var(--g2)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font:800 14px Archivo}
+.opt.sel{border-color:var(--g2);background:light-dark(#eaf6fc,#13304a)}
+.opt.ok{border-color:#0f7a55;background:light-dark(#e6f4ea,#0f2e22)}.opt.ok .k{background:#0f7a55;color:#fff}
+.opt.no{border-color:#d93a2b;background:light-dark(#fdecea,#3a1512)}.opt.no .k{background:#d93a2b;color:#fff}
+.expl{background:var(--paper);border-left:5px solid var(--sky);border-radius:8px;padding:12px 16px;margin:6px 0 16px}
+.timer{font:800 18px Archivo;padding:6px 12px;border-radius:6px;background:var(--deep);color:var(--y)}
+.res{text-align:center;padding:26px;border-radius:12px;background:var(--deep);color:#fff;margin-bottom:22px}
+.res .big{font:900 clamp(48px,9vw,72px) Archivo;color:var(--y);line-height:1}
+.rv{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.rv .q{font-weight:700;margin-bottom:6px}.rv .y{color:#d93a2b}.rv .c{color:#0f7a55;font-weight:700}
+@media(max-width:700px){.gh{grid-template-columns:1fr}.gh svg{max-width:200px}}
+</style>
+  <section id="vGst" class="hide"></section>
   <section id="vAdmin" class="hide"></section>
 </main>
 
@@ -317,6 +352,7 @@ function side(){
   +'<div><h3>Categories</h3><ul>'+counts.map(([c,n])=>'<li><a href="#c-'+c.s+'"><span>'+esc(c.n)+'</span><span class="n">'+n+'</span></a></li>').join('')+'</ul></div>'
   +'<div><h3>Official portals</h3><ul>'+SRC.map(([a,n,u])=>'<li><a href="'+u+'" target="_blank" rel="noopener"><span><strong>'+a+'</strong> <small style="color:var(--mute)">'+n+'</small></span><span class="n">↗</span></a></li>').join('')+'</ul></div>'
   +(Object.keys(arch).length?'<div><h3>Archives</h3><ul>'+Object.keys(arch).sort().reverse().map(k=>'<li><a href="#a-'+k+'"><span>'+new Date(+k.slice(0,4),+k.slice(5)-1,1).toLocaleDateString('en-GB',{month:'long',year:'numeric'})+'</span><span class="n">'+arch[k]+'</span></a></li>').join('')+'</ul></div>':'')
+  +'<div class="box" style="border-top-color:var(--sky);margin-bottom:28px"><h3 style="border:0;padding:0">GST Practice Hub</h3><p>Attempt GST course quizzes and see the answers with explanations.</p><a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#gst">Start practising</a></div>'
   +'<div class="box"><h3 style="border:0;padding:0">Never miss an update</h3><p>Join our channels to get new posts the moment they go live.</p>'+socials('btn pri')+'</div></div>';
 }
 function socials(cls){
@@ -326,13 +362,13 @@ function socials(cls){
 }
 
 function nav(active){
-  $('nav').innerHTML='<a href="#home" class="'+(active==='home'?'on':'')+'"'+(active==='home'?' aria-current="page"':'')+'>Home</a>'+CATS.map(c=>'<a href="#c-'+c.s+'" class="'+(active===c.s?'on':'')+'">'+esc(c.n)+'</a>').join('')+'<a href="#about-us" class="'+(active==='about'?'on':'')+'">About Us</a>'+(editor?'<a href="#admin" class="w '+(active==='admin'?'on':'')+'">✎ Write</a>':'');
+  $('nav').innerHTML='<a href="#home" class="'+(active==='home'?'on':'')+'"'+(active==='home'?' aria-current="page"':'')+'>Home</a>'+CATS.map(c=>'<a href="#c-'+c.s+'" class="'+(active===c.s?'on':'')+'">'+esc(c.n)+'</a>'+(c.s==='unilag'?'<a href="#gst" class="'+(active==='gst'?'on':'')+'">GST</a>':'')).join('')+'<a href="#about-us" class="'+(active==='about'?'on':'')+'">About Us</a>'+(editor?'<a href="#admin" class="w '+(active==='admin'?'on':'')+'">✎ Write</a>':'');
   $('fcats').innerHTML=CATS.map(c=>'<a href="#c-'+c.s+'">'+esc(c.n)+'</a>').join('');
   $('fsoc').innerHTML=socials();
   $('fsrc').innerHTML=SRC.map(([a,,u])=>'<a href="'+u+'" target="_blank" rel="noopener">'+a+' ↗</a>').join('');
   $('ticker').innerHTML=posts.slice(0,6).map(p=>'<a href="#p-'+esc(p.id)+'">'+esc(p.title)+'</a>').join('')||'Welcome to MS UPDATE';
 }
-function show(v){for(const s of ['vHome','vPost','vAdmin','vAbout'])$(s).classList.toggle('hide',s!==v)}
+function show(v){if(v!=='vGst'&&qState){clearInterval(qState.t);qState=null}for(const s of ['vHome','vPost','vAdmin','vAbout','vGst'])$(s).classList.toggle('hide',s!==v)}
 
 function home(list,title,isHome){
   show('vHome');
@@ -489,11 +525,81 @@ async function exportPosts(){
   try{await dl.save({filename:'posts.json',data:JSON.stringify(out)});$('xM').textContent='Downloaded ✓ ('+posts.length+' posts)'}catch(e){$('xM').textContent='Download was cancelled or blocked.'}
 }
 
+let QZ=null,qState=null;
+const GSTRES=[
+ ['UNILAG vLearn','https://vlearn.unilag.edu.ng/login/','UNILAG’s official online learning portal. Log in with your university details to access course materials.','Official'],
+ ['UNILAG General Studies Centre','https://gstonline.unilag.edu.ng/','Official GST Centre website for UNILAG courses, notices and online lectures.','Official'],
+ ['GST Practice Exam','https://gst.lameda-ai.xyz/signup?ref=done','Independent GST practice-exam site by Dotman Tech. Sign up with your course and level to practise.','Independent'],
+ ['Poscholars General Studies App','https://play.google.com/store/apps/details?id=com.poscholarsgstapp','Independent app with thousands of GST practice questions and summary points (Android; also on iPhone).','Independent']];
+function best(){try{return JSON.parse(localStorage.getItem('msu-gst-best')||'{}')}catch(e){return {}}}
+function saveBest(id,p){try{const b=best();if(!(b[id]>=p)){b[id]=p;localStorage.setItem('msu-gst-best',JSON.stringify(b))}}catch(e){}}
+async function loadQuizzes(){if(QZ)return QZ;try{const r=await fetch('quizzes.json',{cache:'no-store'});QZ=await r.json()}catch(e){QZ={courses:[]}}return QZ}
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+async function gstHome(){
+  show('vGst');const el=$('vGst');el.innerHTML='<p class="meta">Loading GST courses…</p>';
+  const d=await loadQuizzes(),b=best();
+  el.innerHTML='<div class="gh"><div><h1><b>GST</b> Practice Hub</h1><p>Prepare for your General Studies exams. Pick a course, attempt the quiz in practice or timed exam mode, and see the correct answers with explanations.</p></div>'
+  +'<svg viewBox="0 0 300 220" aria-hidden="true"><ellipse cx="150" cy="200" rx="120" ry="12" fill="#000" opacity=".25"/><rect x="40" y="40" width="170" height="150" rx="14" fill="#fff"/><rect x="40" y="40" width="170" height="34" rx="14" fill="#87ceeb"/><rect x="40" y="60" width="170" height="14" fill="#87ceeb"/>'+[0,1,2,3].map(i=>'<circle cx="68" cy="'+(98+i*24)+'" r="8" fill="'+(i==1?'#fdd80a':'#e3edf5')+'"/><rect x="86" y="'+(93+i*24)+'" width="'+[100,80,95,70][i]+'" height="10" rx="5" fill="#e3edf5"/>').join('')+'<circle cx="228" cy="70" r="44" fill="#fdd80a"/><path d="M208 70l14 14 26-28" stroke="#0e2a45" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'
+  +'<h2 class="sec">Course quizzes</h2><div class="gcs">'+d.courses.map(c=>'<div class="gc"><div class="top" style="background:'+esc(c.color)+'"><small>'+esc(c.code)+'</small><h3>'+esc(c.title)+'</h3></div><div class="bd"><span class="meta">'+c.questions.length+' questions'+(b[c.id]!=null?' · Best score: <b>'+b[c.id]+'%</b>':'')+'</span><div class="acts"><a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#gst-'+esc(c.id)+'">Attempt quiz</a><button class="btn" data-study="'+esc(c.id)+'">Study answers</button></div></div></div>').join('')+'</div>'
+  +'<p class="meta" style="margin-top:14px">Practice questions written by MS UPDATE for revision. Always study your official course materials too.</p>'
+  +'<h2 class="sec" style="margin-top:34px">More GST resources</h2><div class="gres">'+GSTRES.map(([n,u,t,k])=>'<a href="'+u+'" target="_blank" rel="noopener noreferrer"><span class="tag'+(k==='Official'?'':' ind')+'">'+k+'</span><b>'+esc(n)+' ↗</b><span>'+esc(t)+'</span></a>').join('')+'</div>';
+  el.querySelectorAll('[data-study]').forEach(x=>x.onclick=()=>gstStudy(x.dataset.study));
+  document.title='GST Practice Hub — MS UPDATE';
+}
+async function gstStudy(id){
+  const d=await loadQuizzes(),c=d.courses.find(x=>x.id===id);if(!c)return gstHome();
+  show('vGst');scrollTo(0,0);
+  $('vGst').innerHTML='<div class="qz"><a href="#gst" class="meta" style="text-decoration:none;color:var(--g2);font-weight:700">← All GST courses</a><h1 style="font-size:clamp(26px,3.6vw,36px);margin:10px 0 4px">'+esc(c.code)+': '+esc(c.title)+'</h1><p class="meta">Study mode: every question with its correct answer.</p>'
+  +c.questions.map((q,i)=>'<div class="rv"><div class="q">'+(i+1)+'. '+esc(q.q)+'</div><div class="c">✓ '+esc(q.o[q.a])+'</div><div class="meta" style="margin-top:4px">'+esc(q.e)+'</div></div>').join('')
+  +'<p><a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="#gst-'+esc(c.id)+'">Attempt this quiz</a></p></div>';
+}
+async function gstQuiz(id){
+  const d=await loadQuizzes(),c=d.courses.find(x=>x.id===id);if(!c){location.hash='gst';return}
+  show('vGst');document.title=c.code+' quiz — MS UPDATE';
+  $('vGst').innerHTML='<div class="qz"><a href="#gst" class="meta" style="text-decoration:none;color:var(--g2);font-weight:700">← All GST courses</a><h1 style="font-size:clamp(26px,3.6vw,36px);margin:10px 0 6px">'+esc(c.code)+': '+esc(c.title)+'</h1><p class="meta">'+c.questions.length+' questions. Choose a mode:</p>'
+  +'<div class="gcs" style="margin-top:14px"><div class="gc"><div class="bd"><b style="font-family:Archivo;font-size:18px">Practice mode</b><span class="meta">See if you are right after each question, with an explanation. No time limit.</span><div class="acts"><button class="btn pri" id="mP">Start practice</button></div></div></div>'
+  +'<div class="gc"><div class="bd"><b style="font-family:Archivo;font-size:18px">Exam mode</b><span class="meta">'+c.questions.length+' minutes on the clock. Answers and score shown at the end.</span><div class="acts"><button class="btn pri" id="mE">Start exam</button></div></div></div></div></div>';
+  $('mP').onclick=()=>startQuiz(c,'p');$('mE').onclick=()=>startQuiz(c,'e');
+}
+function startQuiz(c,mode){
+  const qs=shuf(c.questions).map(q=>{const ord=shuf(q.o.map((_,i)=>i));return {q:q.q,e:q.e,o:ord.map(i=>q.o[i]),a:ord.indexOf(q.a)}});
+  clearInterval(qState&&qState.t);
+  qState={c,mode,qs,i:0,ans:Array(qs.length).fill(null),end:mode==='e'?Date.now()+qs.length*60000:0,t:null};
+  if(mode==='e')qState.t=setInterval(()=>{const tm=$('qT');if(!tm||!qState){return}const left=Math.max(0,qState.end-Date.now());tm.textContent=fmtT(left);if(left<=0)finishQuiz()},1000);
+  renderQ();
+}
+const fmtT=ms=>{const s=Math.ceil(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function renderQ(){
+  const S=qState,q=S.qs[S.i],n=S.qs.length,picked=S.ans[S.i],shown=S.mode==='p'&&picked!=null;
+  $('vGst').innerHTML='<div class="qz"><div class="qh"><span class="meta"><b>'+esc(S.c.code)+'</b> · Question '+(S.i+1)+' of '+n+(S.mode==='p'?' · Practice':' · Exam')+'</span>'+(S.mode==='e'?'<span class="timer" id="qT">'+fmtT(S.end-Date.now())+'</span>':'')+'</div><div class="bar"><i style="width:'+((S.i+(picked!=null?1:0))/n*100)+'%"></i></div>'
+  +'<h2>'+esc(q.q)+'</h2>'+q.o.map((o,j)=>{let cls='';if(shown){if(j===q.a)cls='ok';else if(j===picked)cls='no'}else if(j===picked)cls='sel';return '<button class="opt '+cls+'" data-o="'+j+'"'+(shown?' disabled':'')+'><span class="k">'+'ABCD'[j]+'</span><span>'+esc(o)+'</span></button>'}).join('')
+  +(shown?'<div class="expl"><b>'+(picked===q.a?'Correct!':'Not quite.')+'</b> '+esc(q.e)+'</div>':'')
+  +'<div class="acts" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:8px"><button class="btn" id="qB"'+(S.i===0?' disabled':'')+'>← Previous</button>'
+  +(S.i<n-1?'<button class="btn pri" id="qN"'+(picked==null?' disabled':'')+'>Next →</button>':'<button class="btn pri" id="qF"'+(picked==null&&S.mode==='p'?' disabled':'')+'>Finish & see score</button>')+'</div>'
+  +'<p style="margin-top:18px"><a href="#gst" class="meta" style="color:var(--g2)">Quit quiz</a></p></div>';
+  $('vGst').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(S.mode==='p'&&S.ans[S.i]!=null)return;S.ans[S.i]=+b.dataset.o;renderQ()});
+  $('qB').onclick=()=>{S.i--;renderQ()};
+  $('qN')&&($('qN').onclick=()=>{S.i++;renderQ()});
+  $('qF')&&($('qF').onclick=()=>{const un=S.ans.filter(a=>a==null).length;if(un&&S.mode==='e'){$('qF').textContent='Finish anyway ('+un+' unanswered)';$('qF').onclick=finishQuiz;return}finishQuiz()});
+}
+document.addEventListener('keydown',e=>{if(!qState||$('vGst').classList.contains('hide')||!document.querySelector('.opt'))return;const k='abcd'.indexOf(e.key.toLowerCase());if(k>=0){const b=document.querySelector('[data-o="'+k+'"]');b&&!b.disabled&&b.click()}});
+function finishQuiz(){
+  const S=qState;if(!S)return;clearInterval(S.t);qState=null;
+  const n=S.qs.length,score=S.qs.filter((q,i)=>S.ans[i]===q.a).length,pct=Math.round(score/n*100);saveBest(S.c.id,pct);
+  const msg=pct>=80?'Excellent work!':pct>=60?'Good job — keep revising.':pct>=40?'Fair attempt. Review the answers below.':'Keep practising — study the answers and try again.';
+  $('vGst').innerHTML='<div class="qz"><div class="res"><div class="meta" style="color:#d6e6f3">'+esc(S.c.code)+': '+esc(S.c.title)+'</div><div class="big">'+pct+'%</div><div style="font-size:18px;margin-top:6px">'+score+' of '+n+' correct · '+msg+'</div>'
+  +'<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px"><button class="btn pri" id="rA">Try again</button><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="#gst">All courses</a></div></div>'
+  +'<h2 class="sec">Review your answers</h2>'+S.qs.map((q,i)=>{const a=S.ans[i];return '<div class="rv"><div class="q">'+(i+1)+'. '+esc(q.q)+'</div>'+(a===q.a?'<div class="c">✓ '+esc(q.o[q.a])+'</div>':'<div class="y">✗ Your answer: '+(a==null?'(not answered)':esc(q.o[a]))+'</div><div class="c">✓ Correct: '+esc(q.o[q.a])+'</div>')+'<div class="meta" style="margin-top:4px">'+esc(q.e)+'</div></div>'}).join('')+'</div>';
+  $('rA').onclick=()=>startQuiz(S.c,S.mode);scrollTo(0,0);
+}
+
 function route(force){
   if(!force&&$('vAdmin').contains(document.activeElement)&&!$('vAdmin').classList.contains('hide'))return;
   const h=location.hash.slice(1);
   if(h==='admin'&&!force&&dirty&&!$('vAdmin').classList.contains('hide'))return;
   if(h==='admin'){nav('admin');admin();return}
+  if(h==='gst'){nav('gst');gstHome();return}
+  if(h.startsWith('gst-')){nav('gst');gstQuiz(h.slice(4));return}
   if(h==='about-us'){nav('about');show('vAbout');$('abSoc').innerHTML=socials('btn pri');$('side3').innerHTML=side();document.title='About Us — MS UPDATE';return}
   if(h.startsWith('p-')){const p=posts.find(x=>x.id===h.slice(2));nav(p?.cat);if(p){article(p);document.title=p.title+' — MS UPDATE';return}}
   document.title='MS UPDATE';
