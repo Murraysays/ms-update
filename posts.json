@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:43:11Z",
+ "updated": "2026-12-09T07:01:49Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -12,7 +12,6 @@
  },
  "posts": [
   {
-   "id": "mxexraa2tbpt2",
    "title": "UNILESA FIXES DATE FOR 2026/2027 MATRICULATION CEREMONY, RELEASES SCHEDULE",
    "cat": "news",
    "author": "MS UPDATE",
@@ -20,10 +19,10 @@
    "body": "The University of Ilesa (UNILESA) has announced that its 2026/2027 matriculation ceremony for newly admitted students will hold on Thursday, December 10, 2026, at the University Multipurpose Hall.\n\nThe ceremony, which formally admits fresh students into the University, will be conducted in four streams according to faculties and academic programmes.\n\n**Matriculation ceremony schedule**\n\n- First Stream (8:00 a.m. – 9:00 a.m.): Education, Law, Medical Laboratory Science, Health Sciences, Arts and Nursing Sciences.\n- Second Stream (10:00 a.m. – 11:00 a.m.): Social and Management Sciences, and Science Laboratory Technology.\n- Third Stream (12:00 noon – 1:00 p.m.): Basic Medical Sciences and Sciences.\n- Fourth Stream (2:00 p.m. – 3:00 p.m.): Public Health, Computing, Technology and Agriculture.\n\nCollection and return of matriculation gowns\n\nMatriculating students are expected to collect their academic gowns from their respective Faculty Officers from 9:00 a.m. on Wednesday, December 9, 2026.\n\nAll gowns must be returned immediately after the ceremony on Thursday, December 10. The University warned that loss of or damage to any gown would attract replacement costs, while failure to return gowns as instructed could result in appropriate sanctions.\n\n**Important notice to fresh students**\n\nThe University emphasised that only students who have fulfilled their financial obligations, particularly payment of school fees, will be allowed to participate in the ceremony.\n\nFaculty Officers have also been directed to verify evidence of payment before releasing academic gowns and matriculation oaths.\n\nThe University congratulated the newly admitted students and wished them a successful ceremony and a rewarding academic experience.",
    "featured": false,
    "createdAt": 1796748654026,
-   "updatedAt": 1796748654026
+   "updatedAt": 1796748654026,
+   "id": "mxexraa2tbpt2"
   },
   {
-   "id": "mxep7uxgajd3e",
    "title": "NLNG Undergraduate Scholarship Scheme For Nigerians 2026/27",
    "cat": "scholarships",
    "author": "MS UPDATE",
@@ -33,10 +32,10 @@
    "createdAt": 1796734310740,
    "updatedAt": 1796734459008,
    "sourceName": "NLNG",
-   "sourceUrl": "https://nlngscholarships.smapply.io/prog/ugss/"
+   "sourceUrl": "https://nlngscholarships.smapply.io/prog/ugss/",
+   "id": "mxep7uxgajd3e"
   },
   {
-   "id": "mxep3gyg9y8do",
    "title": "BODE AMAO FOUNDATION SCHOLARSHIP FOR UNDERGRADUATES",
    "cat": "scholarships",
    "author": "MURRAYSAYS",
@@ -46,10 +45,10 @@
    "createdAt": 1796734106008,
    "updatedAt": 1796734132229,
    "sourceName": "Bodeamao",
-   "sourceUrl": "https://bodeamaofoundation.org/"
+   "sourceUrl": "https://bodeamaofoundation.org/",
+   "id": "mxep3gyg9y8do"
   },
   {
-   "id": "mxeifid9mg878",
    "title": "Download Wounds to Wings by Samuel Adekoya (PDF)",
    "cat": "tech",
    "author": "MURRAYSAYS",
@@ -59,10 +58,10 @@
    "createdAt": 1796722910397,
    "updatedAt": 1796722910397,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxeifid9mg878"
   },
   {
-   "id": "mxeg4njd2hx3r",
    "title": "FULLY FUNDED : Apply For The Norman African/Asian Scholarship 2027",
    "cat": "scholarships",
    "author": "MURRAYSAYS",
@@ -72,10 +71,10 @@
    "createdAt": 1796719044649,
    "updatedAt": 1796719044649,
    "sourceName": "Norman",
-   "sourceUrl": "https://www.normanfoundation.uk/scholarships.php"
+   "sourceUrl": "https://www.normanfoundation.uk/scholarships.php",
+   "id": "mxeg4njd2hx3r"
   },
   {
-   "id": "mxdbq0iokgnad",
    "title": "University of Ibadan Orders Closure of Undergraduate Halls",
    "cat": "news",
    "author": "MS UPDATE",
@@ -85,10 +84,10 @@
    "createdAt": 1796651176992,
    "updatedAt": 1796651176992,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxdbq0iokgnad"
   },
   {
-   "id": "mxdb8h9omsjyi",
    "title": "2026/2027 UNILAG Matriculation Ceremony",
    "cat": "unilag",
    "author": "MURRAYSAYS",
@@ -98,10 +97,10 @@
    "createdAt": 1796650358892,
    "updatedAt": 1796650358892,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxdb8h9omsjyi"
   },
   {
-   "id": "mxczollz1kvkg",
    "title": "STEPS TO REGISTER 2027 JAMB WITHOUT STRESS",
    "cat": "admissions",
    "author": "MS UPDATE",
@@ -111,10 +110,10 @@
    "createdAt": 1796630955623,
    "updatedAt": 1796631721519,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxczollz1kvkg"
   },
   {
-   "id": "mxcwsx7x06zkf",
    "title": "NGO VACANCY ALERT ‼️",
    "cat": "jobs",
    "author": "MURRAYSAYS",
@@ -124,10 +123,10 @@
    "createdAt": 1796626118445,
    "updatedAt": 1796626118445,
    "sourceName": "MSH",
-   "sourceUrl": "https://msh.wd503.myworkdayjobs.com/en-US/External?source=LinkedIn&locationCountry=db69d536446c11de98360015c5e6daf6"
+   "sourceUrl": "https://msh.wd503.myworkdayjobs.com/en-US/External?source=LinkedIn&locationCountry=db69d536446c11de98360015c5e6daf6",
+   "id": "mxcwsx7x06zkf"
   },
   {
-   "id": "mxcvy1m33jvq4",
    "title": "ACADEMIC CALENDAR UPDATE",
    "cat": "unilag",
    "author": "MURRAYSAYS",
@@ -137,10 +136,10 @@
    "createdAt": 1796624677803,
    "updatedAt": 1796624723563,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxcvy1m33jvq4"
   },
   {
-   "id": "mxcv896swpfah",
    "title": "‼️ ONGOING UNDERGRADUATE SCHOLARSHIPS ‼️",
    "cat": "scholarships",
    "author": "MURRAYSAYS",
@@ -150,10 +149,10 @@
    "createdAt": 1796623474564,
    "updatedAt": 1796623474564,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxcv896swpfah"
   },
   {
-   "id": "mxc177h7i5qs4",
    "title": "NELFUND Update",
    "cat": "news",
    "author": "MURRAYSAYS",
@@ -163,10 +162,10 @@
    "createdAt": 1796573037211,
    "updatedAt": 1796573037211,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxc177h7i5qs4"
   },
   {
-   "id": "mxc0rn2c9s5ns",
    "title": "IMPORTANT UPDATE ON UNILAG'S COURSE REGISTRATION",
    "cat": "unilag",
    "author": "MURRAYSAYS",
@@ -176,10 +175,10 @@
    "createdAt": 1796572310916,
    "updatedAt": 1796572310916,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxc0rn2c9s5ns"
   },
   {
-   "id": "mxbvqu89gnw4h",
    "title": "NOTICE OF POWER OUTAGE ON CAMPUS",
    "cat": "unilag",
    "author": "MS UPDATE",
@@ -191,10 +190,10 @@
    "imageAsset": "0c8c03a96c925a64da5d7a1b6fc15470",
    "sourceName": "MS UPDATE",
    "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxbvqu89gnw4h",
    "image": "images/0c8c03a96c925a64da5d7a1b6fc15470.jpg"
   },
   {
-   "id": "mxbve181nzdc1",
    "title": "IMPORTANT NOTICE: EXTENSION OF REGISTRATION DEADLINE",
    "cat": "unilag",
    "author": "MS UPDATE",
@@ -204,10 +203,10 @@
    "createdAt": 1796563278001,
    "updatedAt": 1796563300391,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxbve181nzdc1"
   },
   {
-   "id": "mxbo4z60okn3h",
    "title": "50 JAMB likely  Questions on Wounds to Wings",
    "cat": "tech",
    "author": "MURRAYSAYS",
@@ -217,10 +216,10 @@
    "createdAt": 1796551098120,
    "updatedAt": 1796551098120,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxbo4z60okn3h"
   },
   {
-   "id": "mxbnw5kwsiuuy",
    "title": "FEMI BEWAJI FOUNDATION UNDERGRADUATE SCHOLARSHIP",
    "cat": "scholarships",
    "author": "MURRAYSAYS",
@@ -230,10 +229,10 @@
    "createdAt": 1796550686528,
    "updatedAt": 1796550686528,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mxbnw5kwsiuuy"
   },
   {
-   "id": "mx9dyyjq46tfi",
    "title": "2027 Mono Fellowship Programme",
    "cat": "jobs",
    "author": "MS UPDATE",
@@ -242,10 +241,10 @@
    "featured": false,
    "createdAt": 1796413088870,
    "updatedAt": 1796413088870,
-   "sourceUrl": "https://t.co/klLR916Azn"
+   "sourceUrl": "https://t.co/klLR916Azn",
+   "id": "mx9dyyjq46tfi"
   },
   {
-   "id": "mx9bb5lmvfomg",
    "title": "IMPORTANT UPDATE",
    "cat": "unilag",
    "author": "MURRAYSAYS",
@@ -255,10 +254,10 @@
    "createdAt": 1796408619034,
    "updatedAt": 1796408619034,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mx9bb5lmvfomg"
   },
   {
-   "id": "mx94kbpldhm5e",
    "title": "UNILAG POSTPONES 2026/2027 ORIENTATION AND MATRICULATION CEREMONY!",
    "cat": "unilag",
    "author": "MURRAYSAYS",
@@ -268,10 +267,10 @@
    "createdAt": 1796397289545,
    "updatedAt": 1796397289545,
    "sourceName": "MS UPDATE",
-   "sourceUrl": "https://bit.ly/MS_UPDATE"
+   "sourceUrl": "https://bit.ly/MS_UPDATE",
+   "id": "mx94kbpldhm5e"
   },
   {
-   "id": "unilag-orange-unilag-gbv-campaign-event-dec-8",
    "title": "UNILAG launches ORANGE UNILAG campaign against gender-based violence, awareness event set for December 8",
    "cat": "unilag",
    "author": "MS UPDATE",
@@ -281,10 +280,10 @@
    "createdAt": 1796367636050,
    "updatedAt": 1796367636050,
    "sourceName": "UNILAG",
-   "sourceUrl": "https://unilag.edu.ng/unilag-launches-orange-unilag-campaign-to-strengthen-fight-againstgender-based-violence/"
+   "sourceUrl": "https://unilag.edu.ng/unilag-launches-orange-unilag-campaign-to-strengthen-fight-againstgender-based-violence/",
+   "id": "unilag-orange-unilag-gbv-campaign-event-dec-8"
   },
   {
-   "id": "jamb-2027-utme-de-activity-schedule",
    "title": "JAMB releases 2027 UTME and Direct Entry timetable: exam holds March 15–25",
    "cat": "exams",
    "author": "MS UPDATE",
@@ -294,10 +293,10 @@
    "createdAt": 1796327163919,
    "updatedAt": 1796327163919,
    "sourceName": "JAMB",
-   "sourceUrl": "https://jamb.gov.ng/news"
+   "sourceUrl": "https://jamb.gov.ng/news",
+   "id": "jamb-2027-utme-de-activity-schedule"
   },
   {
-   "id": "jamb-2027-utme-application-sale-begins-dec-3",
    "title": "JAMB starts selling 2027 UTME application documents today, December 3",
    "cat": "exams",
    "author": "MS UPDATE",
@@ -307,10 +306,10 @@
    "createdAt": 1796327163919,
    "updatedAt": 1796327163919,
    "sourceName": "JAMB",
-   "sourceUrl": "https://jamb.gov.ng/news"
+   "sourceUrl": "https://jamb.gov.ng/news",
+   "id": "jamb-2027-utme-application-sale-begins-dec-3"
   },
   {
-   "id": "welcome01",
    "title": "Welcome to MS UPDATE: your home for news, information and updates",
    "cat": "news",
    "author": "MS UPDATE",
@@ -318,10 +317,10 @@
    "body": "Welcome to **MS UPDATE**, a place for timely news, useful information and updates you can act on.\n\n## What we cover\n\n- Admissions news and screening updates\n- Scholarships and funding opportunities\n- Jobs, internships and career tips\n- Exams, results and NYSC information\n- Tech tips and general news\n\n## How to stay updated\n\nUse the share buttons under every post to send updates to friends on WhatsApp, Telegram and other channels.\n\n(Sample post: edit or delete it from the Write page.)",
    "featured": true,
    "createdAt": 1796313600000,
-   "updatedAt": 1796313600000
+   "updatedAt": 1796313600000,
+   "id": "welcome01"
   },
   {
-   "id": "admcheck02",
    "title": "How to check your admission status: a step-by-step guide",
    "cat": "admissions",
    "author": "MS UPDATE",
@@ -329,10 +328,10 @@
    "body": "Checking your admission status is quick if you have your details ready.\n\n## Before you start\n\n- Your registration number\n- The email and phone number you registered with\n- A stable internet connection\n\n## Steps\n\n- Visit the official admission portal of your institution\n- Log in with your registration details\n- Open the admission status page\n- If you have been offered admission, accept the offer and print your letter\n\n| Step | What to do | Where |\n|---|---|---|\n| 1 | Log in | Official portal |\n| 2 | Check status | Admission page |\n| 3 | Accept offer | Portal dashboard |\n| 4 | Print letter | Portal dashboard |\n\n(Sample post: edit or delete it from the Write page.)",
    "featured": false,
    "createdAt": 1796227200000,
-   "updatedAt": 1796227200000
+   "updatedAt": 1796227200000,
+   "id": "admcheck02"
   },
   {
-   "id": "scholar03",
    "title": "Scholarship application checklist: documents you should prepare early",
    "cat": "scholarships",
    "author": "MS UPDATE",
@@ -340,10 +339,10 @@
    "body": "Scholarship deadlines often come with short notice. Having your documents ready gives you a real advantage.\n\n## Core documents\n\n- Recent passport photograph\n- Birth certificate or age declaration\n- Admission letter or student ID\n- Academic transcript or result slip\n- A short personal statement\n- Reference letter from a lecturer or teacher\n\n## Tips\n\nKeep scanned copies in one folder on your phone, and always apply through official links only. Never pay anyone to secure a scholarship for you.\n\n(Sample post: edit or delete it from the Write page.)",
    "featured": false,
    "createdAt": 1796140800000,
-   "updatedAt": 1796140800000
+   "updatedAt": 1796140800000,
+   "id": "scholar03"
   },
   {
-   "id": "jobs04",
    "title": "Five ways to make your CV stand out for internships",
    "cat": "jobs",
    "author": "MS UPDATE",
@@ -351,10 +350,10 @@
    "body": "## 1. Lead with a short profile\n\nTwo or three lines on who you are and what you are looking for.\n\n## 2. Show results, not duties\n\nWrite what you achieved, with numbers where you can.\n\n## 3. Keep it to one page\n\nFor internships, one clear page is enough.\n\n## 4. Tailor it\n\nAdjust your skills section to match each role.\n\n## 5. Check spelling twice\n\nSmall mistakes cost interviews.\n\n(Sample post: edit or delete it from the Write page.)",
    "featured": false,
    "createdAt": 1796054400000,
-   "updatedAt": 1796054400000
+   "updatedAt": 1796054400000,
+   "id": "jobs04"
   },
   {
-   "id": "nysc05",
    "title": "NYSC mobilisation: documents to keep ready",
    "cat": "nysc",
    "author": "MS UPDATE",
@@ -362,7 +361,8 @@
    "body": "Being prepared makes registration and camp much smoother.\n\n## Keep these ready\n\n- Statement of result or certificate\n- Green card or call-up letter once issued\n- Valid ID\n- Passport photographs\n- Medical fitness certificate\n\nAlways follow announcements from official NYSC channels.\n\n(Sample post: edit or delete it from the Write page.)",
    "featured": false,
    "createdAt": 1795968000000,
-   "updatedAt": 1795968000000
+   "updatedAt": 1795968000000,
+   "id": "nysc05"
   }
  ]
 }
