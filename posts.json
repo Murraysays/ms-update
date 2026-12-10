@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:46:44.555122+00:00",
+ "updated": "2026-12-10T13:51:33.230470+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -12,15 +12,28 @@
  },
  "posts": [
   {
+   "id": "mxhm5vsw9f9o0",
+   "title": "Important Notice to ALL UNILAG Newly Admitted UTME and Direct Entry Students",
+   "cat": "unilag",
+   "author": "MS UPDATE",
+   "excerpt": "Closure of Screening/Registration Exercise",
+   "body": "The University of Lagos wishes to inform all newly admitted UTME and Direct Entry (DE) students that the screening/registration exercise will close on Wednesday, December 16, 2026. \n\nFurthermore, the payment portal will be closed on Thursday, December 17, 2026.",
+   "featured": false,
+   "createdAt": 1796910578240,
+   "updatedAt": 1796910631719,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
+  {
    "id": "mxhlyiqtcfu11",
    "title": "ISLAMIC DEVELOPMENT BANK (IsDB) SCHOLARSHIP 2027–2028",
    "cat": "scholarships",
    "author": "MURRAYSAYS",
    "excerpt": "FULLY FUNDED",
    "body": "The Islamic Development Bank is inviting applications for its 2027–2028 scholarship programmes.\n\n**Benefits:**\n- Tuition fee support.\n- Monthly living allowance.\n- Medical support.\n- Return airfare for eligible international students.\n\n**Available Programmes:**\n- Undergraduate Scholarship.\n- Master's Scholarship.\n- PhD Scholarship.\n- Postdoctoral Research Scholarship.\n\n**Eligibility:**\n● Open to international students. \n● Academic and age requirements vary by scholarship category.\n\n**Apply Here 📌**\nhttps://www.isdb.org/scholarships\n\nDeadline: 8 January 2027.",
-   "featured": true,
+   "featured": false,
    "createdAt": 1796910234725,
-   "updatedAt": 1796910296315,
+   "updatedAt": 1796910641382,
    "sourceName": "MS UPDATE",
    "sourceUrl": "https://bit.ly/MS_UPDATE"
   },
