@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:03:37+00:00",
+ "updated": "2026-12-10T13:45:50+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxhlyiqtcfu11",
+   "title": "ISLAMIC DEVELOPMENT BANK (IsDB) SCHOLARSHIP 2027–2028",
+   "cat": "scholarships",
+   "author": "MURRAYSAYS",
+   "excerpt": "FULLY FUNDED",
+   "body": "The Islamic Development Bank is inviting applications for its 2027–2028 scholarship programmes.\n\n**Benefits:**\n- Tuition fee support.\n- Monthly living allowance.\n- Medical support.\n- Return airfare for eligible international students.\n\n**Available Programmes:**\n- Undergraduate Scholarship.\n- Master's Scholarship.\n- PhD Scholarship.\n- Postdoctoral Research Scholarship.\n\n**Eligibility:**\n● Open to international students. \n● Academic and age requirements vary by scholarship category.\n\n**Apply Here 📌**\nhttps://www.isdb.org/scholarships\n\nDeadline: 8 January 2027.",
+   "featured": true,
+   "createdAt": 1796910234725,
+   "updatedAt": 1796910296315,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "unilag-erasmus-exchange-szczecin-poland-deadline-dec-14",
    "title": "UNILAG undergraduates can apply for Erasmus+ exchange semester in Poland; deadline December 14",
@@ -407,7 +420,7 @@
    "author": "MS UPDATE",
    "excerpt": "MS UPDATE is live. Here is what we cover and how to make sure you never miss an important update.",
    "body": "Welcome to **MS UPDATE**, a place for timely news, useful information and updates you can act on.\n\n## What we cover\n\n- Admissions news and screening updates\n- Scholarships and funding opportunities\n- Jobs, internships and career tips\n- Exams, results and NYSC information\n- Tech tips and general news\n\n## How to stay updated\n\nUse the share buttons under every post to send updates to friends on WhatsApp, Telegram and other channels.\n\n(Sample post: edit or delete it from the Write page.)",
-   "featured": true,
+   "featured": false,
    "createdAt": 1796313600000,
    "updatedAt": 1796313600000
   },
