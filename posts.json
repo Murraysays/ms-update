@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:02:16.349588+00:00",
+ "updated": "2026-12-13T07:02:05Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "unilag-portal-payment-channel-down-until-dec-14",
+   "title": "UNILAG portal payment channel down for maintenance until Monday, December 14",
+   "cat": "unilag",
+   "author": "MS UPDATE",
+   "excerpt": "The University of Lagos says the payment channel on its student portal is temporarily unavailable for scheduled maintenance and should be back on Monday, December 14, 2026.",
+   "body": "The University of Lagos has announced that the payment channel on the UNILAG portal is temporarily unavailable.\n\nAccording to a notice from the university's Communication Unit, published on Saturday, December 12, 2026, the outage is due to scheduled maintenance work on the system.\n\n## When will it be back?\n\nThe university expects normal operations to resume on **Monday, December 14, 2026**. No specific time was given.\n\n## What this means for students\n\n- Payments through the UNILAG portal cannot be made until the channel is restored.\n- Students who planned to pay fees over the weekend should check the portal again from Monday.\n\nThe university apologised for the inconvenience and thanked students and other portal users for their patience.\n\nSource: [UNILAG official website](https://unilag.edu.ng/temporary-unavailability-of-the-payment-channel-on-unilag-portal/)",
+   "featured": false,
+   "createdAt": 1797145247099,
+   "updatedAt": 1797145247099,
+   "sourceName": "UNILAG",
+   "sourceUrl": "https://unilag.edu.ng/temporary-unavailability-of-the-payment-channel-on-unilag-portal/"
+  },
   {
    "id": "unilag-birmingham-joint-postgraduate-programmes-autumn-2027",
    "title": "UNILAG and University of Birmingham open joint master's programmes in Lagos, starting Autumn 2027",
