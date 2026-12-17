@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:03:20Z",
+ "updated": "2026-12-17T22:02:51Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,32 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "stars-2027-att-fellowship-african-scientists-feb-15",
+   "title": "Fully funded African STARS Fellowship 2027 opens for young scientists; apply by February 15",
+   "cat": "scholarships",
+   "author": "MS UPDATE",
+   "excerpt": "Scientists aged 35 or under who were born in or live in Africa can apply for 4 to 6 months of funded training in genomics, diagnostics and vaccine manufacturing. Deadline: 15 February 2027.",
+   "body": "The African STARS Fellowship Programme has opened its 2027 call for the Advanced and Translational Training (ATT) Fellowship, a fully funded programme lasting 4 to 6 months.\n\nIt is run by the Centre for Epidemic Response and Innovation (CERI) at Stellenbosch University, South Africa, and the Center for Africa's Resilience to Epidemics (CARE) at the Institut Pasteur de Dakar, Senegal, with support from the Mastercard Foundation.\n\nApplications close on 15 February 2027 at 23:59 South African time (SAST).\n\n## What you will learn\n\nTraining covers genomics for public health, genomic diagnostic design and/or vaccine manufacturing. Fellows also get leadership training in grants and financial management, team management and strategy.\n\n## Who can apply\n\n- People born in and/or living in Africa\n- Aged 35 or younger\n- Holders of a Master's degree, awarded or due by July 2027 (a PhD is an advantage)\n- At least 3 years of research, innovation or industry experience\n- Fluent in English or French\n- Willing to stay in Africa after the training\n\nWomen are strongly encouraged to apply.\n\n## What it covers\n\n- Travel, visa support and accommodation\n- A monthly living stipend\n- Mentorship and access to the programme's alumni network\n\n## How to apply\n\nComplete the online form linked on the [African STARS application page](https://www.starsfellows.africa/applyattypp/). You will need:\n\n- A CV using the template provided\n- At least one recommendation letter\n- A video of no more than 2 minutes on why you are suited and how the fellowship fits your goals\n\nThe form also asks for a personal statement, your preferred training site (CERI or CARE) and your training language.\n\nSource: [African STARS Fellowship official website](https://www.starsfellows.africa/applyattypp/)",
+   "featured": false,
+   "createdAt": 1797544906564,
+   "updatedAt": 1797544906564,
+   "sourceName": "African STARS Fellowship",
+   "sourceUrl": "https://www.starsfellows.africa/applyattypp/"
+  },
+  {
+   "id": "myschool-fed-poly-damaturu-second-batch-admission-2026-2027",
+   "title": "Federal Polytechnic Damaturu releases second batch admission list for 2026/2027",
+   "cat": "admissions",
+   "author": "MS UPDATE",
+   "excerpt": "The second batch list is out, along with the ND and HND part-time lists, Myschool reports. Candidates can check their status on their JAMB profile and the polytechnic's portal.",
+   "body": "The Federal Polytechnic, Damaturu has released its second batch admission list for the 2026/2027 session, according to a Myschool report dated 16 December 2026.\n\nThe admission lists for the ND and HND part-time programmes are also out.\n\n## What to do if you applied\n\n- Log in to your JAMB profile to check your admission status and print your admission letter.\n- Check your status and print your letter on the polytechnic's own portal.\n- If you have been admitted, collect your registration permit from the Admission Office so you can complete your registration.\n\n## Confirm before you act\n\nWe could not open the polytechnic's own notice. Confirm your admission on your JAMB profile and with the polytechnic's Admission Office before making any payment.\n\nSource: [Myschool](https://myschool.ng/news/fed-poly-damaturu-2nd-batch-admission-list-2026-2027-session-out)",
+   "featured": false,
+   "createdAt": 1797544906564,
+   "updatedAt": 1797544906564,
+   "sourceName": "Myschool",
+   "sourceUrl": "https://myschool.ng/news/fed-poly-damaturu-2nd-batch-admission-list-2026-2027-session-out"
+  },
   {
    "id": "ughe-mastercard-scholars-mghd-masters-rwanda-jan-31",
    "title": "Mastercard Foundation scholarship for a global health master's in Rwanda opens to African graduates",
