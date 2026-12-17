@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:02:02Z",
+ "updated": "2026-12-17T07:07:54Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxr7vdbrjx4zu",
+   "title": "Dangote Industries Limited is Hiring",
+   "cat": "jobs",
+   "author": "MURRAYSAYS",
+   "excerpt": "Check Job Vacancy",
+   "body": "**Requirements:**\n- Bachelor's degree in IT, Computer Science, Information Systems or Cybersecurity\n- 8 to 10 years in IT governance, risk, compliance, audit or security\n- 3 to 5 years in a leadership role\n- Hands-on with COBIT, ISO 27001, ITIL or NIST\n- Experience managing regulatory compliance and IT audits\n- CISA, CISM, CRISC or ISO 27001 certification preferred\n\n**Apply:** https://careers.dangote.com/job/Dangote-Petrochemicals-%28DPRP%29-Lead%2C-IT-Governance-and-Compliance-Dang/1379949857/\n\nKnow someone job hunting who should see this? Share this with them now.",
+   "featured": false,
+   "createdAt": 1797491234871,
+   "updatedAt": 1797491234871,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "unilag-unodc-sextortion-campaign-launched-report-cases",
    "title": "UNILAG and UNODC launch campaign against sextortion, urge students to report cases promptly",
