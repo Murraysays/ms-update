@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:17:44.678170+00:00",
+ "updated": "2026-12-19T08:59:08.082257+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxu6pdablrc46",
+   "title": "SparkFun Inventor's Kit (SIK)",
+   "cat": "tech",
+   "author": "MURRAYSAYS",
+   "excerpt": "Embedded Electronics",
+   "body": "The SparkFun Inventor's Kit (SIK) is your map for navigating the waters of beginning embedded electronics. This guide contains all the information you will need to build five projects encompassing the 16 circuits of the SIK. At the center of this guide is one core philosophy: that anyone can (and should) play around with electronics. When you’re done with this guide, you will have built five projects and acquired the know-how to create countless more. Now enough talk — let’s start something!\n\nThe print version of this guide is available as a PDF as well. You can view it online as a flipbook or download it to your computer. To download, click the following link below. Keep in mind that the original file size used for the printed guidebook was reduced for the web. While the file size was reduced, it is still about a 31.8MB download.\n\n**Learn**\nhttps://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v41\n\n**Download PDF**\nhttps://cdn.sparkfun.com/datasheets/Kits/SIK/SIK_v4_Book_Oct_25_FINAL.pdf",
+   "featured": false,
+   "createdAt": 1797670673795,
+   "updatedAt": 1797670673795,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "mxu58c3lnpmkv",
    "title": "ISLAMIC DEVELOPMENT BANK (IsDB) SCHOLARSHIP 2027–2028",
