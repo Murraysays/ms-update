@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:04:25.572472+00:00",
+ "updated": "2026-12-19T12:35:32.089219+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "mxuefxti85tao",
+   "title": "NNPC Human Capital Development Programme 2027",
+   "cat": "jobs",
+   "author": "MURRAYSAYS",
+   "excerpt": "Apply Now",
+   "body": "**Requirements:**\n– Must be a Nigerian\n– Age between 23 and 35 years\n– HND or Bachelor's in Engineering or Physical Sciences\n– Registered on NOGIC JQS portal\n– Active email and mobile phone\n– Interest in technical or digital skills\n\n**Apply:** https://nogicjqs.gov.ng/\n\n**Deadline:** January 15, 2027",
+   "featured": false,
+   "createdAt": 1797683670774,
+   "updatedAt": 1797683670774,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "myjobmag-aeternum-engineering-lab-assistants-jos-plateau",
    "title": "Aeternum Resources is hiring engineering and laboratory assistants at its Jos Plateau mine",
