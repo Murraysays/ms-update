@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:04:03.057629Z",
+ "updated": "2026-12-24T16:03:41.045806+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,50 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "fme-launches-napid-national-academic-publications-database",
+   "title": "FG launches NAPiD, a national database to index academic publications from Nigerian universities",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "The Federal Ministry of Education has launched the National Academic Publications and Indexing Database (NAPiD) to improve the quality and visibility of Nigerian research. It is live at napid.net.",
+   "body": "The Federal Government, through the Federal Ministry of Education, has launched the National Academic Publications and Indexing Database (NAPiD), a national index for academic work produced in Nigeria.\n\nNAPiD operates under the Nigeria Education Repository and Databank (NERD). It was approved by the Federal Executive Council as part of the Special National Indexes of Academic Publications (SNIAP), an initiative championed by the Minister of Education, Dr. Maruf Olatunji Alausa.\n\n## What the database is for\n\n- Improving the quality, credibility and international visibility of Nigerian research.\n- Tackling predatory publishing and the high cost of getting work published.\n- Papers in journals on the index that meet the scheme's standards will count toward career progression, promotion and research grants.\n- Journals and entries are assessed using a 65-point framework.\n\nAs of December 23, 2026, the database had already indexed 516,306 student projects, dissertations and theses.\n\nProfessor Solomon Nwhator of Obafemi Awolowo University, Ile-Ife, has been appointed pioneer National Coordinator. The ministry has called on tertiary institutions and other stakeholders to take part and uphold publishing standards.\n\nThe database is live at napid.net. Students and lecturers who want to know how to submit work should check with their institution.",
+   "featured": false,
+   "createdAt": 1798128101838,
+   "updatedAt": 1798128101838
+  },
+  {
+   "id": "nnpc-not-recruiting-warns-against-fake-job-adverts",
+   "title": "NNPC says it is not recruiting, warns Nigerians to ignore job adverts using its name",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "NNPC Limited has issued a scam alert saying it is not currently hiring. Any genuine recruitment will be announced only on its official website and verified social media pages.",
+   "body": "The Nigerian National Petroleum Company (NNPC) Limited has warned Nigerians to disregard employment adverts circulating online in its name, saying the company is not currently recruiting.\n\nIn a scam alert signed by NNPC Management on Thursday, December 24, 2026, the company said any recruitment it carries out will be announced on its official website and its verified social media handles.\n\n## What job seekers should do\n\n- Ignore any NNPC job advert that does not appear on the company's official website or verified social media pages.\n- Do not send personal documents, bank details or money to anyone promising an NNPC job.\n- Confirm any vacancy directly with NNPC through its official website before applying.\n\nNNPC did not say when it will next recruit. Graduates and job seekers are advised to stay alert, as fake recruitment adverts often target people during the holiday period.",
+   "featured": false,
+   "createdAt": 1798128101838,
+   "updatedAt": 1798128101838
+  },
+  {
+   "id": "uat-toru-orua-accept-admission-jamb-caps-by-8pm-dec-24",
+   "title": "University of Africa, Toru-Orua: accept your admission on JAMB CAPS by 8pm today, December 24",
+   "cat": "admissions",
+   "author": "MS UPDATE",
+   "excerpt": "Candidates offered admission by the University of Africa, Toru-Orua (UAT) who have not accepted on JAMB CAPS must do so by 8:00pm on Thursday, December 24, 2026. The deadline is final.",
+   "body": "The University of Africa, Toru-Orua (UAT), Bayelsa State, has told candidates offered admission through JAMB CAPS who have not yet accepted the offer to do so before 8:00pm on Thursday, December 24, 2026.\n\nThe university said JAMB approved a final reopening of the CAPS portal to allow institutions to complete the 2026 admission exercise, and described this deadline as final. Candidates who chose UAT as their first choice are also asked to check their status.\n\n## How to accept your admission\n\n- Go to the JAMB e-Facility portal: [efacility.jamb.gov.ng](https://efacility.jamb.gov.ng).\n- Log in with your registered email address and password.\n- Click \"Check Admission Status\" and go to CAPS.\n- Review the offer and click \"ACCEPT\".\n\nCandidates who fail to accept within the period risk losing the admission. Anyone with a problem should contact the university's admissions office or the nearest JAMB office immediately.",
+   "featured": false,
+   "createdAt": 1798128101838,
+   "updatedAt": 1798128101838
+  },
+  {
+   "id": "ui-christmas-new-year-holidays-work-resumes-jan-4-2027",
+   "title": "UI announces Christmas and New Year holidays; work resumes December 29 and January 4",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "The University of Ibadan has announced the public holidays for Christmas, Boxing Day and New Year. Work resumes Tuesday, December 29, 2026, and Monday, January 4, 2027.",
+   "body": "The University of Ibadan (UI) has issued a notice on the public holidays declared by the Federal Government for the Christmas and New Year celebrations.\n\n| Date | Status |\n| Friday, December 25, 2026 | Public holiday (Christmas Day) |\n| Monday, December 28, 2026 | Public holiday (Boxing Day) |\n| Tuesday, December 29, 2026 | Work resumes |\n| Friday, January 1, 2027 | Public holiday (New Year's Day) |\n| Monday, January 4, 2027 | Work resumes |\n\nStaff on essential duties are expected to carry on with their responsibilities during the holidays.\n\nThe notice did not give separate instructions for students. Students should follow their faculty and department notices for lecture and examination schedules.",
+   "featured": false,
+   "createdAt": 1798128101838,
+   "updatedAt": 1798128101838
+  },
   {
    "id": "vidaho-investment-analyst-trainee-abuja-n200k-jan-15",
    "title": "Vidaho Limited hiring Investment Analyst Trainees (₦200,000 monthly); apply by January 15, 2027",
