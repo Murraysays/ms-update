@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:02:59.259090Z",
+ "updated": "2026-12-24T07:02:52.435507+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,50 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "delsu-2026-2027-matriculation-jan-9-2027",
+   "title": "DELSU fixes Saturday, January 9, 2027 for 2026/2027 matriculation of new students",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "Delta State University, Abraka will matriculate students admitted for the 2026/2027 session on Saturday, 9 January 2027. Further details are to follow.",
+   "body": "Delta State University (DELSU), Abraka has scheduled the matriculation ceremony for students admitted into the 2026/2027 academic session for Saturday, 9 January 2027.\n\nNewly admitted students have been asked to keep the date free and make arrangements to take part in the ceremony.\n\nThe university's management says further details about the ceremony will be shared in due course. The time, venue and any requirements for the event have not yet been announced.\n\nFreshers should watch DELSU's official website and notice boards, and confirm with their faculties, for the full arrangements before the day.",
+   "featured": false,
+   "createdAt": 1798095675126,
+   "updatedAt": 1798095675126
+  },
+  {
+   "id": "eksu-online-classes-jan-4-campus-resumption-feb-8",
+   "title": "EKSU students resume online on January 4, 2027; on-campus classes return February 8",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "Ekiti State University students will restart academic activities online on Monday, 4 January 2027, with full on-campus activities from Monday, 8 February 2027.",
+   "body": "Students of Ekiti State University (EKSU), Ado-Ekiti will return to academic work in two stages after the holidays, the Students' Union Government has announced, following the university management's holiday bulletin.\n\n## Resumption dates\n\n| Activity | Date |\n| Online academic activities begin | Monday, 4 January 2027 |\n| Full on-campus activities resume | Monday, 8 February 2027 |\n\nThe arrangement applies to all students. Students should be ready for virtual classes from 4 January and plan their return to campus for in-person activities from 8 February.\n\nStudents should check with their departments and the university's official channels for the online class schedule and any other instructions.",
+   "featured": false,
+   "createdAt": 1798095675126,
+   "updatedAt": 1798095675126
+  },
+  {
+   "id": "moaum-vc-whatsapp-account-hacked-ignore-messages",
+   "title": "MOAUM warns: Vice-Chancellor's WhatsApp account has been hacked, ignore all messages from it",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "Rev. Fr. Moses Orshio Adasu University, Makurdi says unauthorised persons have taken over the Vice-Chancellor's WhatsApp account and urges everyone to ignore messages from it.",
+   "body": "The management of Rev. Fr. Moses Orshio Adasu University, Makurdi (MOAUM) has warned staff, students, parents and the public that the WhatsApp account of its Vice-Chancellor, Professor Timothy Terseer Alabar, has been accessed by unauthorised persons.\n\nAccording to the university, the Vice-Chancellor no longer controls what is sent from the account.\n\n## What to ignore\n\nUntil further notice, the university says nobody should respond to messages from that account, even if they look like official university announcements. This includes:\n\n- requests for money or financial help\n- requests for personal information\n- instructions to make any transaction\n\n## Stay safe\n\nStudents and parents should not send money or share personal details in response to any message that appears to come from the Vice-Chancellor's WhatsApp. Confirm any university instruction through MOAUM's official website or offices before acting on it.",
+   "featured": false,
+   "createdAt": 1798095675126,
+   "updatedAt": 1798095675126
+  },
+  {
+   "id": "unizik-christmas-break-dec-23-students-return-jan-23",
+   "title": "UNIZIK closes for Christmas on December 23; university reopens January 4, students return January 23",
+   "cat": "news",
+   "author": "MS UPDATE",
+   "excerpt": "Nnamdi Azikiwe University, Awka shuts for the holidays at the close of work on December 23, 2026. The university reopens on January 4, 2027 and students return on January 23.",
+   "body": "Nnamdi Azikiwe University (UNIZIK), Awka has announced its Christmas and New Year break, according to a notice from the university's Directorate of Information and Public Relations.\n\n## Key dates\n\n| Activity | Date |\n| Break begins | Close of work, Wednesday, 23 December 2026 |\n| University reopens | Monday, 4 January 2027 |\n| Students return | Saturday, 23 January 2027 |\n\nStudents therefore have a longer holiday than the reopening date suggests, as they are expected back on campus 19 days after the university reopens.\n\nStudents should confirm any further instructions, such as hostel arrangements or the academic schedule after resumption, with the university or their faculty before travelling back.",
+   "featured": false,
+   "createdAt": 1798095675126,
+   "updatedAt": 1798095675126
+  },
   {
    "id": "lasu-completes-nuc-accreditation-53-programmes",
    "title": "LASU completes NUC accreditation visits for all 53 programmes it presented; results yet to be announced",
