@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:03:09.172292Z",
+ "updated": "2026-12-29T08:55:19.978406+00:00",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,19 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "my8gzey24q4ox",
+   "title": "UNILAG REOPENS PAYMENT PORTAL",
+   "cat": "unilag",
+   "author": "MURRAYSAYS",
+   "excerpt": "The University of Lagos has once again enabled its payment portal.",
+   "body": "The University of Lagos has once again enabled its payment portal. Consequently, graduating students with outstanding payments on their portals can now proceed to make the necessary payments.\n\nThese include payments for transcripts, ULSU dues, faculty dues and departmental dues, among others. Ensure you confirm the payment isn't show the 2026/2027 session as you've no business with that.\n\nPlease note that the payment window will remain open for only two days. Graduating students are therefore advised to take advantage of this opportunity and clear all outstanding payments within the stipulated period.\n\nHowever, graduating students who mistakenly generated school fees payment advice for a different academic session (2026/27) are not required to make such payments. Instead, they should visit CITS for the necessary correction.\n\n**MURRAYSAYS**\n09162667250",
+   "featured": false,
+   "createdAt": 1798534465130,
+   "updatedAt": 1798534465130,
+   "sourceName": "MS UPDATE",
+   "sourceUrl": "https://bit.ly/MS_UPDATE"
+  },
   {
    "id": "fedpoly-ayede-supplementary-nd-admission-nine-new-courses",
    "title": "Federal Polytechnic Ayede opens supplementary ND admission for nine newly approved courses",
