@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:03:46Z",
+ "updated": "2026-12-29T19:03:55.331169Z",
  "settings": {
   "about": "",
   "facebook": "https://www.facebook.com/murraysays",
@@ -11,6 +11,17 @@
   "x": "https://x.com/Murraysays1"
  },
  "posts": [
+  {
+   "id": "unilag-green-stem-traineeships-kenya-2027-apply-by-jan-3",
+   "title": "UNILAG shares call for paid GREEN-STEM tech traineeships in Nairobi, Kenya; apply by January 3, 2027",
+   "cat": "unilag",
+   "author": "MS UPDATE",
+   "excerpt": "Final-year IT, Computer Science, Data Science and related STEM students, plus recent graduates with software experience, can apply for three-month paid traineeships in Nairobi starting January 2027.",
+   "body": "The University of Lagos has published a call for applications for the GREEN-STEM Industry Traineeships in Kenya (2027 cohort), a three-month, full-time on-site placement with tech companies in Nairobi.\n\nApplications close on **January 3, 2027**, and the traineeships begin in January 2027.\n\n## Who can apply\n\n- Final-year Bachelor's students in IT, Computer Science, Data Science or related engineering/STEM fields\n- Recent graduates with practical software development experience are also encouraged to apply\n\n## Available placements\n\n- Software Development Intern, IoT and Energy Systems (AceleAfrica Ltd.)\n- Data Analysis and Machine Learning Trainee (Farm Mall)\n- Backend Developer Intern (Farm Mall)\n\n## Benefits\n\n- Stipend of €1,230 per month (€3,690 in total)\n- Visa cost reimbursement of up to €200\n- Workspace, mentorship and testing hardware/platforms from the host companies\n\nTravel and accommodation are paid by the participant, though guidance is provided. The placement runs Monday to Friday in Nairobi, and a confidentiality agreement must be signed before onboarding.\n\n## How to apply\n\nPrepare your CV, a cover letter or statement of interest, proof of academic qualifications, and GitHub or portfolio links if you have them.\n\n- **Placement 1 (Software Development):** email janiffer@aceleafrica.com, copying info@aceleafrica.com and advancement@uonbi.ac.ke, with the subject \"Technology Skills Placement Program-Software Development\".\n- **Placements 2 and 3 (Farm Mall):** email farmmall2025@gmail.com, copying advancement@uonbi.ac.ke, with the subject \"GREEN-STEM Traineeship Application\".\n\nFull role details are in the [official call document](https://unilag.edu.ng/wp-content/uploads/2026/12/GREEN-STEM-Traineship-mobility-call-1-2.pdf), and the announcement is on the [UNILAG website](https://unilag.edu.ng/call-for-applications-green-stem-industry-traineeships-in-kenya-2027-cohort/).",
+   "featured": false,
+   "createdAt": 1798570955832,
+   "updatedAt": 1798570955832
+  },
   {
    "id": "jaza-energy-talent-acquisition-intern-ikeja-lagos",
    "title": "Jaza Energy hiring a Talent Acquisition Intern in Ikeja, Lagos; pay ₦100,000–₦150,000 a month",
