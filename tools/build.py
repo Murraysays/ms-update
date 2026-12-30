@@ -14,7 +14,7 @@ import re
 import shutil
 import sys
 
-BASE = "https://murraysays.github.io/ms-update/"
+BASE = "https://luminous-chebakia-425716.netlify.app/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS = os.path.join(ROOT, "posts.json")
 IMAGES = os.path.join(ROOT, "images")
