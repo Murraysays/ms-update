@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>if(location.hostname==="murraysays.github.io"){location.replace("https://ms-update.netlify.app/"+location.pathname.replace(/^\/ms-update\/?/,"")+location.search+location.hash)}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MS UPDATE</title>
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -388,7 +389,7 @@ function home(list,title,isHome){
 
 function article(p){
   show('vPost');loadImg(p);const c=catOf(p.cat),i=posts.indexOf(p),prev=posts[i+1],next=posts[i-1];
-  const sb=String(settings.shareBase||''),url=STANDALONE?location.href.split('#')[0].replace(/p\/[a-z0-9-]+\/?$/i,'')+'p/'+p.id+'/':(/^https:\/\/[^\s#]+$/.test(sb)?sb:SITE)+'#p-'+p.id,t=encodeURIComponent(p.title+' — MS UPDATE'),u=encodeURIComponent(url);
+  const sb=String(settings.shareBase||''),url=STANDALONE?location.href.split('#')[0].replace(/p\/[a-z0-9-]+\/?$/i,'')+'p/'+p.id+'/':(/^https:\/\/[^\s#]+$/.test(sb)?(/\/$/.test(sb)?sb+'p/'+p.id+'/':sb+'#p-'+p.id):SITE+'#p-'+p.id),t=encodeURIComponent(p.title+' — MS UPDATE'),u=encodeURIComponent(url);
   const rel=posts.filter(x=>x.cat===p.cat&&x!==p).slice(0,3);
   $('art').innerHTML='<h1>'+esc(p.title)+'</h1><div class="meta"><span>'+fmt(p.createdAt)+'</span><span>By '+esc(p.author||'MS UPDATE')+'</span>'+(p.updatedAt&&p.updatedAt-p.createdAt>36e5?'<span>Updated '+fmt(p.updatedAt)+'</span>':'')+'</div><div class="cov">'+cover(p)+'</div>'
   +'<div class="body">'+md(p.body)+'</div>'
