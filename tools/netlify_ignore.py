@@ -5,7 +5,7 @@ Netlify runs this before building. Exit code 0 = skip this deploy (uses no
 credits), 1 = go ahead and build. The GitHub website is not affected.
 
 Deploy only when:
-  1. a release time has passed since the last deploy (Monday and Thursday
+  1. a release time has passed since the last deploy (Monday, Wednesday and Friday
      08:00 Lagos for the owner's posts; Monday 08:00 also for imported posts), or
   2. anything other than posts, share pages and post images changed (site
      design, quizzes, settings files), or
@@ -45,7 +45,7 @@ def decide():
     if rel.timestamp() > old_time:
         return BUILD, f"release time {rel.isoformat()} has passed"
 
-    return SKIP, "posts wait for the next release (Mon/Thu 08:00 Lagos)"
+    return SKIP, "posts wait for the next release (Mon/Wed/Fri 08:00 Lagos)"
 
 
 if __name__ == "__main__":

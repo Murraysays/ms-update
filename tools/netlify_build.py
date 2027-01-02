@@ -5,8 +5,8 @@ GitHub Pages serves the repo as it is (every post live at once).
 On Netlify this script runs before publishing and holds back posts made by the
 automatic import until the weekly release:
 
-- Posts written by the owner on the Write page go live twice a week, at the
-  owner release times: Monday and Thursday at 08:00 Lagos time.
+- Posts written by the owner on the Write page go live three times a week, at the
+  owner release times: Monday, Wednesday and Friday at 08:00 Lagos time.
 - Imported posts ("auto") go live once a week: Monday at 08:00 Lagos time.
 (The Netlify free plan allows about 20 deploys a month, so posts are batched.)
 
@@ -20,7 +20,7 @@ import os
 import shutil
 
 # (weekday, hour) with Monday = 0 ... Sunday = 6, in Lagos time
-OWNER_RELEASES = [(0, 8), (3, 8)]   # Monday and Thursday 08:00
+OWNER_RELEASES = [(0, 8), (2, 8), (4, 8)]   # Monday, Wednesday and Friday 08:00
 AUTO_RELEASES = [(0, 8)]            # Monday 08:00
 LAGOS = dt.timezone(dt.timedelta(hours=1))  # Africa/Lagos, no daylight saving
 
