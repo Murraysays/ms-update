@@ -5,9 +5,10 @@ GitHub Pages serves the repo as it is (every post live at once).
 On Netlify this script runs before publishing and holds back posts made by the
 automatic import until the weekly release:
 
-- Posts written by the owner on the Write page go live immediately.
-- Imported posts ("auto") go live at the weekly release time: every Monday at
-  08:00 Lagos time. A post imported on Tuesday appears the following Monday.
+- Posts written by the owner on the Write page go live twice a week, at the
+  owner release times: Monday and Thursday at 08:00 Lagos time.
+- Imported posts ("auto") go live once a week: Monday at 08:00 Lagos time.
+(The Netlify free plan allows about 20 deploys a month, so posts are batched.)
 
 An imported post is one marked "auto": true in posts.json. As a fallback, ids
 containing a hyphen are treated as imported (the import task uses slug ids;
@@ -18,21 +19,31 @@ import json
 import os
 import shutil
 
-RELEASE_WEEKDAY = 0      # Monday (Monday = 0 ... Sunday = 6)
-RELEASE_HOUR = 8         # 08:00
+# (weekday, hour) with Monday = 0 ... Sunday = 6, in Lagos time
+OWNER_RELEASES = [(0, 8), (3, 8)]   # Monday and Thursday 08:00
+AUTO_RELEASES = [(0, 8)]            # Monday 08:00
 LAGOS = dt.timezone(dt.timedelta(hours=1))  # Africa/Lagos, no daylight saving
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def last_release(now=None):
+def last_release(times=AUTO_RELEASES, now=None):
+    """Most recent release moment (weekday, hour) at or before now."""
     now = now or dt.datetime.now(LAGOS)
-    days_back = (now.weekday() - RELEASE_WEEKDAY) % 7
-    rel = (now - dt.timedelta(days=days_back)).replace(
-        hour=RELEASE_HOUR, minute=0, second=0, microsecond=0)
-    if rel > now:
-        rel -= dt.timedelta(days=7)
-    return rel
+    best = None
+    for wd, hr in times:
+        days_back = (now.weekday() - wd) % 7
+        rel = (now - dt.timedelta(days=days_back)).replace(
+            hour=hr, minute=0, second=0, microsecond=0)
+        if rel > now:
+            rel -= dt.timedelta(days=7)
+        if best is None or rel > best:
+            best = rel
+    return best
+
+
+def any_release(now=None):
+    return last_release(OWNER_RELEASES + AUTO_RELEASES, now)
 
 
 def is_auto(p):
@@ -44,12 +55,15 @@ def main():
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     posts = data.get("posts", data if isinstance(data, list) else [])
-    cutoff = last_release()
+    cutoff = last_release(AUTO_RELEASES)
     cutoff_ms = int(cutoff.timestamp() * 1000)
+    owner_cut = last_release(OWNER_RELEASES)
+    owner_ms = int(owner_cut.timestamp() * 1000)
 
     keep, held = [], []
     for p in posts:
-        if is_auto(p) and int(p.get("createdAt") or 0) > cutoff_ms:
+        limit = cutoff_ms if is_auto(p) else owner_ms
+        if int(p.get("createdAt") or 0) > limit:
             held.append(p)
         else:
             keep.append(p)
@@ -80,8 +94,8 @@ def main():
             if gh in t:
                 open(fp, "w", encoding="utf-8").write(t.replace(gh, nl))
 
-    print(f"Weekly release cutoff: {cutoff.isoformat()}")
-    print(f"Published {len(keep)} posts, held back {len(held)} imported posts until next release")
+    print(f"Owner posts up to {owner_cut.isoformat()}, imported posts up to {cutoff.isoformat()}")
+    print(f"Published {len(keep)} posts, held back {len(held)} until their release time")
 
 
 if __name__ == "__main__":

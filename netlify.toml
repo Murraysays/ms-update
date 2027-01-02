@@ -1,5 +1,5 @@
 # Netlify settings for MS UPDATE. The GitHub Pages site ignores this file.
-# Owner posts deploy at once; imported posts wait for the weekly release (Mon 08:00 WAT).
+# Owner posts go live Mon & Thu 08:00 WAT; imported posts Mon 08:00 WAT (free plan ~20 deploys/month).
 [build]
   publish = "."
   command = "python3 tools/netlify_build.py"

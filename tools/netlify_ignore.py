@@ -5,34 +5,25 @@ Netlify runs this before building. Exit code 0 = skip this deploy (uses no
 credits), 1 = go ahead and build. The GitHub website is not affected.
 
 Deploy only when:
-  1. one of the owner's own posts was added, edited or deleted, or
-  2. the weekly release time (Monday 08:00 Lagos) has passed since the last
-     deploy, so the week's imported posts can go live, or
-  3. anything other than posts, share pages and post images changed (site
+  1. a release time has passed since the last deploy (Monday and Thursday
+     08:00 Lagos for the owner's posts; Monday 08:00 also for imported posts), or
+  2. anything other than posts, share pages and post images changed (site
      design, quizzes, settings files), or
-  4. there is no previous deploy to compare with.
-Otherwise (an ordinary automatic-import update) the deploy is skipped.
+  3. there is no previous deploy to compare with.
+Every other push is skipped, so the month's free deploys are not used up.
 """
-import json
 import os
 import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from netlify_build import is_auto, last_release  # noqa: E402
+from netlify_build import any_release  # noqa: E402
 
 BUILD, SKIP = 1, 0
 
 
 def git(*args):
     return subprocess.run(["git", *args], capture_output=True, text=True, check=True).stdout
-
-
-def owner_posts(raw):
-    data = json.loads(raw)
-    posts = data.get("posts", data if isinstance(data, list) else [])
-    return {p.get("id"): (p.get("updatedAt"), p.get("title"), p.get("body"), p.get("imageAsset"))
-            for p in posts if not is_auto(p)}
 
 
 def decide():
@@ -50,19 +41,11 @@ def decide():
     if other:
         return BUILD, "site files changed: " + ", ".join(other[:5])
 
-    if last_release().timestamp() > old_time:
-        return BUILD, "weekly release time has passed"
+    rel = any_release()
+    if rel.timestamp() > old_time:
+        return BUILD, f"release time {rel.isoformat()} has passed"
 
-    if "posts.json" in changed:
-        try:
-            before = owner_posts(git("show", f"{old}:posts.json"))
-            after = owner_posts(git("show", f"{new}:posts.json"))
-        except Exception:
-            return BUILD, "could not read posts.json history"
-        if before != after:
-            return BUILD, "owner's own posts changed"
-
-    return SKIP, "only imported posts changed; they wait for the weekly release"
+    return SKIP, "posts wait for the next release (Mon/Thu 08:00 Lagos)"
 
 
 if __name__ == "__main__":
