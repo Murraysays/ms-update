@@ -1,7 +1,7 @@
 # Netlify settings for MS UPDATE (static site, no build step)
 [build]
   publish = "."
-  command = ""
+  command = "python3 tools/netlify_build.py"
 
 [[headers]]
   for = "/posts.json"
