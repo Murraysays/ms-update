@@ -68,6 +68,18 @@ def main():
         if os.path.isdir(d):
             shutil.rmtree(d)
 
+    # Netlify copy only: point share links and previews at the Netlify address.
+    gh, nl = "https://murraysays.github.io/ms-update/", "https://ms-update.netlify.app/"
+    files = [os.path.join(ROOT, "index.html")]
+    pdir = os.path.join(ROOT, "p")
+    if os.path.isdir(pdir):
+        files += [os.path.join(pdir, d, "index.html") for d in os.listdir(pdir)]
+    for fp in files:
+        if os.path.isfile(fp):
+            t = open(fp, encoding="utf-8").read()
+            if gh in t:
+                open(fp, "w", encoding="utf-8").write(t.replace(gh, nl))
+
     print(f"Weekly release cutoff: {cutoff.isoformat()}")
     print(f"Published {len(keep)} posts, held back {len(held)} imported posts until next release")
 

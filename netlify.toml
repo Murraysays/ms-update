@@ -1,7 +1,9 @@
-# Netlify settings for MS UPDATE (static site, no build step)
+# Netlify settings for MS UPDATE. The GitHub Pages site ignores this file.
+# Owner posts deploy at once; imported posts wait for the weekly release (Mon 08:00 WAT).
 [build]
   publish = "."
   command = "python3 tools/netlify_build.py"
+  ignore = "python3 tools/netlify_ignore.py"
 
 [[headers]]
   for = "/posts.json"
